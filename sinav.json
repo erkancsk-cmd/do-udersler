@@ -131,5 +131,12 @@
   }
  ],
  "tatil": [],
- "notes": []
+ "notes": [],
+ "uygulama": {
+  "kod": 6,
+  "ad": "0.4.1",
+  "not": "Güncelleme denemesi, başka değişiklik yok.",
+  "dosya": "surum/dogu-takip-6.bin",
+  "sha256": "ef13e969d34d189b2031c6fb0fdccb9801824feb6cb9b328ac0a534cb6bfdc58"
+ }
 }
