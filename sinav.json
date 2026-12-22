@@ -1,0 +1,135 @@
+{
+ "surum": 1,
+ "guncelleme": "2026-12-22",
+ "donem": "1. dönem 2. ortak sınav",
+ "son": "2027-01-15",
+ "exams": [
+  {
+   "ders": "Biyoloji",
+   "tarih": null,
+   "not": null,
+   "ids": [
+    "32fa0344-d02d-47bd-83c1-08dcd1721bab",
+    "bff0fadc-903a-4828-3aa3-08dcd702dbee",
+    "0567a44c-0867-42d3-c2f3-08dcd706cac0"
+   ],
+   "units": [],
+   "names": [],
+   "yok": []
+  },
+  {
+   "ders": "Coğrafya",
+   "tarih": null,
+   "not": null,
+   "ids": [
+    "b4423f4f-670d-49a5-1f8d-08dcc1da9fcf",
+    "9685b57f-0c8f-4061-e2d9-08dcc21cbbfd",
+    "addaad29-13f8-426a-e2db-08dcc21cbbfd",
+    "d5f3b586-7e56-4c6c-e2dc-08dcc21cbbfd",
+    "61f6e60a-3549-49ce-e2dd-08dcc21cbbfd",
+    "5b16f108-d2c4-4548-e2de-08dcc21cbbfd"
+   ],
+   "units": [],
+   "names": [],
+   "yok": []
+  },
+  {
+   "ders": "Din Kültürü ve Ahlak Bilgisi",
+   "tarih": null,
+   "not": "MEB listesinde bu dersin 2. sınav konuları yer almıyor.",
+   "ids": [],
+   "units": [],
+   "names": [],
+   "yok": []
+  },
+  {
+   "ders": "Fizik",
+   "tarih": null,
+   "not": null,
+   "ids": [
+    "22485974-d9a2-4c37-5f19-08dcd173a598",
+    "6daf58be-7fb1-418e-5423-08dcdd58d2c5",
+    "eb01fd80-a568-4964-3666-08dcdd596e5d",
+    "e65a592e-f900-4e29-3667-08dcdd596e5d",
+    "66559fbb-496b-436d-3668-08dcdd596e5d"
+   ],
+   "units": [],
+   "names": [],
+   "yok": []
+  },
+  {
+   "ders": "Kimya",
+   "tarih": null,
+   "not": null,
+   "ids": [],
+   "units": [
+    "Atomdan Periyodik Tabloya",
+    "Etkileşimler"
+   ],
+   "names": [],
+   "yok": []
+  },
+  {
+   "ders": "Matematik",
+   "tarih": "2027-01-06",
+   "not": "1. Dönem 2. Ortak Yazılı Sınav ülke geneli ortak sınav şeklinde yapılacaktır; bu sınavın konu dağılımı MEB tarafından sınav öncesinde ayrı bir kılavuzla yayımlanacaktır.",
+   "ids": [],
+   "units": [],
+   "names": [],
+   "yok": []
+  },
+  {
+   "ders": "Tarih",
+   "tarih": null,
+   "not": null,
+   "ids": [
+    "4f54b6b8-0d0a-41e2-e99b-08dce2dab3fc",
+    "bf9ed438-ce04-452a-e99c-08dce2dab3fc",
+    "1342dde3-8303-4b36-e99d-08dce2dab3fc",
+    "0bc1ad9e-e82a-4b6b-e99e-08dce2dab3fc",
+    "cf11f631-bb0a-49a2-e99f-08dce2dab3fc"
+   ],
+   "units": [],
+   "names": [
+    "Yönetenler ve Savaşanlar"
+   ],
+   "yok": []
+  },
+  {
+   "ders": "Türk Dili ve Edebiyatı",
+   "tarih": null,
+   "not": null,
+   "ids": [
+    "a1636e40-c316-4b96-4ff3-08dcd25a64d3",
+    "cc4dc270-c2e4-45b6-4ff4-08dcd25a64d3",
+    "d00747d7-acb9-4f04-1bb6-08dcec4d0520",
+    "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3",
+    "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3"
+   ],
+   "units": [],
+   "names": [],
+   "yok": []
+  },
+  {
+   "ders": "İngilizce",
+   "tarih": null,
+   "not": null,
+   "ids": [
+    "5f7f21f6-a89a-47a6-cb45-08dde0b257e4",
+    "df528b47-24b0-4b65-2e1e-08dde3400bd5",
+    "ec0b031a-fbd1-479a-2e1c-08dde3400bd5",
+    "694876db-adba-423a-2e1d-08dde3400bd5",
+    "3a468c65-77d6-4e5a-cd36-08dde8c08e90",
+    "eac957ad-bc68-44a7-cd37-08dde8c08e90"
+   ],
+   "units": [],
+   "names": [],
+   "yok": [
+    "REVISION 1",
+    "REVISION 2"
+   ]
+  }
+ ],
+ "tatil": [],
+ "notes": []
+}
