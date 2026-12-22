@@ -146,10 +146,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 9,
-  "ad": "0.6.1",
-  "not": "MEBİ oturumu artık kendiliğinden yenileniyor. Çalışma süresi, video izleme bilgisi ve soru soru sonuç.",
-  "dosya": "surum/dogu-takip-9.bin",
-  "sha256": "cd57a8ce2eefad93633f4f097875c46ad6e5064c7dc693abbdda44b59b750f28"
+  "kod": 10,
+  "ad": "0.6.2",
+  "not": "MEBİ oturumu daha sağlam yenileniyor. Sınavlar bölümünde yalnızca 2. yazılıda çıkacak konular var.",
+  "dosya": "surum/dogu-takip-10.bin",
+  "sha256": "5d02bc5bb4bbc39da6805adf196689352f3899c002c21c599e2abcad74c329e7"
  }
 }
