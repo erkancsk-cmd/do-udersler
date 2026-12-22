@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-22",
+ "guncelleme": "2026-12-23",
  "donem": "1. dönem 2. ortak sınav",
  "son": "2027-01-15",
  "exams": [
@@ -30,14 +30,25 @@
     "5b16f108-d2c4-4548-e2de-08dcc21cbbfd"
    ],
    "units": [],
-   "names": [],
+   "names": [
+    "İklim Sisteminin Bileşenleri"
+   ],
    "yok": []
   },
   {
    "ders": "Din Kültürü ve Ahlak Bilgisi",
    "tarih": null,
-   "not": "MEB listesinde bu dersin 2. sınav konuları yer almıyor.",
-   "ids": [],
+   "not": null,
+   "ids": [
+    "ec3b9e2a-b900-424c-a983-08dde95c3d31",
+    "336cbdf0-303a-4715-a984-08dde95c3d31",
+    "1d3d095a-c7e6-45a3-a985-08dde95c3d31",
+    "a9d917ce-5b1f-4218-0b9c-08de19401a0d",
+    "841ffe14-c7d9-4a3c-0b9d-08de19401a0d",
+    "7fe2d523-d0c2-4959-0b9e-08de19401a0d",
+    "f5e77699-8f52-4e5e-0b9f-08de19401a0d",
+    "96635892-1758-4d8b-0ba0-08de19401a0d"
+   ],
    "units": [],
    "names": [],
    "yok": []
@@ -63,16 +74,18 @@
    "not": null,
    "ids": [],
    "units": [
-    "Atomdan Periyodik Tabloya",
-    "Etkileşimler"
+    "Atomdan Periyodik Tabloya"
    ],
-   "names": [],
+   "names": [
+    "Etkileşim Türleri",
+    "İyon Oluşumu"
+   ],
    "yok": []
   },
   {
    "ders": "Matematik",
    "tarih": "2027-01-06",
-   "not": "1. Dönem 2. Ortak Yazılı Sınav ülke geneli ortak sınav şeklinde yapılacaktır; bu sınavın konu dağılımı MEB tarafından sınav öncesinde ayrı bir kılavuzla yayımlanacaktır.",
+   "not": "Ülke geneli ortak sınav. Konuları MEB sınavdan önce ayrıca açıklayacak.",
    "ids": [],
    "units": [],
    "names": [],
