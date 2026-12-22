@@ -133,10 +133,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 8,
-  "ad": "0.6",
-  "not": "Çalışma süresi, video izleme bilgisi, soru soru sonuç ve yeni simgeler.",
-  "dosya": "surum/dogu-takip-8.bin",
-  "sha256": "5643f81d03ba58ed73a7595b9cb5623a996ebb1ef9690851115151d2b54d033a"
+  "kod": 9,
+  "ad": "0.6.1",
+  "not": "MEBİ oturumu artık kendiliğinden yenileniyor. Çalışma süresi, video izleme bilgisi ve soru soru sonuç.",
+  "dosya": "surum/dogu-takip-9.bin",
+  "sha256": "cd57a8ce2eefad93633f4f097875c46ad6e5064c7dc693abbdda44b59b750f28"
  }
 }
