@@ -133,10 +133,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 6,
-  "ad": "0.4.1",
-  "not": "Güncelleme denemesi, başka değişiklik yok.",
-  "dosya": "surum/dogu-takip-6.bin",
-  "sha256": "ef13e969d34d189b2031c6fb0fdccb9801824feb6cb9b328ac0a534cb6bfdc58"
+  "kod": 7,
+  "ad": "0.5",
+  "not": "Açılış animasyonu, renkli menü ve hareketli ders simgeleri.",
+  "dosya": "surum/dogu-takip-7.bin",
+  "sha256": "c6f506b00f10a45608146f92423f77f8d468ebb22c348f7f8fada9ba271c7f8f"
  }
 }
