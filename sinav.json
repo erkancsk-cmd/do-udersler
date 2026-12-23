@@ -146,10 +146,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 11,
-  "ad": "0.6.3",
-  "not": "Dünkü çalışma süresi düzeltildi: MEBİ raporu gecikirse eklentinin ölçümü gösteriliyor.",
-  "dosya": "surum/dogu-takip-11.bin",
-  "sha256": "f198a5d78d80043545caa5e10595a0cb454f3a3ad19cd19123d1323186180151"
+  "kod": 12,
+  "ad": "0.7",
+  "not": "Eklentiden veri gelmezse bilgiler MEBİ'den gösterilir. Grafikte bir güne dokununca o günün çalışması açılır.",
+  "dosya": "surum/dogu-takip-12.bin",
+  "sha256": "a8278ced144844ac1361770907d78c6618472fcc0de5df16245179b4cc586836"
  }
 }
