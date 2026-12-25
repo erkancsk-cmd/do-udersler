@@ -225,10 +225,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 16,
-  "ad": "0.8.3",
-  "not": "MEB tablolarını indirirken çıkan bağlantı hatası düzeltildi. İnmeyen dosya telefondan seçilebilir.",
-  "dosya": "surum/dogu-takip-16.bin",
-  "sha256": "676bf724d16825226a79d22b29fd7af6f1bb2cc7f1e81ab9fdf4e7896536b868"
+  "kod": 17,
+  "ad": "0.8.4",
+  "not": "MEB tablolarını indirirken çıkan bağlantı hatası için ikinci düzeltme.",
+  "dosya": "surum/dogu-takip-17.bin",
+  "sha256": "63465f462bdbe27f9bad948dbc19fce199b9be405d3fb32230eeaaca769a74d2"
  }
 }
