@@ -679,8 +679,14 @@
   {
    "ders": "Matematik",
    "tarih": "2027-01-06",
-   "not": "Ülke geneli ortak sınav. Konuları MEB sınavdan önce ayrıca açıklayacak.",
-   "ids": [],
+   "not": "Ülke geneli ortak sınav.",
+   "ids": [
+    "d5e13c32-7dbc-486a-0f63-08dcd95de321",
+    "83484b52-4b01-4d1c-0f64-08dcd95de321",
+    "57d6b9af-0719-406f-0e84-08dcd961fedc",
+    "def21f6c-840f-4570-0e86-08dcd961fedc",
+    "d435d892-8a45-4cfe-53b8-08dcf8d40bb6"
+   ],
    "units": [],
    "names": [],
    "yok": [],
