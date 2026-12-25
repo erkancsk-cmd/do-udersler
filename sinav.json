@@ -22,7 +22,57 @@
     "bff0fadc-903a-4828-3aa3-08dcd702dbee": 4,
     "0567a44c-0867-42d3-c2f3-08dcd706cac0": 4
    },
-   "tablo": "https://meb.ai/ankmeb11"
+   "tablo": "https://meb.ai/ankmeb11",
+   "soru": {
+    "32fa0344-d02d-47bd-83c1-08dcd1721bab": {
+     "p": [
+      [
+       "Biyolojinin Önemi, Biyoloji Biliminin Gelişimindeki Dönüm Noktaları",
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       "Bilimin Doğası, Bilimsel Araştırma Süreçleri",
+       [
+        1,
+        2,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "bff0fadc-903a-4828-3aa3-08dcd702dbee": {
+     "p": [
+      [
+       "Hücresel Yapı, Organizasyon, Beslenme, Enerji Üretimi ve Tüketimi, Boşaltım, Büyüme ve Gelişme, Metabolizma, Uyarılara Tepki, Homeostazi, Üreme, Varyasyon ve Adaptasyon",
+       [
+        1,
+        3,
+        2,
+        3
+       ]
+      ]
+     ]
+    },
+    "0567a44c-0867-42d3-c2f3-08dcd706cac0": {
+     "p": [
+      [
+       "İnorganik Moleküller (Su, Mineraller)",
+       [
+        3,
+        2,
+        3,
+        2
+       ]
+      ]
+     ]
+    }
+   }
   },
   {
    "ders": "Coğrafya",
@@ -51,7 +101,136 @@
     "61f6e60a-3549-49ce-e2dd-08dcc21cbbfd": 6,
     "5b16f108-d2c4-4548-e2de-08dcc21cbbfd": 5
    },
-   "tablo": "https://meb.ai/ankmeb12"
+   "tablo": "https://meb.ai/ankmeb12",
+   "soru": {
+    "b4423f4f-670d-49a5-1f8d-08dcc1da9fcf": {
+     "p": [
+      [
+       "Türkiye’nin Coğrafi Konumu",
+       [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+       ]
+      ],
+      [
+       "Mekânsal Bilgi Teknolojilerinin Bileşenleri",
+       [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "9685b57f-0c8f-4061-e2d9-08dcc21cbbfd": {
+     "p": [
+      [
+       "Hava Olayları ve Günlük Hayata Etkileri",
+       [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "İklim Sisteminin Bileşenleri": {
+     "p": [
+      [
+       "İklim Sisteminin Bileşen ve Değişkenleri",
+       [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+       ]
+      ]
+     ],
+     "o": 1
+    },
+    "addaad29-13f8-426a-e2db-08dcc21cbbfd": {
+     "p": [
+      [
+       "İklim Sisteminin Bileşen ve Değişkenleri",
+       [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+       ]
+      ]
+     ],
+     "o": 1
+    },
+    "d5f3b586-7e56-4c6c-e2dc-08dcc21cbbfd": {
+     "p": [
+      [
+       "İklim Sisteminin Bileşen ve Değişkenleri",
+       [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+       ]
+      ]
+     ],
+     "o": 1
+    },
+    "61f6e60a-3549-49ce-e2dd-08dcc21cbbfd": {
+     "p": [
+      [
+       "İklim Türleri",
+       [
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0
+       ]
+      ]
+     ]
+    },
+    "5b16f108-d2c4-4548-e2de-08dcc21cbbfd": {
+     "p": [
+      [
+       "İklim Sisteminde Yaşanan Değişiklikler",
+       [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0
+       ]
+      ]
+     ]
+    }
+   }
   },
   {
    "ders": "Din Kültürü ve Ahlak Bilgisi",
@@ -81,7 +260,129 @@
     "f5e77699-8f52-4e5e-0b9f-08de19401a0d": 4,
     "96635892-1758-4d8b-0ba0-08de19401a0d": 3
    },
-   "tablo": "https://meb.ai/ankmeb15"
+   "tablo": "https://meb.ai/ankmeb15",
+   "soru": {
+    "ec3b9e2a-b900-424c-a983-08dde95c3d31": {
+     "p": [
+      [
+       "Doğruyu Arayan Bir Varlık Olarak İnsan",
+       [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "336cbdf0-303a-4715-a984-08dde95c3d31": {
+     "p": [
+      [
+       "İbadet ve Dua Eden Bir Varlık Olarak İnsan",
+       [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+       ]
+      ]
+     ]
+    },
+    "1d3d095a-c7e6-45a3-a985-08dde95c3d31": {
+     "p": [
+      [
+       "Kur’an’dan Mesajlar",
+       [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+       ]
+      ]
+     ]
+    },
+    "a9d917ce-5b1f-4218-0b9c-08de19401a0d": {
+     "p": [
+      [
+       "İman ve İmanın Mahiyeti",
+       [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2
+       ]
+      ]
+     ]
+    },
+    "841ffe14-c7d9-4a3c-0b9d-08de19401a0d": {
+     "p": [
+      [
+       "İslam’da İman Esasları",
+       [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+       ]
+      ]
+     ]
+    },
+    "7fe2d523-d0c2-4959-0b9e-08de19401a0d": {
+     "p": [
+      [
+       "İmanın Bireye ve Topluma Kazandırdıkları",
+       [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+       ]
+      ]
+     ]
+    },
+    "f5e77699-8f52-4e5e-0b9f-08de19401a0d": {
+     "p": [
+      [
+       "Kur’an’dan Mesajlar",
+       [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+       ]
+      ]
+     ]
+    },
+    "96635892-1758-4d8b-0ba0-08de19401a0d": {
+     "p": [
+      [
+       "İslam’da İbadetin Kapsamı",
+       [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+       ]
+      ]
+     ]
+    }
+   }
   },
   {
    "ders": "Fizik",
@@ -105,7 +406,99 @@
     "e65a592e-f900-4e29-3667-08dcdd596e5d": 5,
     "66559fbb-496b-436d-3668-08dcdd596e5d": 5
    },
-   "tablo": "https://meb.ai/ankmeb9"
+   "tablo": "https://meb.ai/ankmeb9",
+   "soru": {
+    "22485974-d9a2-4c37-5f19-08dcd173a598": {
+     "p": [
+      [
+       "Fizik Biliminin Alt Dalları",
+       [
+        1,
+        0,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       "Fizik Bilimi İle İlgili Kariyer Keşfi",
+       [
+        0,
+        1,
+        0,
+        0,
+        1
+       ]
+      ]
+     ]
+    },
+    "6daf58be-7fb1-418e-5423-08dcdd58d2c5": {
+     "p": [
+      [
+       "Temel ve Türetilmiş Nicelikler",
+       [
+        0,
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       "Skaler ve Vektörel Nicelikler",
+       [
+        0,
+        0,
+        1,
+        1,
+        0
+       ]
+      ]
+     ]
+    },
+    "eb01fd80-a568-4964-3666-08dcdd596e5d": {
+     "p": [
+      [
+       "Vektörler",
+       [
+        2,
+        2,
+        2,
+        2,
+        2
+       ]
+      ]
+     ]
+    },
+    "e65a592e-f900-4e29-3667-08dcdd596e5d": {
+     "p": [
+      [
+       "Doğadaki Temel Kuvvetler",
+       [
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "66559fbb-496b-436d-3668-08dcdd596e5d": {
+     "p": [
+      [
+       "Hareket ve Hareket Türleri",
+       [
+        2,
+        3,
+        1,
+        2,
+        3
+       ]
+      ]
+     ]
+    }
+   }
   },
   {
    "ders": "Kimya",
@@ -129,7 +522,159 @@
     "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a": 9,
     "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee": 9
    },
-   "tablo": "https://meb.ai/ankmeb10"
+   "tablo": "https://meb.ai/ankmeb10",
+   "soru": {
+    "b4dc2d79-d83a-4712-5b75-08dcd6f24f9a": {
+     "p": [
+      [
+       "Atomdan Periyodik Tabloya",
+       [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     ]
+    },
+    "07872b00-b7f8-42b5-5b76-08dcd6f24f9a": {
+     "p": [
+      [
+       "Orbitallerin enerji sırası",
+       [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+       ]
+      ],
+      [
+       "Elektronların yerleşimi",
+       [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+       ]
+      ]
+     ]
+    },
+    "b3c91296-3c56-448b-5b77-08dcd6f24f9a": {
+     "p": [
+      [
+       "Atomdan Periyodik Tabloya",
+       [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "İyon Oluşumu": {
+     "p": [
+      [
+       "Atomdan Periyodik Tabloya",
+       [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a": {
+     "p": [
+      [
+       "Atomdan Periyodik Tabloya",
+       [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ]
+      ]
+     ]
+    },
+    "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee": {
+     "p": [
+      [
+       "Metalik bağ",
+       [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       "İyonik bağ",
+       [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+       ]
+      ],
+      [
+       "Kovalent bağ",
+       [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ]
+    }
+   }
   },
   {
    "ders": "Matematik",
@@ -166,7 +711,99 @@
     "cf11f631-bb0a-49a2-e99f-08dce2dab3fc": 6,
     "Yönetenler ve Savaşanlar": 5
    },
-   "tablo": "https://meb.ai/ankmeb13"
+   "tablo": "https://meb.ai/ankmeb13",
+   "soru": {
+    "4f54b6b8-0d0a-41e2-e99b-08dce2dab3fc": {
+     "p": [
+      [
+       "Tarih Öğrenmenin Faydaları",
+       [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+       ]
+      ]
+     ]
+    },
+    "bf9ed438-ce04-452a-e99c-08dce2dab3fc": {
+     "p": [
+      [
+       "Tarihin Doğası",
+       [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+       ]
+      ]
+     ]
+    },
+    "1342dde3-8303-4b36-e99d-08dce2dab3fc": {
+     "p": [
+      [
+       "Tarihsel Bilginin Üretim Süreci",
+       [
+        0,
+        1,
+        1,
+        0,
+        1,
+        2
+       ]
+      ]
+     ]
+    },
+    "0bc1ad9e-e82a-4b6b-e99e-08dce2dab3fc": {
+     "p": [
+      [
+       "Tarih Araştırma ve Yazımında Dijitalleşme",
+       [
+        2,
+        0,
+        1,
+        1,
+        1,
+        2
+       ]
+      ]
+     ]
+    },
+    "cf11f631-bb0a-49a2-e99f-08dce2dab3fc": {
+     "p": [
+      [
+       "Tarım Devrimi’nin Eski Çağ Medeniyetlerindeki Yerleşmeye ve Ekonomiye Etkisi",
+       [
+        2,
+        2,
+        2,
+        1,
+        1,
+        2
+       ]
+      ]
+     ]
+    },
+    "Yönetenler ve Savaşanlar": {
+     "p": [
+      [
+       "Eski Çağ Medeniyetlerinde Yönetim ve Ordu",
+       [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+       ]
+      ]
+     ]
+    }
+   }
   },
   {
    "ders": "Türk Dili ve Edebiyatı",
@@ -190,7 +827,78 @@
     "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3": 4,
     "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3": 4
    },
-   "tablo": "https://meb.ai/ankmeb7"
+   "tablo": "https://meb.ai/ankmeb7",
+   "soru": {
+    "a1636e40-c316-4b96-4ff3-08dcd25a64d3": {
+     "p": [
+      [
+       "OKUMA",
+       [
+        2,
+        1,
+        2,
+        1
+       ]
+      ]
+     ],
+     "o": 1
+    },
+    "cc4dc270-c2e4-45b6-4ff4-08dcd25a64d3": {
+     "p": [
+      [
+       "OKUMA",
+       [
+        2,
+        1,
+        2,
+        1
+       ]
+      ]
+     ],
+     "o": 1
+    },
+    "d00747d7-acb9-4f04-1bb6-08dcec4d0520": {
+     "p": [
+      [
+       "YAZMA",
+       [
+        1,
+        1,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3": {
+     "p": [
+      [
+       "OKUMA",
+       [
+        3,
+        4,
+        4,
+        5
+       ]
+      ]
+     ],
+     "o": 1
+    },
+    "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3": {
+     "p": [
+      [
+       "OKUMA",
+       [
+        3,
+        4,
+        4,
+        5
+       ]
+      ]
+     ],
+     "o": 1
+    }
+   }
   },
   {
    "ders": "İngilizce",
@@ -219,7 +927,133 @@
     "3a468c65-77d6-4e5a-cd36-08dde8c08e90": 5,
     "eac957ad-bc68-44a7-cd37-08dde8c08e90": 3
    },
-   "tablo": "https://meb.ai/ankmeb16"
+   "tablo": "https://meb.ai/ankmeb16",
+   "soru": {
+    "5f7f21f6-a89a-47a6-cb45-08dde0b257e4": {
+     "p": [
+      [
+       "Kelime",
+       [
+        0,
+        1,
+        0,
+        0,
+        1
+       ]
+      ]
+     ]
+    },
+    "df528b47-24b0-4b65-2e1e-08dde3400bd5": {
+     "p": [
+      [
+       "Okuma",
+       [
+        1,
+        0,
+        1,
+        1,
+        0
+       ]
+      ]
+     ]
+    },
+    "ec0b031a-fbd1-479a-2e1c-08dde3400bd5": {
+     "p": [
+      [
+       "Kelime",
+       [
+        1,
+        1,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       "Dil bilgisi",
+       [
+        1,
+        0,
+        1,
+        1,
+        0
+       ]
+      ]
+     ]
+    },
+    "694876db-adba-423a-2e1d-08dde3400bd5": {
+     "p": [
+      [
+       "Okuma",
+       [
+        0,
+        1,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       "Yazma",
+       [
+        1,
+        1,
+        0,
+        1,
+        0
+       ]
+      ]
+     ]
+    },
+    "3a468c65-77d6-4e5a-cd36-08dde8c08e90": {
+     "p": [
+      [
+       "Kelime",
+       [
+        1,
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       "Dil bilgisi",
+       [
+        0,
+        1,
+        0,
+        1,
+        1
+       ]
+      ]
+     ]
+    },
+    "eac957ad-bc68-44a7-cd37-08dde8c08e90": {
+     "p": [
+      [
+       "Okuma",
+       [
+        1,
+        0,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       "Yazma",
+       [
+        1,
+        0,
+        1,
+        0,
+        1
+       ]
+      ]
+     ]
+    }
+   }
   }
  ],
  "tatil": [],
@@ -1197,11 +2031,11 @@
   }
  ],
  "uygulama": {
-  "kod": 19,
-  "ad": "0.9",
-  "not": "Yeni renkler ve animasyonlar. Dokuz dersin sınav notları, MEB'in 56 örnek sorusu ve çözümleri. Yatay tablette açılış düzeldi.",
-  "dosya": "surum/dogu-takip-19.bin",
-  "sha256": "1630392f792518b5eaa8c9233edb5b612042b7b4e5ada8e3bf8c012845eb3e38"
+  "kod": 20,
+  "ad": "0.9.1",
+  "not": "Her sınav konusunda kaç soru çıkacağı görünüyor. Konuya dokununca senaryo senaryo dağılım açılıyor.",
+  "dosya": "surum/dogu-takip-20.bin",
+  "sha256": "45397bdf754cd48655cb5f4238b8846ede0d71481623dc1f91a6e7981493a59b"
  },
  "meb": [
   {
