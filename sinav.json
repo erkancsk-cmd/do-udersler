@@ -225,10 +225,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 17,
-  "ad": "0.8.4",
-  "not": "MEB tablolarını indirirken çıkan bağlantı hatası için ikinci düzeltme.",
-  "dosya": "surum/dogu-takip-17.bin",
-  "sha256": "63465f462bdbe27f9bad948dbc19fce199b9be405d3fb32230eeaaca769a74d2"
+  "kod": 18,
+  "ad": "0.8.5",
+  "not": "Sınav konuları ya da senaryolar değişince bildirim gelir. Senaryo kontrolü üç günde bir hatırlatılır.",
+  "dosya": "surum/dogu-takip-18.bin",
+  "sha256": "a6f909b14d92baec6c94bcdeaec62f058b98b5e60734661f85deccbc530d4228"
  }
 }
