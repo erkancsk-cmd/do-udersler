@@ -225,10 +225,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 15,
-  "ad": "0.8.2",
-  "not": "Sınav konularının kaç senaryoda olduğu görünür. Sınavlar bölümünden MEB senaryo tabloları tek düğmeyle kontrol edilir.",
-  "dosya": "surum/dogu-takip-15.bin",
-  "sha256": "b54cd1a416f98e0af3b1d97e0375a57ff6e34a0850a3b98884437ad3517d3096"
+  "kod": 16,
+  "ad": "0.8.3",
+  "not": "MEB tablolarını indirirken çıkan bağlantı hatası düzeltildi. İnmeyen dosya telefondan seçilebilir.",
+  "dosya": "surum/dogu-takip-16.bin",
+  "sha256": "676bf724d16825226a79d22b29fd7af6f1bb2cc7f1e81ab9fdf4e7896536b868"
  }
 }
