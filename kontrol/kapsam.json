@@ -1,0 +1,1637 @@
+{
+ "aciklama": "MEB 1. dönem 2. ortak yazılı konu soru dağılım tablolarının 9. sınıf özeti (2026-2027). s = senaryo sırasına göre soru sayısı. Uygulamada bütün senaryoların konuları birlikte gösterilir.",
+ "okundu": "2026-12-23",
+ "sayfa": "https://odsgm.meb.gov.tr/www/1donem-konu-soru-dagilim-tablolari-2026-2027/icerik/1724",
+ "sayfaGuncelleme": "10.09.2026 17:27",
+ "dersler": {
+  "Biyoloji": {
+   "dosya": "biyoloji3_4.xlsx",
+   "senaryo": 4,
+   "ciktilar": [
+    {
+     "unite": "YAŞAM",
+     "konu": "Biyolojinin Önemi, Biyoloji Biliminin Gelişimindeki Dönüm Noktaları",
+     "cikti": "BİY.9.1.1. Biyolojideki dönüm noktalarının insan hayatına katkılarını sorgulayabilme",
+     "s": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "YAŞAM",
+     "konu": "Bilimin Doğası, Bilimsel Araştırma Süreçleri",
+     "cikti": "BİY.9.1.2. Bilimsel araştırma süreçlerinde bilimin doğasını yorumlayabilme",
+     "s": [
+      1,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "YAŞAM",
+     "konu": "Hücresel Yapı, Organizasyon, Beslenme, Enerji Üretimi ve Tüketimi, Boşaltım, Büyüme ve Gelişme, Metabolizma, Uyarılara Tepki, Homeostazi, Üreme, Varyasyon ve Adaptasyon",
+     "cikti": "BİY.9.1.4. Çevresindeki canlıların özelliklerini bilimsel olarak gözlemleyebilme",
+     "s": [
+      1,
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "unite": "YAŞAM",
+     "konu": "İnorganik Moleküller (Su, Mineraller)",
+     "cikti": "BİY.9.1.5. İnorganik moleküllerin önemi hakkında bilimsel çıkarım yapabilme",
+     "s": [
+      3,
+      2,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  "Coğrafya": {
+   "dosya": "cografya4.xlsx",
+   "senaryo": 7,
+   "ciktilar": [
+    {
+     "unite": "MEKÂNSAL BİLGİ TEKNOLOJİLERİ",
+     "konu": "Türkiye’nin Coğrafi Konumu",
+     "cikti": "COĞ.9.2.2. Türkiye’nin konum özelliklerini algılayabilme",
+     "s": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "MEKÂNSAL BİLGİ TEKNOLOJİLERİ",
+     "konu": "Mekânsal Bilgi Teknolojilerinin Bileşenleri",
+     "cikti": "COĞ.9.2.3. Mekânsal bilgi teknolojilerini oluşturan bileşenleri çözümleyebilme",
+     "s": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "DOĞAL SİSTEMLER VE SÜREÇLER",
+     "konu": "Hava Olayları ve Günlük Hayata Etkileri",
+     "cikti": "COĞ.9.3.1. Hava olaylarının günlük hayata etkisini gözleme dayalı tahmin edebilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "DOĞAL SİSTEMLER VE SÜREÇLER",
+     "konu": "İklim Sisteminin Bileşen ve Değişkenleri",
+     "cikti": "COĞ.9.3.2. İklim sisteminin bileşen ve değişkenlerini çözümleyebilme",
+     "s": [
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "unite": "DOĞAL SİSTEMLER VE SÜREÇLER",
+     "konu": "İklim Türleri",
+     "cikti": "COĞ.9.3.3. Türkiye ve dünyadaki farklı iklim türlerine sahip yerlerin iklim verilerini kullanarak tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+     "s": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "unite": "DOĞAL SİSTEMLER VE SÜREÇLER",
+     "konu": "İklim Sisteminde Yaşanan Değişiklikler",
+     "cikti": "COĞ.9.3.4. İklim sistemi ve sürecinde meydana gelen değişiklikleri algılayabilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Din Kültürü ve Ahlak Bilgisi": {
+   "dosya": "dkab_lise3.xlsx",
+   "senaryo": 6,
+   "ciktilar": [
+    {
+     "unite": "ALLAH-İNSAN İLİŞKİSİ",
+     "konu": "Doğruyu Arayan Bir Varlık Olarak İnsan",
+     "cikti": "DKAB.9.1.2. İnsanın doğruyu arayan bir varlık olarak bilgiye ulaşma yolları hakkında eleştirel düşünebilme",
+     "s": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "ALLAH-İNSAN İLİŞKİSİ",
+     "konu": "İbadet ve Dua Eden Bir Varlık Olarak İnsan",
+     "cikti": "DKAB.9.1.3. Allah (cc) ile iletişimin ibadet ve dua ile sağlandığını yansıtabilme",
+     "s": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "ALLAH-İNSAN İLİŞKİSİ",
+     "konu": "Kur’an’dan Mesajlar",
+     "cikti": "DKAB.9.1.4. Rum suresinin 17-27. ayetlerinin mesajlarını anlamada temel kaynakları kullanabilme",
+     "s": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "İSLAM’DA İNANÇ ESASLARI",
+     "konu": "İman ve İmanın Mahiyeti",
+     "cikti": "DKAB.9.2.1. İmanın mahiyetini müşahede edebilme",
+     "s": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      2
+     ]
+    },
+    {
+     "unite": "İSLAM’DA İNANÇ ESASLARI",
+     "konu": "İslam’da İman Esasları",
+     "cikti": "DKAB.9.2.2. İslam’ın iman esaslarını ayet ve hadisler bağlamında özetleyebilme",
+     "s": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "unite": "İSLAM’DA İNANÇ ESASLARI",
+     "konu": "İmanın Bireye ve Topluma Kazandırdıkları",
+     "cikti": "DKAB.9.2.3. İmanın bireye ve topluma kazandırdıklarını idrak edebilme",
+     "s": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "unite": "İSLAM’DA İNANÇ ESASLARI",
+     "konu": "Kur’an’dan Mesajlar",
+     "cikti": "DKAB.9.2.4. Bakara suresinin 177. ayetindeki mesajları anlamak için Kur’an-ı Kerim meallerine başvurabilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "İSLAM’DA İBADETLER",
+     "konu": "İslam’da İbadetin Kapsamı",
+     "cikti": "DKAB.9.3.1. İslam’da ibadet ve ibadetin temel ilkeleri hakkında bilgi toplayabilme",
+     "s": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "Fizik": {
+   "dosya": "fizik4.xlsx",
+   "senaryo": 5,
+   "ciktilar": [
+    {
+     "unite": "FİZİK BİLİMİ VE KARİYER KEŞFİ",
+     "konu": "Fizik Biliminin Alt Dalları",
+     "cikti": "FİZ.9.1.2. Fizik biliminin alt dallarını sınıflandırabilme",
+     "s": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "FİZİK BİLİMİ VE KARİYER KEŞFİ",
+     "konu": "Fizik Bilimi İle İlgili Kariyer Keşfi",
+     "cikti": "FİZ.9.1.4. Bilim ve teknoloji alanında faaliyet gösteren kurum veya kuruluşlarda fizik bilimi ile ilişkili kariyer olanaklarını sorgulayabilme",
+     "s": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "unite": "KUVVET VE HAREKET",
+     "konu": "Temel ve Türetilmiş Nicelikler",
+     "cikti": "FİZ.9.2.1. Birimleri SI birim sisteminde verilen temel ve türetilmiş nicelikleri sınıflandırabilme",
+     "s": [
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "KUVVET VE HAREKET",
+     "konu": "Skaler ve Vektörel Nicelikler",
+     "cikti": "FİZ.9.2.2. Skaler ve vektörel nicelikleri karşılaştırabilme",
+     "s": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "unite": "KUVVET VE HAREKET",
+     "konu": "Vektörler",
+     "cikti": "FİZ.9.2.3. Aynı doğrultu üzerinde yer alan farklı vektörlerin yön ve büyüklüklerine yönelik bilimsel çıkarım yapabilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "KUVVET VE HAREKET",
+     "konu": "Vektörler",
+     "cikti": "FİZ.9.2.4. Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "KUVVET VE HAREKET",
+     "konu": "Doğadaki Temel Kuvvetler",
+     "cikti": "FİZ.9.2.5. Doğadaki temel kuvvetleri karşılaştırabilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "KUVVET VE HAREKET",
+     "konu": "Hareket ve Hareket Türleri",
+     "cikti": "FİZ.9.2.6. Hareketin temel kavramlarının tanımlarına yönelik tümevarımsal akıl yürütebilme",
+     "s": [
+      1,
+      2,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "unite": "KUVVET VE HAREKET",
+     "konu": "Hareket ve Hareket Türleri",
+     "cikti": "FİZ.9.2.7. Hareket türlerini sınıflandırabilme",
+     "s": [
+      1,
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  "Kimya": {
+   "dosya": "kimya4.xlsx",
+   "senaryo": 9,
+   "ciktilar": [
+    {
+     "unite": "ETKİLEŞİM",
+     "konu": "Atomdan Periyodik Tabloya",
+     "cikti": "KİM.9.1.3. Atom teorilerindeki varsayımları kullanarak bilimsel bilginin değişebilirliğine ilişkin bilimsel çıkarım yapabilme",
+     "s": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "ETKİLEŞİM",
+     "konu": "Atomdan Periyodik Tabloya",
+     "cikti": "KİM.9.1.4. Atom orbitallerinin bağıl enerjilerine ilişkin bilimsel veriye dayalı tahminde bulunabilme",
+     "s": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "unite": "ETKİLEŞİM",
+     "konu": "Atomdan Periyodik Tabloya",
+     "cikti": "KİM.9.1.5. Elektronların atom orbitallerine yerleşimine ilişkin tümevarımsal akıl yürütebilme",
+     "s": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "unite": "ETKİLEŞİM",
+     "konu": "Atomdan Periyodik Tabloya",
+     "cikti": "KİM.9.1.6. Elementlerin periyodik tablodaki yerlerine ilişkin tümevarımsal akıl yürütebilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "ETKİLEŞİM",
+     "konu": "Atomdan Periyodik Tabloya",
+     "cikti": "KİM.9.1.7. İyon oluşumuna ilişkin tümevarımsal akıl yürütebilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "ETKİLEŞİM",
+     "konu": "Atomdan Periyodik Tabloya",
+     "cikti": "KİM.9.1.8. Elementlerin periyodik özelliklerinin periyodik tablodaki değişimini çözümleyebilme",
+     "s": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "unite": "ÇEŞİTLİLİK",
+     "konu": "Etkileşimler",
+     "cikti": "KİM.9.2.1. Metalik bağın oluşumuna yönelik tümevarımsal akıl yürütebilme",
+     "s": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "ÇEŞİTLİLİK",
+     "konu": "Etkileşimler",
+     "cikti": "KİM.9.2.2. İyonik bağın oluşumunu bilimsel gözleme dayalı tahmin edebilme",
+     "s": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "unite": "ÇEŞİTLİLİK",
+     "konu": "Etkileşimler",
+     "cikti": "KİM.9.2.3. Kovalent bağ oluşumunu bilimsel gözleme dayalı tahmin edebilme",
+     "s": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "Matematik": {
+   "dosya": "matematik2.xlsx",
+   "senaryo": 0,
+   "ciktilar": [],
+   "not": "Ülke geneli sınav; konu dağılımı kılavuzla ayrıca yayımlanacak."
+  },
+  "Tarih": {
+   "dosya": "tarih3.xlsx",
+   "senaryo": 6,
+   "ciktilar": [
+    {
+     "unite": "1. ÜNİTE: GEÇMİŞİN İNŞA SÜRECİNDE TARİH",
+     "konu": "Tarih Öğrenmenin Faydaları",
+     "cikti": "TAR.9.1.1. Tarih öğrenmenin bireye ve topluma faydalarını yorumlayabilme",
+     "s": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "1. ÜNİTE: GEÇMİŞİN İNŞA SÜRECİNDE TARİH",
+     "konu": "Tarihin Doğası",
+     "cikti": "TAR.9.1.2. Tarihin doğasını farklı kaynaklar üzerinden inceleyebilme",
+     "s": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "unite": "1. ÜNİTE: GEÇMİŞİN İNŞA SÜRECİNDE TARİH",
+     "konu": "Tarihsel Bilginin Üretim Süreci",
+     "cikti": "TAR.9.1.3. Tarihsel bilginin üretim sürecini çözümleyebilme",
+     "s": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "unite": "1. ÜNİTE: GEÇMİŞİN İNŞA SÜRECİNDE TARİH",
+     "konu": "Tarih Araştırma ve Yazımında Dijitalleşme",
+     "cikti": "TAR.9.1.4. Dijitalleşmenin tarih araştırma ve yazımının dönüşümüne etkisini değerlendirebilme",
+     "s": [
+      2,
+      0,
+      1,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "unite": "2. ÜNİTE: ESKİ ÇAĞ MEDENİYETLERİ",
+     "konu": "Tarım Devrimi’nin Eski Çağ Medeniyetlerindeki Yerleşmeye ve Ekonomiye Etkisi",
+     "cikti": "TAR.9.2.1. Tarım Devrimi’nin Eski Çağ medeniyetlerindeki yerleşmeye ve ekonomik faaliyetlere etkisini değerlendirebilme",
+     "s": [
+      2,
+      2,
+      2,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "unite": "2. ÜNİTE: ESKİ ÇAĞ MEDENİYETLERİ",
+     "konu": "Eski Çağ Medeniyetlerinde Yönetim ve Ordu",
+     "cikti": "TAR.9.2.2. Eski Çağ’daki farklı medeniyetlerin yönetim ve ordu sistemlerini özetleyebilme",
+     "s": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  "Türk Dili ve Edebiyatı": {
+   "dosya": "edebiyat2.xlsx",
+   "senaryo": 4,
+   "ciktilar": [
+    {
+     "unite": "1. TEMA: SÖZÜN İNCELİĞİ",
+     "konu": "OKUMA • Tema içeriğine uygun bir şiir • Tema içeriğine uygun bir deneme",
+     "cikti": "TDE2.2. “Sözün İnceliği” temasında ele alınan metinlerde anlam oluşturabilme",
+     "s": [
+      2,
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "unite": "1. TEMA: SÖZÜN İNCELİĞİ",
+     "konu": "YAZMA • Okuduğu şiiri bir betimleme paragrafı olarak yazabilme",
+     "cikti": "TDE4.3. Edebî söyleyişin inceliğini yansıttığı yazısında kural uygulayabilme",
+     "s": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "2. TEMA: ANLAM ARAYIŞI",
+     "konu": "OKUMA • Tema içeriğine uygun bir hikâye • Tema içeriğine uygun bir anı",
+     "cikti": "TDE2.2. “Anlam Arayışı” temasında ele alınan metinlerde anlam oluşturabilme",
+     "s": [
+      3,
+      4,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  "İngilizce": {
+   "dosya": "ingilizce_lise2.xlsx",
+   "senaryo": 5,
+   "ciktilar": [
+    {
+     "unite": "Revision 1",
+     "konu": "",
+     "cikti": "ENG.8.1.R3.Students can make sense of and derive meaning from the current content on “school lifeand education with school events and celebrations (sports, musi",
+     "s": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "Revision 1",
+     "konu": "",
+     "cikti": "ENG.8.3.G1.Students can select and use target grammatical language items efficiently, effectively, andaccurately, based on the current content about “personal l",
+     "s": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "Revision 1",
+     "konu": "",
+     "cikti": "ENG.8.4.R3.Students can make sense of and derive meaning from the current content on “family life andhome with relationships, problems and solutions in the fami",
+     "s": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "unite": "Revision 2",
+     "konu": "",
+     "cikti": "ENG.8.6.V1.Students can select and use target vocabulary efficiently, effectively, and accurately, basedon the current content about “life in the world and cult",
+     "s": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "unite": "Revision 2",
+     "konu": "",
+     "cikti": "ENG.8.8.R3.Students can make sense of and derive meaning from the current content on “life in theuniverse and future with transport in the future; self-driving ",
+     "s": [
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "SCHOOL LIFE",
+     "konu": "",
+     "cikti": "ENG.9.1.R2. Students can bring information together about the current content on ''school life with students of different countries, nationalities, and language",
+     "s": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "unite": "SCHOOL LIFE",
+     "konu": "",
+     "cikti": "ENG.9.1.R3. Students can make sense of and derive meaning from the current content on ''school life with students of different countries, nationalities, and lan",
+     "s": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "SCHOOL LIFE",
+     "konu": "",
+     "cikti": "ENG.9.1.V1. Students can select and use target vocabulary efficiently, effectively, and accurately, based on the current content about ''school life with studen",
+     "s": [
+      0,
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "unite": "CLASSROOM LIFE",
+     "konu": "",
+     "cikti": "ENG.9.2.R2. Students can bring information together about the current content on ''classroom life with classmates, friendships, daily and study routines, habits",
+     "s": [
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "CLASSROOM LIFE",
+     "konu": "",
+     "cikti": "ENG.9.2.R3. Students can make sense of and derive meaning from the current content on ''classroom life with classmates, friendships, daily and study routines, h",
+     "s": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "CLASSROOM LIFE",
+     "konu": "",
+     "cikti": "ENG.9.2.V1. Students can select and use target vocabulary efficiently, effectively, and accurately, based on the current content about ''classroom life with cla",
+     "s": [
+      1,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "CLASSROOM LIFE",
+     "konu": "",
+     "cikti": "ENG.9.2.G1. Students can select and use target grammatical language items efficiently, effectively, and accurately, based on the current content about ''classro",
+     "s": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "unite": "CLASSROOM LIFE",
+     "konu": "",
+     "cikti": "ENG.9.2.W3. Students can construct new written content on ''classroom life with classmates, friendships, daily and study routines, habits, and activities'' base",
+     "s": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "CLASSROOM LIFE",
+     "konu": "",
+     "cikti": "ENG.9.2.W4. Students can practise producing written content based on the current theme ''classroom life with classmates, friendships, daily and study routines, ",
+     "s": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "unite": "PERSONAL LIFE: PHYSICAL APPEARANCE & PERSONALITY",
+     "konu": "",
+     "cikti": "ENG.9.3.R2. Students can bring information together about the current content on ''personal life with physical appearance in terms of physical features and pers",
+     "s": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "PERSONAL LIFE: PHYSICAL APPEARANCE & PERSONALITY",
+     "konu": "",
+     "cikti": "ENG.9.3.R3. Students can make sense of and derive meaning from the current content on ''personal life with physical appearance in terms of physical features and",
+     "s": [
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "unite": "PERSONAL LIFE: PHYSICAL APPEARANCE & PERSONALITY",
+     "konu": "",
+     "cikti": "ENG.9.3.V1. Students can select and use target vocabulary efficiently, effectively, and accurately, based on the current content about ''personal life with phys",
+     "s": [
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "PERSONAL LIFE: PHYSICAL APPEARANCE & PERSONALITY",
+     "konu": "",
+     "cikti": "ENG.9.3.G1. Students can select and use target grammatical language items efficiently, effectively, and accurately, based on the current content about ''persona",
+     "s": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "unite": "PERSONAL LIFE: PHYSICAL APPEARANCE & PERSONALITY",
+     "konu": "",
+     "cikti": "ENG.9.3.W3. Students can construct new written content on ''personal life with physical appearance in terms of physical features and personality in terms of per",
+     "s": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "unite": "PERSONAL LIFE: PHYSICAL APPEARANCE & PERSONALITY",
+     "konu": "",
+     "cikti": "ENG.9.3.W4. Students can practise producing written content based on the current theme ''personal life with physical appearance in terms of physical features an",
+     "s": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ "mebi": {
+  "Biyoloji": [
+   {
+    "id": "32fa0344-d02d-47bd-83c1-08dcd1721bab",
+    "unite": "Yasam Bilimi Biyoloji",
+    "konu": "Biyolojinin Önemi, Bilim ve Bilimin Doğası, Bilim Etiği"
+   },
+   {
+    "id": "bff0fadc-903a-4828-3aa3-08dcd702dbee",
+    "unite": "Yasam Bilimi Biyoloji",
+    "konu": "Canlıların Ortak Özellikleri, Virüsler"
+   },
+   {
+    "id": "0567a44c-0867-42d3-c2f3-08dcd706cac0",
+    "unite": "Temel Bilesenler Inorganik Molekuller",
+    "konu": "Su, Mineraller"
+   },
+   {
+    "id": "8de00854-e540-478c-c2f4-08dcd706cac0",
+    "unite": "Temel Bilesenler Organik Molekuller",
+    "konu": "Karbohidratlar, Lipitler, Proteinler"
+   },
+   {
+    "id": "198621b4-9a88-428b-8af3-08dcd6f4d9da",
+    "unite": "Temel Bilesenler Organik Molekuller",
+    "konu": "Enzimler"
+   },
+   {
+    "id": "a6447a80-e5fd-4936-2db7-08dcd70a6e4d",
+    "unite": "Hucrenin Organizasyonu",
+    "konu": "Organeller"
+   },
+   {
+    "id": "61a827b6-f030-4fd4-2db8-08dcd70a6e4d",
+    "unite": "Hucrenin Organizasyonu",
+    "konu": "Hücre Zarından Madde Geçişleri"
+   },
+   {
+    "id": "188cd106-914d-47b7-8af2-08dcd6f4d9da",
+    "unite": "Siniflandirma Ve Biyocesitlilik",
+    "konu": "Sınıflandırmada Temel Yaklaşımlar ve Modern Sınıflandırma"
+   },
+   {
+    "id": "f274f050-c038-4d08-5b7a-08dcd6f24f9a",
+    "unite": "Siniflandirma Ve Biyocesitlilik",
+    "konu": "Sınıflandırmada Üç Üst Âlem (Domain) Sistemi-Bakteriler, Arkeler"
+   },
+   {
+    "id": "95874619-d104-457b-5b7b-08dcd6f24f9a",
+    "unite": "Siniflandirma Ve Biyocesitlilik",
+    "konu": "Protista, Bitkiler, Mantarlar"
+   },
+   {
+    "id": "898e4973-940b-4e8b-da81-08dcd7052c39",
+    "unite": "Siniflandirma Ve Biyocesitlilik",
+    "konu": "Hayvanlar, Biyoçeşitlilik"
+   }
+  ],
+  "Coğrafya": [
+   {
+    "id": "23729151-ee8c-4f27-1f88-08dcc1da9fcf",
+    "unite": "Cografya Bilimi",
+    "konu": "Coğrafyanın Konusu ve Bölümleri"
+   },
+   {
+    "id": "b33f0f07-68c1-4e37-1f89-08dcc1da9fcf",
+    "unite": "Cografya Bilimi",
+    "konu": "Coğrafyanın Önemi ve Gelişimi"
+   },
+   {
+    "id": "4b9ebe46-2cb4-429c-1f8a-08dcc1da9fcf",
+    "unite": "Harita Okuryazarligi",
+    "konu": "Harita ve Coğrafi Koordinat"
+   },
+   {
+    "id": "8378ff2a-e4c7-4632-1f8b-08dcc1da9fcf",
+    "unite": "Harita Okuryazarligi",
+    "konu": "Harita Türleri ve Haritalarda Dağılışın Gösterilmesi"
+   },
+   {
+    "id": "6ab9d75a-6d3f-46d6-1f8c-08dcc1da9fcf",
+    "unite": "Harita Okuryazarligi",
+    "konu": "Haritada Yükselti ve Yer Şekilleri Nasıl Gösterilir?"
+   },
+   {
+    "id": "b4423f4f-670d-49a5-1f8d-08dcc1da9fcf",
+    "unite": "Harita Okuryazarligi",
+    "konu": "Türkiye'nin Coğrafi Konumu ve Mekânsal Bilgi Teknolojilerinin Bileşenleri"
+   },
+   {
+    "id": "9685b57f-0c8f-4061-e2d9-08dcc21cbbfd",
+    "unite": "Iklim Sistemi",
+    "konu": "Hava Olayları ve Ölçülmesi"
+   },
+   {
+    "id": "addaad29-13f8-426a-e2db-08dcc21cbbfd",
+    "unite": "Iklim Sistemi",
+    "konu": "İklim Sisteminin Değişkenleri (Sıcaklık)"
+   },
+   {
+    "id": "d5f3b586-7e56-4c6c-e2dc-08dcc21cbbfd",
+    "unite": "Iklim Sistemi",
+    "konu": "İklim Sisteminin Değişkenleri (Basınç, Rüzgârlar, Nemlilik, Yağış)"
+   },
+   {
+    "id": "61f6e60a-3549-49ce-e2dd-08dcc21cbbfd",
+    "unite": "Iklim Sistemi",
+    "konu": "İklim Türleri"
+   },
+   {
+    "id": "5b16f108-d2c4-4548-e2de-08dcc21cbbfd",
+    "unite": "Iklim Sistemi",
+    "konu": "İklim Sisteminde Yaşanan Değişiklikler"
+   },
+   {
+    "id": "8f4fd553-47e1-4858-e2df-08dcc21cbbfd",
+    "unite": "Nufus",
+    "konu": "Nüfusun Değişimi ve Geleceği"
+   },
+   {
+    "id": "0b5535f4-3ab0-405b-e2e0-08dcc21cbbfd",
+    "unite": "Nufus",
+    "konu": "Nüfusun Dağılışı ve Göçler"
+   },
+   {
+    "id": "3e98e6f4-974e-49d2-e2e1-08dcc21cbbfd",
+    "unite": "Nufus",
+    "konu": "Nüfus Piramitleri ve Nüfus Politikaları"
+   },
+   {
+    "id": "0287d774-48f0-4d89-e2e2-08dcc21cbbfd",
+    "unite": "Ekonomik Faaliyetler",
+    "konu": "Ekonomik Faaliyetleri Etkileyen Faktörler"
+   },
+   {
+    "id": "f25f8eed-3cfc-482f-e2e3-08dcc21cbbfd",
+    "unite": "Afetler",
+    "konu": "Afet ve Afet Yönetimi"
+   },
+   {
+    "id": "bb924c72-fa9b-42c9-e2e4-08dcc21cbbfd",
+    "unite": "Afetler",
+    "konu": "Afet Türleri ve Türkiye'de Afetler"
+   },
+   {
+    "id": "a0752a50-1252-4887-e2e5-08dcc21cbbfd",
+    "unite": "Bolgeler",
+    "konu": "Bölge ve Bölge Sınırı"
+   }
+  ],
+  "Din Kültürü ve Ahlak Bilgisi": [
+   {
+    "id": "fef193f3-e166-4aad-a982-08dde95c3d31",
+    "unite": "Allah Insan Iliskisi",
+    "konu": "İnsan ve İnsanın Yaratılışı"
+   },
+   {
+    "id": "ec3b9e2a-b900-424c-a983-08dde95c3d31",
+    "unite": "Allah Insan Iliskisi",
+    "konu": "Doğruyu Arayan Bir Varlık Olarak İnsan"
+   },
+   {
+    "id": "336cbdf0-303a-4715-a984-08dde95c3d31",
+    "unite": "Allah Insan Iliskisi",
+    "konu": "İbadet ve Dua Eden Bir Varlık Olarak İnsan"
+   },
+   {
+    "id": "1d3d095a-c7e6-45a3-a985-08dde95c3d31",
+    "unite": "Allah Insan Iliskisi",
+    "konu": "Kur'an'dan Mesajlar"
+   },
+   {
+    "id": "a9d917ce-5b1f-4218-0b9c-08de19401a0d",
+    "unite": "Islam Da Inanc Esaslari",
+    "konu": "İman ve İmanın Mahiyeti"
+   },
+   {
+    "id": "841ffe14-c7d9-4a3c-0b9d-08de19401a0d",
+    "unite": "Islam Da Inanc Esaslari",
+    "konu": "İslam'da İman Esasları"
+   },
+   {
+    "id": "7fe2d523-d0c2-4959-0b9e-08de19401a0d",
+    "unite": "Islam Da Inanc Esaslari",
+    "konu": "İmanın Bireye ve Topluma Kazandırdıkları"
+   },
+   {
+    "id": "f5e77699-8f52-4e5e-0b9f-08de19401a0d",
+    "unite": "Islam Da Inanc Esaslari",
+    "konu": "Kur'an'dan Mesajlar"
+   },
+   {
+    "id": "96635892-1758-4d8b-0ba0-08de19401a0d",
+    "unite": "Islam Da Ibadetler",
+    "konu": "İslam'da İbadetin Kapsamı"
+   },
+   {
+    "id": "f797375a-e479-4bd8-0ba1-08de19401a0d",
+    "unite": "Islam Da Ibadetler",
+    "konu": "İslam'da Temel İbadetler"
+   },
+   {
+    "id": "17403f69-ed3e-44ba-0ba2-08de19401a0d",
+    "unite": "Islam Da Ibadetler",
+    "konu": "İnsan ve İbadet"
+   },
+   {
+    "id": "9c52dd41-3110-40cd-0ba3-08de19401a0d",
+    "unite": "Islam Da Ibadetler",
+    "konu": "Kur'an'dan Mesajlar"
+   },
+   {
+    "id": "ad5ecdad-0a8c-467b-0ba4-08de19401a0d",
+    "unite": "Islam Da Ahlak Ilkeleri",
+    "konu": "İslam'da Ahlakın Mahiyeti"
+   },
+   {
+    "id": "a8422c96-d2ff-431d-0ba5-08de19401a0d",
+    "unite": "Islam Da Ahlak Ilkeleri",
+    "konu": "Ahlakın Temel Unsurları"
+   },
+   {
+    "id": "f546381a-2269-4aae-0ba6-08de19401a0d",
+    "unite": "Islam Da Ahlak Ilkeleri",
+    "konu": "Ahlaki Tutum ve Davranışlar"
+   },
+   {
+    "id": "c3907b3f-f70a-4b79-0ba7-08de19401a0d",
+    "unite": "Islam Da Ahlak Ilkeleri",
+    "konu": "Kur'an'dan Mesajlar"
+   },
+   {
+    "id": "d3a6c4ae-9c1b-4612-0ba8-08de19401a0d",
+    "unite": "Kur An A Gore Hz Muhammed",
+    "konu": "Hz. Muhammed'in Beşerî ve Peygamberlik Yönü"
+   },
+   {
+    "id": "acd3bca7-f046-4447-0ba9-08de19401a0d",
+    "unite": "Kur An A Gore Hz Muhammed",
+    "konu": "Hz. Muhammed'in Örnekliği"
+   },
+   {
+    "id": "229df148-df57-40b5-0baa-08de19401a0d",
+    "unite": "Kur An A Gore Hz Muhammed",
+    "konu": "Kültürümüzde Hz. Muhammed ve Ehlibeyt Sevgisi"
+   },
+   {
+    "id": "a9686f6b-614d-419e-0bab-08de19401a0d",
+    "unite": "Kur An A Gore Hz Muhammed",
+    "konu": "Kur'an'dan Mesajlar"
+   }
+  ],
+  "Fizik": [
+   {
+    "id": "22485974-d9a2-4c37-5f19-08dcd173a598",
+    "unite": "Fizik Bilimi Ve Kariyer Kesfi",
+    "konu": "Fizik Bilimi ve Kariyer Keşfi"
+   },
+   {
+    "id": "6daf58be-7fb1-418e-5423-08dcdd58d2c5",
+    "unite": "Kuvvet Ve Hareket",
+    "konu": "Fiziksel Nicelikler"
+   },
+   {
+    "id": "eb01fd80-a568-4964-3666-08dcdd596e5d",
+    "unite": "Kuvvet Ve Hareket",
+    "konu": "Vektörler"
+   },
+   {
+    "id": "e65a592e-f900-4e29-3667-08dcdd596e5d",
+    "unite": "Kuvvet Ve Hareket",
+    "konu": "Doğadaki Temel Kuvvetler"
+   },
+   {
+    "id": "66559fbb-496b-436d-3668-08dcdd596e5d",
+    "unite": "Kuvvet Ve Hareket",
+    "konu": "Hareket"
+   },
+   {
+    "id": "c088bf3b-9913-472a-efbd-08dcdd3fb878",
+    "unite": "Basinc",
+    "konu": "Basınç"
+   },
+   {
+    "id": "b8d5e461-c179-4784-efbe-08dcdd3fb878",
+    "unite": "Basinc",
+    "konu": "Sıvılarda Basınç"
+   },
+   {
+    "id": "626bec61-f31b-4edb-efbf-08dcdd3fb878",
+    "unite": "Basinc",
+    "konu": "Açık Hava Basıncı"
+   },
+   {
+    "id": "eb98e24b-4632-4613-efc0-08dcdd3fb878",
+    "unite": "Kaldirma Kuvveti",
+    "konu": "Kaldırma Kuvveti"
+   },
+   {
+    "id": "0d742d5c-0324-4843-efc1-08dcdd3fb878",
+    "unite": "Akiskan Basinci",
+    "konu": "Bernoulli İlkesi"
+   },
+   {
+    "id": "c6e31400-3f8c-491c-efc2-08dcdd3fb878",
+    "unite": "Isi Ve Sicaklik",
+    "konu": "Isı ve Sıcaklık Kavramları"
+   },
+   {
+    "id": "60264802-5e68-476d-efc3-08dcdd3fb878",
+    "unite": "Isi Ve Sicaklik",
+    "konu": "Hal Değişimi"
+   },
+   {
+    "id": "4276cc97-9efe-4252-efc4-08dcdd3fb878",
+    "unite": "Isi Ve Sicaklik",
+    "konu": "Isıl Denge"
+   },
+   {
+    "id": "8157e690-fbed-4d03-efc5-08dcdd3fb878",
+    "unite": "Isi Ve Sicaklik",
+    "konu": "Isı Aktarım Yolları ve Isı İletim Hızı"
+   }
+  ],
+  "Kimya": [
+   {
+    "id": "b54f0c92-45a3-4de0-f3f2-08dcc6677f76",
+    "unite": "Kimya Hayattir",
+    "konu": "Günlük Hayatta Kimya"
+   },
+   {
+    "id": "acdd17f3-4641-40ad-f3f3-08dcc6677f76",
+    "unite": "Kimya Hayattir",
+    "konu": "Kimyasal Maddelerin Kullanımı ve Güvenlik"
+   },
+   {
+    "id": "b4dc2d79-d83a-4712-5b75-08dcd6f24f9a",
+    "unite": "Atomdan Periyodik Tabloya",
+    "konu": "Atom Teorileri ve Atomun Temel Tanecikleri"
+   },
+   {
+    "id": "07872b00-b7f8-42b5-5b76-08dcd6f24f9a",
+    "unite": "Atomdan Periyodik Tabloya",
+    "konu": "Orbitaller ve Elektron Dağılımı"
+   },
+   {
+    "id": "b3c91296-3c56-448b-5b77-08dcd6f24f9a",
+    "unite": "Atomdan Periyodik Tabloya",
+    "konu": "Periyodik Tablo ve Gruplar"
+   },
+   {
+    "id": "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a",
+    "unite": "Atomdan Periyodik Tabloya",
+    "konu": "Periyodik Özelliklerin Değişimi"
+   },
+   {
+    "id": "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee",
+    "unite": "Etkileşimler",
+    "konu": "Etkileşim Türleri"
+   },
+   {
+    "id": "178cbadc-4ebc-41a1-fcc6-08dcc6906fee",
+    "unite": "Etkileşimler",
+    "konu": "Lewis Nokta Yapısı - Bileşiklerin Polarlığı - Apolarlığı"
+   },
+   {
+    "id": "c4e87a09-541a-4a5e-fcc7-08dcc6906fee",
+    "unite": "Etkileşimler",
+    "konu": "Bileşiklerin Adlandırılması"
+   },
+   {
+    "id": "dbcc44af-662a-46ae-fcc8-08dcc6906fee",
+    "unite": "Etkilesimden Maddeye",
+    "konu": "Moleküller Arası Etkileşimler"
+   },
+   {
+    "id": "70fecef5-4b0e-4723-fcca-08dcc6906fee",
+    "unite": "Etkilesimden Maddeye",
+    "konu": "Sıvılar ve Özellikleri"
+   },
+   {
+    "id": "3df5be93-23fb-49b4-d673-08dcc693a916",
+    "unite": "Nanoparcaciklar Ve Ekolojik Surdurulebilirlik",
+    "konu": "Nanoparçacıklar ve Ekolojik Sürdürülebilirlik"
+   },
+   {
+    "id": "9c79ac18-faa3-4906-8af1-08dcd6f4d9da",
+    "unite": "Nanoparcaciklar Ve Ekolojik Surdurulebilirlik",
+    "konu": "Metaller, Alaşımlar ve Metal Nanoparçacıklar"
+   }
+  ],
+  "Matematik": [
+   {
+    "id": "1ea3b1a9-9734-47af-fc1f-08dcd35e8b67",
+    "unite": "Gercek Sayilarin Uslu Ve Koklu Gosterimleri Ile Yapilan Islemler",
+    "konu": "Üslü ve Köklü Gösterimlerle Örüntüler"
+   },
+   {
+    "id": "357a70f6-94d1-4516-659b-08dcd886c2f4",
+    "unite": "Gercek Sayilarin Uslu Ve Koklu Gosterimleri Ile Yapilan Islemler",
+    "konu": "Üslü ve Köklü Gösterimlerde Önermeler"
+   },
+   {
+    "id": "d5e13c32-7dbc-486a-0f63-08dcd95de321",
+    "unite": "Sayi Kumeleri Ve Islem Ozellikleri",
+    "konu": "Sayı Kümeleri"
+   },
+   {
+    "id": "83484b52-4b01-4d1c-0f64-08dcd95de321",
+    "unite": "Sayi Kumeleri Ve Islem Ozellikleri",
+    "konu": "İşlem Özellikleri ve Cebirsel Gösterim"
+   },
+   {
+    "id": "57d6b9af-0719-406f-0e84-08dcd961fedc",
+    "unite": "Gercek Sayilarda Tanimli Dogrusal Fonksiyonlar Ve Mutlak Deger Fonksiyonlarinin Nitel Ozellikleri",
+    "konu": "Doğrusal Fonksiyonlar"
+   },
+   {
+    "id": "def21f6c-840f-4570-0e86-08dcd961fedc",
+    "unite": "Gercek Sayilarda Tanimli Dogrusal Fonksiyonlar Ve Mutlak Deger Fonksiyonlarinin Nitel Ozellikleri",
+    "konu": "Mutlak Değer Fonksiyonu"
+   },
+   {
+    "id": "d435d892-8a45-4cfe-53b8-08dcf8d40bb6",
+    "unite": "Dogrusal Fonksiyonlarla Ifade Edilen Denklem Ve Esitsizlikler",
+    "konu": "Denklem ve Eşitsizlikler"
+   },
+   {
+    "id": "2951ab46-dab5-4df8-b497-08dcf8d44298",
+    "unite": "Ucgende Aci Ve Kenarla Ilgili Ozellikler",
+    "konu": "Üçgende Açı ve Kenar İlişkileri"
+   },
+   {
+    "id": "3e4dcc27-01b6-4c70-054b-08dcf8d54a2c",
+    "unite": "Geometrik Sekillerin Yansima Oteleme Ve Donme Donusumleri Sonrasi Gorunusu Ve Ozellikleri",
+    "konu": "Geometrik Dönüşümler ve Motifler"
+   },
+   {
+    "id": "0ebe657d-e6d0-4a20-054c-08dcf8d54a2c",
+    "unite": "Geometrik Sekillerin Yansima Oteleme Ve Donme Donusumleri Sonrasi Gorunusu Ve Ozellikleri",
+    "konu": "Üçgenlerde Eşlik ve Benzerlik"
+   },
+   {
+    "id": "945186b0-d62a-4c5c-054d-08dcf8d54a2c",
+    "unite": "Geometrik Sekillerin Yansima Oteleme Ve Donme Donusumleri Sonrasi Gorunusu Ve Ozellikleri",
+    "konu": "Eşlik ve Benzerlik Uygulamaları"
+   },
+   {
+    "id": "782121d3-5fed-441e-054e-08dcf8d54a2c",
+    "unite": "Geometrik Sekillerin Yansima Oteleme Ve Donme Donusumleri Sonrasi Gorunusu Ve Ozellikleri",
+    "konu": "Tales, Öklid ve Pisagor Teoremleri"
+   },
+   {
+    "id": "9d4efd3b-09df-4d9b-bed8-08dcf8d8a1bc",
+    "unite": "Algoritma Temelli Problemler",
+    "konu": "Algoritma Temelli Olası Çözüm Stratejileri"
+   },
+   {
+    "id": "d944f55b-cbfe-40e9-bed9-08dcf8d8a1bc",
+    "unite": "Mantik Baglaclari Ve Niceleyiciler",
+    "konu": "Mantık Bağlaçları ve Niceleyicilerin Çözümlenmesi"
+   },
+   {
+    "id": "7b7c3b48-b737-4eb3-beda-08dcf8d8a1bc",
+    "unite": "Mantik Baglaclari Ve Niceleyiciler",
+    "konu": "Mantık Bağlaçları ve Niceleyicilerin Algoritmada Kullanımı"
+   },
+   {
+    "id": "780ce9b2-f102-4f1d-bed7-08dcf8d8a1bc",
+    "unite": "Algoritma Temelli Problemler",
+    "konu": "Algoritmik Dil"
+   },
+   {
+    "id": "155d448c-a767-4e32-bedf-08dcf8d8a1bc",
+    "unite": "Tek Nicel Degisken Iceren Istatistiksel Problemi Olusturma Verileri Toplama Analiz Ve Degerlendirme",
+    "konu": "Tek Nicel Değişkenli Veri Dağılımları"
+   },
+   {
+    "id": "068b7626-fae1-483b-bee0-08dcf8d8a1bc",
+    "unite": "Olaylarin Deneysel Ve Teorik Olasiligini Iliskilendirme",
+    "konu": "Deneysel Olasılık"
+   },
+   {
+    "id": "213a8200-b7c1-4c78-9574-08dcf8db1978",
+    "unite": "Olaylarin Deneysel Ve Teorik Olasiligini Iliskilendirme",
+    "konu": "Teorik Olasılık"
+   }
+  ],
+  "Tarih": [
+   {
+    "id": "4f54b6b8-0d0a-41e2-e99b-08dce2dab3fc",
+    "unite": "Gecmisin Insa Surecinde Tarih",
+    "konu": "Tarih Öğrenmenin Faydaları"
+   },
+   {
+    "id": "bf9ed438-ce04-452a-e99c-08dce2dab3fc",
+    "unite": "Gecmisin Insa Surecinde Tarih",
+    "konu": "Tarihin Doğası"
+   },
+   {
+    "id": "1342dde3-8303-4b36-e99d-08dce2dab3fc",
+    "unite": "Gecmisin Insa Surecinde Tarih",
+    "konu": "Tarihsel Bilginin Üretim Süreci"
+   },
+   {
+    "id": "0bc1ad9e-e82a-4b6b-e99e-08dce2dab3fc",
+    "unite": "Gecmisin Insa Surecinde Tarih",
+    "konu": "Tarih Araştırma ve Yazımında Dijital Dönüşüm"
+   },
+   {
+    "id": "cf11f631-bb0a-49a2-e99f-08dce2dab3fc",
+    "unite": "Eski Cag Medeniyetleri",
+    "konu": "Tarım Devrimi'nin Eski Çağ'a Etkileri"
+   },
+   {
+    "id": "d16bb35b-46e3-49c0-e9a2-08dce2dab3fc",
+    "unite": "Eski Cag Medeniyetleri",
+    "konu": "Eski Çağ'da Hukuk"
+   },
+   {
+    "id": "941daa70-dc85-4cc2-e9a3-08dce2dab3fc",
+    "unite": "Eski Cag Medeniyetleri",
+    "konu": "Eski Çağ'da İnanç, Bilim ve Sanat"
+   },
+   {
+    "id": "cf59b3ed-cca5-4e21-e9a4-08dce2dab3fc",
+    "unite": "Eski Cag Medeniyetleri",
+    "konu": "Türklerde Konargöçer Yaşam"
+   },
+   {
+    "id": "11cbd1ac-2b4e-4cd3-e9a5-08dce2dab3fc",
+    "unite": "Orta Cag Medeniyetleri",
+    "konu": "Orta Çağ'daki Kitlesel Göçler"
+   },
+   {
+    "id": "e76cf429-52e5-470a-e9a6-08dce2dab3fc",
+    "unite": "Orta Cag Medeniyetleri",
+    "konu": "Orta Çağ'daki Siyasi Ve Askerî Gelişmeler -I"
+   },
+   {
+    "id": "c59896f9-3f84-4fdd-e9a7-08dce2dab3fc",
+    "unite": "Orta Cag Medeniyetleri",
+    "konu": "Orta Çağ'daki Siyasi Ve Askerî Gelişmeler -II"
+   },
+   {
+    "id": "ed1341a4-6107-47ab-e9a8-08dce2dab3fc",
+    "unite": "Orta Cag Medeniyetleri",
+    "konu": "Orta Çağ'da Ticaret Yolları"
+   },
+   {
+    "id": "0985b2b8-9a04-409e-e9a9-08dce2dab3fc",
+    "unite": "Orta Cag Medeniyetleri",
+    "konu": "Orta Çağ'da Bilim, Kültür ve Sanat"
+   }
+  ],
+  "Türk Dili ve Edebiyatı": [
+   {
+    "id": "a1636e40-c316-4b96-4ff3-08dcd25a64d3",
+    "unite": "Sozun Inceligi",
+    "konu": "Okuma-1"
+   },
+   {
+    "id": "cc4dc270-c2e4-45b6-4ff4-08dcd25a64d3",
+    "unite": "Sozun Inceligi",
+    "konu": "Okuma-2"
+   },
+   {
+    "id": "d00747d7-acb9-4f04-1bb6-08dcec4d0520",
+    "unite": "Sozun Inceligi",
+    "konu": "Yazma"
+   },
+   {
+    "id": "68a7960a-12e3-4f2a-1bb7-08dcec4d0520",
+    "unite": "Sozun Inceligi",
+    "konu": "Dinleme/İzleme"
+   },
+   {
+    "id": "bf8ac783-c347-4f9e-1bb8-08dcec4d0520",
+    "unite": "Sozun Inceligi",
+    "konu": "Konuşma"
+   },
+   {
+    "id": "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3",
+    "unite": "Anlam Arayisi",
+    "konu": "Okuma-1"
+   },
+   {
+    "id": "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3",
+    "unite": "Anlam Arayisi",
+    "konu": "Okuma-2"
+   },
+   {
+    "id": "1034da93-3b8f-4c51-1bbd-08dcec4d0520",
+    "unite": "Anlam Arayisi",
+    "konu": "Konuşma"
+   },
+   {
+    "id": "738fd015-dd0f-4923-1bbc-08dcec4d0520",
+    "unite": "Anlam Arayisi",
+    "konu": "Dinleme/İzleme"
+   },
+   {
+    "id": "a30bd38b-9a23-414a-1bbb-08dcec4d0520",
+    "unite": "Anlam Arayisi",
+    "konu": "Yazma"
+   },
+   {
+    "id": "078fcde7-fc86-4773-4fff-08dcd25a64d3",
+    "unite": "Anlamin Yapi Taslari",
+    "konu": "Okuma-1"
+   },
+   {
+    "id": "d289506e-03b9-4455-5000-08dcd25a64d3",
+    "unite": "Anlamin Yapi Taslari",
+    "konu": "Okuma-2"
+   },
+   {
+    "id": "113f4028-969a-429a-dc2b-08dcec4d30a7",
+    "unite": "Anlamin Yapi Taslari",
+    "konu": "Konuşma"
+   },
+   {
+    "id": "b08072f4-612d-4c3d-1bc1-08dcec4d0520",
+    "unite": "Anlamin Yapi Taslari",
+    "konu": "Dinleme/İzleme"
+   },
+   {
+    "id": "673ad714-8b9b-4e63-1bc0-08dcec4d0520",
+    "unite": "Anlamin Yapi Taslari",
+    "konu": "Yazma"
+   },
+   {
+    "id": "35011a5d-7669-4a48-e58d-08dcd25b296d",
+    "unite": "Dilin Zenginligi",
+    "konu": "Okuma-1"
+   },
+   {
+    "id": "00d006a8-4b56-4b6a-e58e-08dcd25b296d",
+    "unite": "Dilin Zenginligi",
+    "konu": "Okuma-2"
+   },
+   {
+    "id": "a9542e79-efdd-4071-dc30-08dcec4d30a7",
+    "unite": "Dilin Zenginligi",
+    "konu": "Konuşma"
+   },
+   {
+    "id": "79e20983-cff3-4586-dc2f-08dcec4d30a7",
+    "unite": "Dilin Zenginligi",
+    "konu": "Dinleme/İzleme"
+   },
+   {
+    "id": "e91f520c-5e4a-4dd7-dc2e-08dcec4d30a7",
+    "unite": "Dilin Zenginligi",
+    "konu": "Yazma"
+   }
+  ],
+  "İngilizce": [
+   {
+    "id": "5f7f21f6-a89a-47a6-cb45-08dde0b257e4",
+    "unite": "Theme 1 School Life",
+    "konu": "9.1. PART 1: Listening & Watching, Pronunciation, Vocabulary, Grammaring"
+   },
+   {
+    "id": "df528b47-24b0-4b65-2e1e-08dde3400bd5",
+    "unite": "Theme 1 School Life",
+    "konu": "9.1. PART 2: Reading, Writing, Speaking"
+   },
+   {
+    "id": "ec0b031a-fbd1-479a-2e1c-08dde3400bd5",
+    "unite": "Theme 2 Classroom Life",
+    "konu": "9.2. PART 1: Listening & Watching, Pronunciation, Vocabulary, Grammaring"
+   },
+   {
+    "id": "694876db-adba-423a-2e1d-08dde3400bd5",
+    "unite": "Theme 2 Classroom Life",
+    "konu": "9.2. PART 2: Reading, Writing, Speaking"
+   },
+   {
+    "id": "3a468c65-77d6-4e5a-cd36-08dde8c08e90",
+    "unite": "Theme 3 Personal Life Physical Appearance Personality",
+    "konu": "9.3. PART 1: Listening & Watching, Pronunciation, Vocabulary, Grammaring"
+   },
+   {
+    "id": "eac957ad-bc68-44a7-cd37-08dde8c08e90",
+    "unite": "Theme 3 Personal Life Physical Appearance Personality",
+    "konu": "9.3. PART 2: Reading, Writing, Speaking"
+   },
+   {
+    "id": "b81267d0-524b-4b90-d1cc-08dded344763",
+    "unite": "Theme 4 Family Life",
+    "konu": "9.4. PART 1: Listening & Watching, Pronunciation, Vocabulary, Grammaring"
+   },
+   {
+    "id": "021e1316-2a41-42f8-d1cd-08dded344763",
+    "unite": "Theme 4 Family Life",
+    "konu": "9.4. PART 2: Reading, Writing, Speaking"
+   },
+   {
+    "id": "f90fd334-aefb-42cf-888e-08ddf09ed54f",
+    "unite": "Theme 5 Life In The House Neighbourhood",
+    "konu": "9.5. PART 1: Listening & Watching, Pronunciation, Vocabulary, Grammaring"
+   },
+   {
+    "id": "65b3718a-012e-49fd-888f-08ddf09ed54f",
+    "unite": "Theme 5 Life In The House Neighbourhood",
+    "konu": "9.5. PART 2: Reading, Writing, Speaking"
+   },
+   {
+    "id": "e2b34130-cd04-4c0b-8b66-08de026d7d31",
+    "unite": "Theme 6 Life In The City Country",
+    "konu": "9.6. PART 1: Listening & Watching, Pronunciation, Vocabulary, Grammaring"
+   },
+   {
+    "id": "0cc51afb-808c-4e78-8b67-08de026d7d31",
+    "unite": "Theme 6 Life In The City Country",
+    "konu": "9.6. PART 2: Reading, Writing, Speaking"
+   },
+   {
+    "id": "09e13f05-30af-449a-346f-08de17947bd9",
+    "unite": "Theme 7 Life In The World Nature",
+    "konu": "9.7. PART 1: Listening & Watching, Pronunciation, Vocabulary, Grammaring"
+   },
+   {
+    "id": "710887e6-9a32-4a7b-3470-08de17947bd9",
+    "unite": "Theme 7 Life In The World Nature",
+    "konu": "9.7. PART 2: Reading, Writing, Speaking"
+   },
+   {
+    "id": "823df4f3-e57c-4753-7bb7-08de1bd434e2",
+    "unite": "Theme 8 Life In The Universe Future",
+    "konu": "9.8. PART 1: Listening & Watching, Pronunciation, Vocabulary, Grammaring"
+   },
+   {
+    "id": "8bac1837-8117-4bd8-7bb8-08de1bd434e2",
+    "unite": "Theme 8 Life In The Universe Future",
+    "konu": "9.8. PART 2: Reading, Writing, Speaking"
+   }
+  ]
+ }
+}
