@@ -2031,11 +2031,11 @@
   }
  ],
  "uygulama": {
-  "kod": 20,
-  "ad": "0.9.1",
-  "not": "Her sınav konusunda kaç soru çıkacağı görünüyor. Konuya dokununca senaryo senaryo dağılım açılıyor.",
-  "dosya": "surum/dogu-takip-20.bin",
-  "sha256": "45397bdf754cd48655cb5f4238b8846ede0d71481623dc1f91a6e7981493a59b"
+  "kod": 21,
+  "ad": "0.9.2",
+  "not": "Daha koyu ve sakin renkler. Parlak lacivertin yerine füme geldi, gece modu koyu griye döndü.",
+  "dosya": "surum/dogu-takip-21.bin",
+  "sha256": "138580e51180c6af6e6f0f1d0caed54e7af652b5dfb32ffa5836894fdf229c30"
  },
  "meb": [
   {
