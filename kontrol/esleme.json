@@ -1,0 +1,174 @@
+{
+ "aciklama": "Uygulamadaki konu anahtarı (MEBİ kimliği ya da adın parçası) -> MEB öğrenme çıktısı kodunun parçaları. Türk Dili kodlarının başındaki rakam temadır.",
+ "dersler": {
+  "Biyoloji": {
+   "32fa0344-d02d-47bd-83c1-08dcd1721bab": [
+    "9.1.1.",
+    "9.1.2."
+   ],
+   "bff0fadc-903a-4828-3aa3-08dcd702dbee": [
+    "9.1.4."
+   ],
+   "0567a44c-0867-42d3-c2f3-08dcd706cac0": [
+    "9.1.5."
+   ]
+  },
+  "Coğrafya": {
+   "b4423f4f-670d-49a5-1f8d-08dcc1da9fcf": [
+    "9.2.2.",
+    "9.2.3."
+   ],
+   "9685b57f-0c8f-4061-e2d9-08dcc21cbbfd": [
+    "9.3.1."
+   ],
+   "İklim Sisteminin Bileşenleri": [
+    "9.3.2."
+   ],
+   "addaad29-13f8-426a-e2db-08dcc21cbbfd": [
+    "9.3.2."
+   ],
+   "d5f3b586-7e56-4c6c-e2dc-08dcc21cbbfd": [
+    "9.3.2."
+   ],
+   "61f6e60a-3549-49ce-e2dd-08dcc21cbbfd": [
+    "9.3.3."
+   ],
+   "5b16f108-d2c4-4548-e2de-08dcc21cbbfd": [
+    "9.3.4."
+   ]
+  },
+  "Din Kültürü ve Ahlak Bilgisi": {
+   "ec3b9e2a-b900-424c-a983-08dde95c3d31": [
+    "9.1.2."
+   ],
+   "336cbdf0-303a-4715-a984-08dde95c3d31": [
+    "9.1.3."
+   ],
+   "1d3d095a-c7e6-45a3-a985-08dde95c3d31": [
+    "9.1.4."
+   ],
+   "a9d917ce-5b1f-4218-0b9c-08de19401a0d": [
+    "9.2.1."
+   ],
+   "841ffe14-c7d9-4a3c-0b9d-08de19401a0d": [
+    "9.2.2."
+   ],
+   "7fe2d523-d0c2-4959-0b9e-08de19401a0d": [
+    "9.2.3."
+   ],
+   "f5e77699-8f52-4e5e-0b9f-08de19401a0d": [
+    "9.2.4."
+   ],
+   "96635892-1758-4d8b-0ba0-08de19401a0d": [
+    "9.3.1."
+   ]
+  },
+  "Fizik": {
+   "22485974-d9a2-4c37-5f19-08dcd173a598": [
+    "9.1.2.",
+    "9.1.4."
+   ],
+   "6daf58be-7fb1-418e-5423-08dcdd58d2c5": [
+    "9.2.1.",
+    "9.2.2."
+   ],
+   "eb01fd80-a568-4964-3666-08dcdd596e5d": [
+    "9.2.3.",
+    "9.2.4."
+   ],
+   "e65a592e-f900-4e29-3667-08dcdd596e5d": [
+    "9.2.5."
+   ],
+   "66559fbb-496b-436d-3668-08dcdd596e5d": [
+    "9.2.6.",
+    "9.2.7."
+   ]
+  },
+  "Kimya": {
+   "b4dc2d79-d83a-4712-5b75-08dcd6f24f9a": [
+    "9.1.3."
+   ],
+   "07872b00-b7f8-42b5-5b76-08dcd6f24f9a": [
+    "9.1.4.",
+    "9.1.5."
+   ],
+   "b3c91296-3c56-448b-5b77-08dcd6f24f9a": [
+    "9.1.6."
+   ],
+   "İyon Oluşumu": [
+    "9.1.7."
+   ],
+   "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a": [
+    "9.1.8."
+   ],
+   "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee": [
+    "9.2.1.",
+    "9.2.2.",
+    "9.2.3."
+   ]
+  },
+  "Tarih": {
+   "4f54b6b8-0d0a-41e2-e99b-08dce2dab3fc": [
+    "9.1.1."
+   ],
+   "bf9ed438-ce04-452a-e99c-08dce2dab3fc": [
+    "9.1.2."
+   ],
+   "1342dde3-8303-4b36-e99d-08dce2dab3fc": [
+    "9.1.3."
+   ],
+   "0bc1ad9e-e82a-4b6b-e99e-08dce2dab3fc": [
+    "9.1.4."
+   ],
+   "cf11f631-bb0a-49a2-e99f-08dce2dab3fc": [
+    "9.2.1."
+   ],
+   "Yönetenler ve Savaşanlar": [
+    "9.2.2."
+   ]
+  },
+  "Türk Dili ve Edebiyatı": {
+   "a1636e40-c316-4b96-4ff3-08dcd25a64d3": [
+    "1 TDE2"
+   ],
+   "cc4dc270-c2e4-45b6-4ff4-08dcd25a64d3": [
+    "1 TDE2"
+   ],
+   "d00747d7-acb9-4f04-1bb6-08dcec4d0520": [
+    "1 TDE4"
+   ],
+   "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3": [
+    "2 TDE2"
+   ],
+   "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3": [
+    "2 TDE2"
+   ]
+  },
+  "İngilizce": {
+   "5f7f21f6-a89a-47a6-cb45-08dde0b257e4": [
+    "ENG.9.1.V",
+    "ENG.9.1.G"
+   ],
+   "df528b47-24b0-4b65-2e1e-08dde3400bd5": [
+    "ENG.9.1.R",
+    "ENG.9.1.W"
+   ],
+   "ec0b031a-fbd1-479a-2e1c-08dde3400bd5": [
+    "ENG.9.2.V",
+    "ENG.9.2.G"
+   ],
+   "694876db-adba-423a-2e1d-08dde3400bd5": [
+    "ENG.9.2.R",
+    "ENG.9.2.W"
+   ],
+   "3a468c65-77d6-4e5a-cd36-08dde8c08e90": [
+    "ENG.9.3.V",
+    "ENG.9.3.G"
+   ],
+   "eac957ad-bc68-44a7-cd37-08dde8c08e90": [
+    "ENG.9.3.R",
+    "ENG.9.3.W"
+   ]
+  }
+ }
+}
