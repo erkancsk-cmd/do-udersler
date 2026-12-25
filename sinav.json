@@ -6,7 +6,7 @@
  "exams": [
   {
    "ders": "Biyoloji",
-   "tarih": null,
+   "tarih": "2027-01-05",
    "not": null,
    "ids": [
     "32fa0344-d02d-47bd-83c1-08dcd1721bab",
@@ -19,7 +19,7 @@
   },
   {
    "ders": "Coğrafya",
-   "tarih": null,
+   "tarih": "2027-01-07",
    "not": null,
    "ids": [
     "b4423f4f-670d-49a5-1f8d-08dcc1da9fcf",
@@ -37,7 +37,7 @@
   },
   {
    "ders": "Din Kültürü ve Ahlak Bilgisi",
-   "tarih": null,
+   "tarih": "2027-01-08",
    "not": null,
    "ids": [
     "ec3b9e2a-b900-424c-a983-08dde95c3d31",
@@ -55,7 +55,7 @@
   },
   {
    "ders": "Fizik",
-   "tarih": null,
+   "tarih": "2027-01-04",
    "not": null,
    "ids": [
     "22485974-d9a2-4c37-5f19-08dcd173a598",
@@ -70,7 +70,7 @@
   },
   {
    "ders": "Kimya",
-   "tarih": null,
+   "tarih": "2027-01-07",
    "not": null,
    "ids": [],
    "units": [
@@ -93,7 +93,7 @@
   },
   {
    "ders": "Tarih",
-   "tarih": null,
+   "tarih": "2027-01-05",
    "not": null,
    "ids": [
     "4f54b6b8-0d0a-41e2-e99b-08dce2dab3fc",
@@ -110,7 +110,7 @@
   },
   {
    "ders": "Türk Dili ve Edebiyatı",
-   "tarih": null,
+   "tarih": "2027-01-08",
    "not": null,
    "ids": [
     "a1636e40-c316-4b96-4ff3-08dcd25a64d3",
@@ -125,7 +125,7 @@
   },
   {
    "ders": "İngilizce",
-   "tarih": null,
+   "tarih": "2027-01-11",
    "not": null,
    "ids": [
     "5f7f21f6-a89a-47a6-cb45-08dde0b257e4",
@@ -146,10 +146,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 13,
-  "ad": "0.8",
-  "not": "Video atlandığında ve günün dersi hiç açılmadığında sesli bildirim gelir. Menüden sesi deneyebilirsiniz.",
-  "dosya": "surum/dogu-takip-13.bin",
-  "sha256": "e3cd6d582ef8c91b73f19c9b1ed3fc1a700c3c226b679060cc461e1c2a12bdd3"
+  "kod": 14,
+  "ad": "0.8.1",
+  "not": "Bütün sınav tarihleri eklendi, sınav hatırlatmaları düzeltildi. Yeni tarihler telefona daha hızlı gelir.",
+  "dosya": "surum/dogu-takip-14.bin",
+  "sha256": "37e0e034059c0cf3e0139723e2462faf32df5d389220daf36feae6daf296eb5d"
  }
 }
