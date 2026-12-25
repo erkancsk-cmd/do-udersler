@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-23",
+ "guncelleme": "2026-12-25",
  "donem": "1. dönem 2. ortak sınav",
  "son": "2027-01-15",
  "exams": [
@@ -146,10 +146,10 @@
  "tatil": [],
  "notes": [],
  "uygulama": {
-  "kod": 12,
-  "ad": "0.7",
-  "not": "Eklentiden veri gelmezse bilgiler MEBİ'den gösterilir. Grafikte bir güne dokununca o günün çalışması açılır.",
-  "dosya": "surum/dogu-takip-12.bin",
-  "sha256": "a8278ced144844ac1361770907d78c6618472fcc0de5df16245179b4cc586836"
+  "kod": 13,
+  "ad": "0.8",
+  "not": "Video atlandığında ve günün dersi hiç açılmadığında sesli bildirim gelir. Menüden sesi deneyebilirsiniz.",
+  "dosya": "surum/dogu-takip-13.bin",
+  "sha256": "e3cd6d582ef8c91b73f19c9b1ed3fc1a700c3c226b679060cc461e1c2a12bdd3"
  }
 }
