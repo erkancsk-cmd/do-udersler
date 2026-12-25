@@ -223,12 +223,1729 @@
   }
  ],
  "tatil": [],
- "notes": [],
+ "notes": [
+  {
+   "ders": "Fizik",
+   "konu": "Fizik Biliminin Alt Dalları ve Kariyer Keşfi",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Fizik sekiz alt dala ayrılır. Bu konudan iki tür soru gelir: verilen bir olayın hangi alt dalla ilgili olduğunu bulmak ve bir bilim kurumunda hangi fizik çalışmalarının, hangi mesleklerin olduğunu söylemek.",
+   "noktalar": [
+    "Mekanik: kuvvet, hareket ve denge (köprünün dengesi, arabanın hareketi).",
+    "Termodinamik: ısı, sıcaklık ve enerji aktarımı (buzdolabı, motor, termos).",
+    "Elektromanyetizma: elektrik yükü, akım ve mıknatıs (elektrik motoru, pusula).",
+    "Optik: ışık ve ışık olayları (gözlük, ayna, teleskop).",
+    "Katıhal fiziği: kristal yapılı katılar ve yarı iletkenler (işlemci, LED, güneş pili).",
+    "Atom fiziği: atomun yapısı ve atomların etkileşimi (lazer, atom saati).",
+    "Nükleer fizik: atom çekirdeği (nükleer santral, radyoaktiflik).",
+    "Yüksek enerji ve plazma fiziği: atom altı parçacıklar ve maddenin plazma hâli (parçacık hızlandırıcı, Güneş, yıldırım).",
+    "Türkiye'deki kurumlar: TÜBİTAK (bilimsel araştırma ve destek), ASELSAN (savunma elektroniği), TUA (uzay), TENMAK (enerji, nükleer ve maden), MTA (maden ve yer bilimleri).",
+    "Yurt dışındaki kurumlar: CERN (parçacık fiziği), NASA (ABD'nin uzay kurumu), ESA (Avrupa'nın uzay kurumu)."
+   ],
+   "dikkat": [
+    "Atom fiziği ile nükleer fizik karışır. Olay atomun bütünüyle ya da elektronlarla ilgiliyse atom fiziği, çekirdekle ilgiliyse nükleer fiziktir.",
+    "Bir araç birden çok alt dalla ilgili olabilir. Soruda aracın hangi özelliğinin anlatıldığına bak: arabanın hızlanması mekanik, motorun ısınması termodinamiktir.",
+    "Kariyer sorusunda yalnız kurumun adını yazmak yetmez. Kurum + yaptığı iş + fizikle bağı + meslek sırasıyla yaz."
+   ],
+   "soru": "Bir elektrikli otomobil için hangi alt dalın öne çıktığını yazınız.\na) Farların ışığı yola yönlendirmesi\nb) Bataryanın ısınmaması için soğutulması\nc) Fren yapınca aracın yavaşlayıp durması\nç) Motorda akım ve mıknatıs etkisiyle dönme olması\nd) Bu aracı geliştiren bir kurumda çalışacak iki mesleği, fizikle bağını kurarak yazınız.",
+   "cozum": "a) Işığın yönlendirilmesi → Optik\nb) Isı aktarımı → Termodinamik\nc) Kuvvet ve hareket → Mekanik\nç) Akım ve mıknatıs → Elektromanyetizma\nd) Örnek: Elektrik-elektronik mühendisi motoru ve bataryayı tasarlar, elektromanyetizma bilgisini kullanır. Makine mühendisi frenleri ve gövdeyi tasarlar, mekanik bilgisini kullanır.",
+   "ids": [
+    "22485974-d9a2-4c37-5f19-08dcd173a598"
+   ]
+  },
+  {
+   "ders": "Fizik",
+   "konu": "Temel, Türetilmiş, Skaler ve Vektörel Nicelikler",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Ölçülebilen her özellik bir fiziksel niceliktir. Nicelikler iki ayrı şekilde sınıflandırılır: başka niceliklerden elde edilip edilmediğine göre temel ya da türetilmiş, yönü olup olmadığına göre skaler ya da vektörel.",
+   "noktalar": [
+    "Temel nicelikler yalnızca yedi tanedir: uzunluk (metre, m), kütle (kilogram, kg), zaman (saniye, s), elektrik akımı (amper, A), sıcaklık (kelvin, K), madde miktarı (mol), ışık şiddeti (kandela, cd).",
+    "Bu yedi tanenin dışında kalan her nicelik türetilmiştir. Örnek: sürat (m/s), yoğunluk (kg/m³), kuvvet (newton, N), enerji (joule, J).",
+    "Skaler nicelik sayı ve birimle tamamlanır: kütle, zaman, sıcaklık, alınan yol, sürat, enerji.",
+    "Vektörel nicelikte sayı ve birimin yanında yön de gerekir: kuvvet, ağırlık, yer değiştirme, hız, ivme.",
+    "İki sınıflandırma birbirinden bağımsızdır. Örneğin sürat hem türetilmiş hem skalerdir, kuvvet hem türetilmiş hem vektöreldir."
+   ],
+   "dikkat": [
+    "Tabloda SI birimi isteniyorsa verilen birimi olduğu gibi yazma. Santimetre verilse de SI birimi metredir, dakika verilse de saniyedir, ton ya da gram verilse de kilogramdır.",
+    "Newton tek harfle yazıldığı için temel birim sanılır. Kuvvet türetilmiştir: 1 N = 1 kg·m/s².",
+    "Sıcaklığın SI birimi °C değil kelvindir.",
+    "Kütle skaler, ağırlık vektöreldir. Ağırlık bir kuvvettir ve birimi newtondur.",
+    "Sürat skaler, hız vektöreldir. Yön söyleniyorsa hızdan söz ediliyordur."
+   ],
+   "soru": "Bir drone'un kütlesi 800 g, uçuş süresi 12 dakika, bataryadan çekilen akım 5 A, yukarı doğru uygulanan kaldırma kuvveti 9 N'dur.\na) Her niceliğin SI birimini yazınız.\nb) Temel mi türetilmiş mi olduklarını yazınız.\nc) Hangisi vektöreldir? Nereden anladınız?",
+   "cozum": "a) Kütle kilogram, süre saniye, akım amper, kuvvet newton.\nb) Kütle, süre ve akım temel; kuvvet türetilmiştir (1 N = 1 kg·m/s²).\nc) Kuvvet vektöreldir. Büyüklüğü (9 N) yanında yönü de (yukarı) vardır. Diğerleri yalnız sayı ve birimle tam olarak anlatılır.",
+   "ids": [
+    "6daf58be-7fb1-418e-5423-08dcdd58d2c5"
+   ]
+  },
+  {
+   "ders": "Fizik",
+   "konu": "Vektörler: Yön, Büyüklük, Toplama ve Bileşenler",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Vektör, büyüklüğü ve yönü olan bir oktur. Bu konu bütün senaryolarda var ve iki beceri istenir: aynı doğrultudaki vektörleri karşılaştırmak ve vektörleri toplayıp bileşkeyi bulmak.",
+   "noktalar": [
+    "Eşit vektörler: hem büyüklükleri hem yönleri aynıdır. Başlangıç noktalarının farklı olması eşitliği bozmaz.",
+    "Zıt vektörler: büyüklükleri aynı, yönleri terstir. A = −B diye yazılır.",
+    "Bir vektör pozitif sayıyla çarpılınca yalnız boyu değişir. Negatif sayıyla çarpılınca yönü de ters döner.",
+    "Uç uca ekleme: her vektörün başlangıcı öncekinin ucuna konur. Bileşke, ilk başlangıçtan son uca çizilen oktur.",
+    "Paralelkenar: iki vektör aynı noktadan çizilir, paralelkenar tamamlanır, bileşke o noktadan geçen köşegendir.",
+    "Bileşenlerine ayırma: her vektör yatay ve düşey parçalara ayrılır. Yataylar kendi arasında, düşeyler kendi arasında toplanır.",
+    "Bileşenler birbirine dikse büyüklük Pisagor ile bulunur: R² = x² + y²."
+   ],
+   "dikkat": [
+    "Uç uca eklemede bileşkeyi son uçtan başa doğru çizme. Ok her zaman başlangıçtan son uca gider.",
+    "Büyüklükleri doğrudan toplama. 3 birim doğu ile 4 birim kuzeyin bileşkesi 7 değil 5 birimdir.",
+    "Doğu ile batı, kuzey ile güney ters yönlüdür, birbirinden çıkarılır.",
+    "Bileşkeyi yazarken yönü unutma. Yalnız \"5 birim\" yazmak eksik cevaptır.",
+    "45 derecelik √2 birimlik bir ok, bir birim yatay ve bir birim düşey demektir. 3√2 birim ise 3 yatay ve 3 düşeydir."
+   ],
+   "soru": "Bir robot sırayla 5 birim doğu, 4 birim kuzey ve 2 birim batı yönünde ilerliyor.\na) Doğu-batı ve kuzey-güney bileşenlerini bulunuz.\nb) Toplam yer değiştirmenin büyüklüğünü bulunuz.\nc) Robot başladığı yere tek hareketle dönmek isterse yer değiştirme vektörü nasıl olmalıdır?",
+   "cozum": "a) Doğu-batı: 5 − 2 = 3 birim doğu. Kuzey-güney: 4 birim kuzey.\nb) Bileşenler dik: R² = 3² + 4² = 25, R = 5 birim. Yönü doğu ile kuzey arasındadır.\nc) Bileşkenin zıttı gerekir: 3 birim batı ve 4 birim güney, yani ters yönde 5 birim.",
+   "ids": [
+    "eb01fd80-a568-4964-3666-08dcdd596e5d"
+   ]
+  },
+  {
+   "ders": "Fizik",
+   "konu": "Ortalama Sürat, Ortalama Hız ve İvme",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Hareketin hesap kısmı üç formüle dayanır. Sürat yola, hız yer değiştirmeye, ivme ise hızın ne kadar çabuk değiştiğine bakar.",
+   "noktalar": [
+    "Ortalama sürat = alınan yol / geçen süre. Skalerdir, yönü yoktur.",
+    "Ortalama hız = yer değiştirme / geçen süre. Vektöreldir, yönü yer değiştirmenin yönüdür.",
+    "İvme = (son hız − ilk hız) / geçen süre. Birimi m/s². Vektöreldir.",
+    "Durgun hâlden harekete başlayan cismin ilk hızı sıfırdır.",
+    "Düzgün hızlanan harekette ivme hareketle aynı yönde, düzgün yavaşlayan harekette ters yöndedir.",
+    "Yol doğrusal ve yön hiç değişmiyorsa alınan yol ile yer değiştirmenin büyüklüğü eşittir, ortalama sürat ile ortalama hızın büyüklüğü de eşit olur."
+   ],
+   "dikkat": [
+    "Köşeli bir güzergâhta yer değiştirmeyi bulurken yolları toplama. Başlangıç ile bitişi düz çizgiyle birleştir, dik üçgen oluşuyorsa Pisagor kullan.",
+    "Verilen süreyi saniyeye, uzunluğu metreye çevirmeden işleme başlama.",
+    "Hız ve ivme sorulduğunda yönü de yaz. Yön ayrı puan getirebilir."
+   ],
+   "soru": "Bir koşucu düz bir pistte 20 saniyede 120 m doğuya, sonra 20 saniyede 40 m batıya koşuyor.\na) Ortalama süratini bulunuz.\nb) Ortalama hızını bulunuz.\nc) Aynı pistte bir bisikletli doğuya giderken hızını 3 saniyede 2 m/s'den 8 m/s'ye çıkarıyor. İvmesini bulunuz.",
+   "cozum": "Toplam süre 20 + 20 = 40 s.\na) Alınan yol 120 + 40 = 160 m. Ortalama sürat 160 / 40 = 4 m/s.\nb) Yer değiştirme 120 − 40 = 80 m doğu. Ortalama hız 80 / 40 = 2 m/s, doğu yönünde.\nc) İvme (8 − 2) / 3 = 2 m/s², hızlandığı için hareket yönünde, yani doğu.",
+   "ids": [
+    "66559fbb-496b-436d-3668-08dcdd596e5d"
+   ]
+  },
+  {
+   "ders": "Biyoloji",
+   "konu": "Biyolojinin Dönüm Noktaları ve Bilimin Doğası",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Bu konudan iki tür soru gelir. Birinde biyolojideki bir gelişmenin (penisilin, aşı gibi) insan hayatına katkısını açıklarsın. Diğerinde bir araştırma anlatılır, sen o araştırmada bilimin hangi özelliğinin göründüğünü bulursun.",
+   "noktalar": [
+    "Penisilin: Fleming 1928'de bir küf mantarının bakterilerin çoğalmasını engellediğini fark etti. Florey ve Chain saflaştırdı, 1940'larda tedavide kullanıldı.",
+    "Antibiyotik yalnız bakterilere etki eder, virüslere etki etmez.",
+    "Aşı, hastalanmadan önce bağışıklık sistemini hazırlar. mRNA aşısında virüsün kendisi yoktur, yalnız zararsız bir proteinin üretim bilgisi vardır.",
+    "Bilimsel bilgi gözleme ve kanıta dayanır.",
+    "Bilimde herkesin uymak zorunda olduğu tek bir yöntem yoktur. Kimi araştırma gözlemle, kimi deneyle yapılır.",
+    "Bilimsel bilgi değişebilir. Yeni kanıt bulununca düzeltilir ya da geliştirilir.",
+    "Bilim etiği: veriyi uydurmamak, değiştirmemek, başkasının çalışmasını kaynak göstermeden kullanmamak."
+   ],
+   "dikkat": [
+    "Grip ve nezle gibi virüs hastalıklarında antibiyotik işe yaramaz. Gereksiz kullanım dirençli bakterileri artırır.",
+    "\"Bilimsel bilgi değişebilir\" demek \"bilim güvenilmezdir\" demek değildir. Değişmesi, yeni kanıta açık olmasındandır.",
+    "Katkı sorulunca yalnız \"faydalı oldu\" yazma. Verilen sayıyı ya da olayı kullan, sonra insana etkisini yaz.",
+    "Bir blog yazısı ile bir üniversite yayını aynı değerde değildir. Kaynağın kanıtı olup olmadığına bak."
+   ],
+   "soru": "Bir öğrenci grubu \"Müzik bitkinin büyümesini etkiler mi?\" sorusunu araştırıyor. İlk hafta müzik dinletilen bitki daha çok uzuyor. Bir öğrenci \"Kanıtladık, araştırma bitti.\" diyor.\na) Bu öğrencinin sözü bilimin hangi özelliğine uymaz?\nb) Grup sonucu güçlendirmek için ne yapabilir?\nc) Sonucu beğenmeyip bazı ölçümleri silmek neden yanlıştır?",
+   "cozum": "a) Bilimsel bilginin yeni kanıtlarla değişebilmesine uymaz. Tek deneme kesin sonuç vermez.\nb) Bitki sayısını artırır, deneyi tekrarlar, ışık ve su gibi koşulları iki grupta aynı tutar, başka araştırmaların sonuçlarıyla karşılaştırır.\nc) Veriyi değiştirmek bilim etiğine aykırıdır. Sonuç gerçeği göstermez ve başkalarını yanıltır.",
+   "ids": [
+    "32fa0344-d02d-47bd-83c1-08dcd1721bab"
+   ]
+  },
+  {
+   "ders": "Biyoloji",
+   "konu": "Canlıların Ortak Özellikleri ve Virüsler",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Bir gözlem verilir ve bunun hangi canlılık özelliği olduğu sorulur. Ardından virüslerin neden canlı ya da cansız diye tek gruba konamadığı istenir. MEB'in örnek sınavında bu konudan üç soru var.",
+   "noktalar": [
+    "Ortak özellikler: hücresel yapı, beslenme, solunum, boşaltım, hareket, uyarılara tepki, metabolizma, homeostazi, büyüme ve gelişme, üreme, uyum (adaptasyon), organizasyon.",
+    "Hareket yer değiştirmek zorunda değildir. Bitkinin ışığa yönelmesi de harekettir.",
+    "Homeostazi: vücudun iç dengesini koruması. Terlemek buna örnektir.",
+    "Metabolizma: hücredeki yapım ve yıkım olaylarının tamamı.",
+    "Virüsün canlıya benzeyen yanları: kalıtsal madde taşır (DNA ya da RNA), konak hücre içinde çoğalır, mutasyon geçirebilir.",
+    "Virüsün cansıza benzeyen yanları: hücresel yapısı yoktur, kendi metabolizması yoktur, ATP üretemez, hücre dışında çoğalamaz.",
+    "Bakteriyofaj, bakterileri enfekte eden virüstür."
+   ],
+   "dikkat": [
+    "Bakteri canlıdır ve tek hücrelidir, virüs hücre değildir. İkisini \"mikrop\" diye bir tutma.",
+    "Virüste DNA ve RNA birlikte bulunmaz, ikisinden biri bulunur.",
+    "Virüs sorusunda tek yönü yazmak yarım puandır. Hem canlıya hem cansıza benzeyen yanını yaz, sonra \"bu yüzden tek gruba konamaz\" diye bağla.",
+    "Uyarılara tepki sorusunda uyaranı ve tepkiyi ayrı ayrı belirt."
+   ],
+   "soru": "Aşağıdaki gözlemlerin hangi canlılık özelliğini gösterdiğini yazınız.\na) Üşüyen köpeğin titremesi\nb) Küstüm otunun dokununca yapraklarını kapatması\nc) Kertenkelenin kopan kuyruğunun yerine yenisinin oluşması\nç) Bir virüs boş besi ortamına konuyor ve sayısı hiç değişmiyor. Bunun nedenini açıklayınız.",
+   "cozum": "a) Homeostazi. Titreme ısı üretir, vücut sıcaklığı korunur.\nb) Uyarılara tepki. Uyaran dokunma, tepki yaprağın kapanması.\nc) Büyüme ve gelişme (yenilenme).\nç) Virüsün hücresel yapısı ve kendi metabolizması yoktur. Çoğalmak için canlı bir konak hücrenin yapılarını kullanması gerekir. Besi ortamında canlı hücre olmadığı için çoğalamaz.",
+   "ids": [
+    "bff0fadc-903a-4828-3aa3-08dcd702dbee"
+   ]
+  },
+  {
+   "ders": "Tarih",
+   "konu": "Tarih Öğrenmenin Faydaları",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Tarih öğrenmek geçmişi ezberlemek değildir. Kişiye kim olduğunu, topluma ortak hafızasını ve bugünün nedenlerini gösterir. Sınavda genellikle bir metin verilir, metindeki örneğin hangi faydayı anlattığı sorulur.",
+   "noktalar": [
+    "Kimlik ve aidiyet: insan ailesinin ve milletinin geçmişini tanır.",
+    "Ortak hafıza: toplumu bir arada tutan olayları ve değerleri yaşatır.",
+    "Bugünü anlama: bugünkü olayların kökü geçmiştedir.",
+    "Ders çıkarma: geçmişteki hatalar ve başarılar geleceği planlamaya yardım eder.",
+    "Eleştirel düşünme: farklı kaynakları karşılaştırmayı, kanıt aramayı öğretir.",
+    "Farklı kültürleri tanıma ve onlara saygı duyma."
+   ],
+   "dikkat": [
+    "Fayda sorusunda yalnız \"ders çıkarırız\" yazıp bırakma. Metindeki olayı göster, sonra faydayı bağla.",
+    "\"Tarih tekerrür eder\" deyip olayların aynen tekrarlandığını yazma. Koşullar her dönemde farklıdır."
+   ],
+   "soru": "Bir şehirde eski bir su kemeri onarılıp müzeye çevriliyor. Öğrenciler gezide kemerin 500 yıl önce şehrin su sorununu nasıl çözdüğünü öğreniyor ve bugünkü su sorununu tartışıyor.\nBu gezide tarih öğrenmenin hangi iki faydası görülür? Nedenleriyle yazınız.",
+   "cozum": "1. Bugünü anlama ve ders çıkarma: öğrenciler geçmişteki çözümü görüp bugünkü su sorunuyla karşılaştırıyor.\n2. Kimlik ve ortak hafıza: yaşadıkları şehrin geçmişini tanıyor, eserin korunmasının neden önemli olduğunu görüyorlar.",
+   "ids": [
+    "4f54b6b8-0d0a-41e2-e99b-08dce2dab3fc"
+   ]
+  },
+  {
+   "ders": "Tarih",
+   "konu": "Tarihin Doğası",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Tarih, insan topluluklarının geçmişteki faaliyetlerini yer ve zaman göstererek, neden-sonuç ilişkisi içinde ve kaynaklara dayanarak inceleyen bilimdir. Bu tanımdaki her parça sınavda ayrı ayrı sorulabilir.",
+   "noktalar": [
+    "Konusu insandır. Doğa olayı ancak insanı etkilediği zaman tarihin konusu olur.",
+    "Yer ve zaman belirtilir, yoksa olay bilimsel olarak incelenemez.",
+    "Olay kısa sürede olup biter (bir savaş). Olgu uzun sürede oluşur (Anadolu'nun Türkleşmesi).",
+    "Tarihî olay tektir, tekrarlanamaz, deneyi yapılamaz.",
+    "Tarihçi geçmişi doğrudan göremez, kaynaklar üzerinden inceler.",
+    "Olay, geçtiği dönemin şartlarına göre değerlendirilir.",
+    "Yeni bir belge bulununca bilinenler değişebilir."
+   ],
+   "dikkat": [
+    "Olay ile olguyu karıştırma. Kendine \"tek bir tarihi var mı?\" diye sor. Varsa olaydır.",
+    "Geçmişi bugünün değerleriyle yargılamak hatadır, buna anakronizm denir.",
+    "Tarihte deney yapılamaması onu bilim olmaktan çıkarmaz. Onun yöntemi kaynak incelemesidir."
+   ],
+   "soru": "Aşağıdakilerin olay mı olgu mu olduğunu yazınız, sonra c'yi cevaplayınız.\na) Malazgirt Savaşı\nb) Yazının Mezopotamya'dan başka bölgelere yayılması\nc) Bir öğrenci \"Eski insanlar telefon kullanmadığı için geri kalmıştı.\" diyor. Bu değerlendirmenin yanlışı nedir?",
+   "cozum": "a) Olay. Tek bir tarihi vardır (1071), kısa sürede olup bitmiştir.\nb) Olgu. Uzun bir süreçte gerçekleşmiştir.\nc) Geçmişi bugünün şartlarıyla yargılıyor. Her dönem kendi şartları içinde değerlendirilmelidir.",
+   "ids": [
+    "bf9ed438-ce04-452a-e99c-08dce2dab3fc"
+   ]
+  },
+  {
+   "ders": "Tarih",
+   "konu": "Tarihsel Bilginin Üretim Süreci",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Bir tarihçinin soru sormasından eserini yazmasına kadar geçen aşamalardır. Sınavda ya aşamalar sıralatılır ya da bir çalışmanın bilimsel olması için gerekenler sorulur.",
+   "noktalar": [
+    "1. Konuyu ve araştırma sorusunu belirleme.",
+    "2. Kaynak arama (tarama): belge, eser, kitabe, para, gazete, fotoğraf, sözlü anlatım.",
+    "3. Sınıflandırma (tasnif): kaynakları türüne, dönemine, konusuna göre ayırma.",
+    "4. Çözümleme (tahlil): kaynaktaki bilgilerin yeterli olup olmadığını inceleme.",
+    "5. Eleştiri (tenkit): kaynak gerçek mi, yazan taraflı mı, bilgi doğru mu?",
+    "6. Birleştirme (sentez): bilgileri neden-sonuç ilişkisiyle birleştirip yazma.",
+    "Birinci elden kaynak olayın geçtiği dönemden kalır (ferman, para, günlük). İkinci elden kaynak sonradan, bunlardan yararlanılarak yazılır (araştırma kitabı)."
+   ],
+   "dikkat": [
+    "Kaynağın eski olması onu kendiliğinden doğru yapmaz. O dönemde yaşayan kişi de taraflı yazmış olabilir.",
+    "Dış eleştiri kaynağın gerçekliğine (kâğıt, mühür), iç eleştiri içindeki bilginin doğruluğuna bakar.",
+    "Kaynak göstermek yalnız biçim kuralı değildir, bilginin kontrol edilmesini sağlar ve etik bir zorunluluktur."
+   ],
+   "soru": "Bir öğrenci, mahallesindeki eski çeşmenin tarihini araştırıyor. Çeşmenin üzerindeki kitabeyi, 1950'lerden kalma bir gazete haberini ve internette yazarı belli olmayan bir yazıyı buluyor.\na) Çeşmenin yapılışı için birinci elden kaynak hangisidir?\nb) İnternetteki yazıyı kullanmadan önce ne yapmalıdır?\nc) Bu kaynakları birleştirip yazdığı aşamanın adı nedir?",
+   "cozum": "a) Kitabe. Çeşmenin yapıldığı dönemden kalmıştır.\nb) Eleştiri yapmalıdır: yazan kim, bilgi nereden alınmış, kitabe ve gazeteyle uyuşuyor mu diye kontrol eder. Doğrulanamıyorsa kullanmaz.\nc) Birleştirme (sentez).",
+   "ids": [
+    "1342dde3-8303-4b36-e99d-08dce2dab3fc"
+   ]
+  },
+  {
+   "ders": "Tarih",
+   "konu": "Yönetenler ve Savaşanlar",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Eski Çağ medeniyetlerinin nasıl yönetildiği ve ordularını ne için kullandığı işlenir. MEB'in örnek sınavında bu konudan 35 puanlık iki soru var. İkisinde de iki devleti karşılaştırmak gerekiyor.",
+   "noktalar": [
+    "Sümerler: birbirinden bağımsız kent devletleri. Kral aynı zamanda din görevlisidir. Ordu kenti, tarlaları ve suyu korur.",
+    "Akadlar: Sargon kentleri tek merkeze bağladı, bilinen ilk imparatorluklardan birini kurdu. Ordu fetih ve ham madde için kullanıldı.",
+    "Hititler: krallık. Kral hem başkomutan hem başrahiptir. Pankuş adlı mecliste üst düzey görevliler bulunur.",
+    "Mısır: firavun tanrı sayılır, güçlü bir merkezî yönetim vardır.",
+    "Asya Hunları: hükümdar yönetme yetkisini Tanrı'dan alır, buna kut denir. Devlet işleri toy ya da kurultayda görüşülür. Mete Han'ın onlu ordu sistemi ünlüdür.",
+    "Ortak yön: yönetme yetkisi çoğunlukla dine dayandırılır ve taht aynı soyda kalır."
+   ],
+   "dikkat": [
+    "Hunlarda hükümdar tanrı değildir, yetkiyi Tanrı'dan aldığına inanılır. Mısır'da ise firavun tanrı sayılır.",
+    "Pankuş Hititlere, toy (kurultay) Türklere aittir. İkisi de meclistir.",
+    "Karşılaştırma sorusunda önce ortak noktayı yaz, sonra her iki devletten örnek ver. Tek devleti anlatmak yarım puandır.",
+    "Yönetim biçimi ile ordunun amacı arasında \"bu yüzden\" bağını kur. İkisini ayrı ayrı yazmak yetmez."
+   ],
+   "soru": "Bir devlette kentler ayrı krallarca yönetiliyor, ordular kent surlarını koruyor. Başka bir devlette tek hükümdar var ve ordusu uzak ülkelere sefer yapıyor.\na) Hangisi Sümerlere, hangisi Akadlara benzer?\nb) Yönetim biçimi ordunun görevini nasıl etkilemiştir?",
+   "cozum": "a) Birincisi Sümerlere, ikincisi Akadlara benzer.\nb) Birinci devlette her kent kendi başına olduğu için ordu kendi kentini ve su kaynaklarını korur. İkincisinde güç tek merkezde toplandığı için hükümdar sınırlarını genişletmek ister, ordu bu yüzden fetih ve zenginlik elde etmek için kullanılır.",
+   "ids": [
+    "ad:Yönetenler ve Savaşanlar"
+   ]
+  },
+  {
+   "ders": "Matematik",
+   "konu": "Sayı Kümeleri ve Özellikleri",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Sayı kümeleri iç içedir: her doğal sayı tam sayıdır, her tam sayı rasyoneldir, her rasyonel sayı gerçektir. Sınavda bir iddia verilir ve doğru ya da yanlış olduğunu nedeniyle göstermen istenir.",
+   "noktalar": [
+    "Doğal sayılar N: 0, 1, 2, … Tam sayılar Z: …, −2, −1, 0, 1, 2, …",
+    "Rasyonel sayılar Q: a/b biçiminde yazılabilen sayılar (a ve b tam sayı, b sıfır değil). Bitmeyen ama tekrar eden ondalıklar da rasyoneldir: 0,333… = 1/3.",
+    "İrrasyonel sayılar a/b biçiminde yazılamaz: √2, √5, π.",
+    "Gerçek sayılar R, rasyonel ve irrasyonel sayıların tamamıdır.",
+    "Kapalılık: kümeden iki sayı alıp işlem yapınca sonuç yine o kümedeyse küme o işleme göre kapalıdır. Doğal sayılar toplamaya kapalıdır, çıkarmaya kapalı değildir (3 − 5 = −2).",
+    "Yoğunluk: iki farklı rasyonel sayının arasında her zaman başka bir rasyonel sayı vardır, örneğin ortalamaları. Tam sayılarda bu özellik yoktur."
+   ],
+   "dikkat": [
+    "Bir iddianın yanlış olduğunu göstermek için tek bir karşı örnek yeter.",
+    "Bir iddianın doğru olduğunu göstermek için örnek yetmez, harfle genel olarak göstermen gerekir.",
+    "√9 irrasyonel değildir, 3'e eşittir. Köklü her sayı irrasyonel sanılmamalı.",
+    "İki irrasyonel sayının toplamı rasyonel olabilir: √2 + (−√2) = 0."
+   ],
+   "soru": "a) \"İki irrasyonel sayının çarpımı her zaman irrasyoneldir.\" iddiası doğru mudur?\nb) 2/5 ile 3/5 arasında bir rasyonel sayı bulunuz.\nc) Tam sayılar kümesi bölme işlemine göre kapalı mıdır?",
+   "cozum": "a) Yanlış. Karşı örnek: √3 · √3 = 3, sonuç rasyonel.\nb) Ortalamaları alınır: (2/5 + 3/5) / 2 = 1/2. Kontrol: 0,4 < 0,5 < 0,6.\nc) Kapalı değildir. 1 : 2 = 1/2 bir tam sayı değildir.",
+   "ids": [
+    "d5e13c32-7dbc-486a-0f63-08dcd95de321"
+   ]
+  },
+  {
+   "ders": "Matematik",
+   "konu": "İşlem Özellikleri ve Özdeşlikler",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Sayılarla bildiğimiz işlem özellikleri harflerle de geçerlidir. Bunlarla özdeşlikler yazılır ve doğruluğu iki yolla gösterilir: cebirle (açarak) ve alanla (şekil çizerek).",
+   "noktalar": [
+    "Değişme: a + b = b + a ve a · b = b · a.",
+    "Birleşme: (a + b) + c = a + (b + c).",
+    "Dağılma: a · (b + c) = a·b + a·c.",
+    "Tam kare: (a + b)² = a² + 2ab + b² ve (a − b)² = a² − 2ab + b².",
+    "İki kare farkı: a² − b² = (a − b)(a + b).",
+    "Özdeşlik her değer için doğrudur. Denklem ise yalnız bazı değerler için doğrudur."
+   ],
+   "dikkat": [
+    "(a + b)² ile a² + b² aynı değildir. Ortadaki 2ab terimini unutma.",
+    "Parantezin önünde eksi varsa içerideki bütün işaretler değişir.",
+    "(2b)² = 4b² olur, 2b² değil.",
+    "Şekille gösterirken önce her parçanın alanını yaz, sonra büyük şeklin alanıyla eşitle."
+   ],
+   "soru": "(x + 3)² − (x − 3)² = 12x olduğunu cebirle gösteriniz. Sonra bu özdeşlikle 103² − 97² işlemini kolay yoldan yapınız.",
+   "cozum": "(x + 3)² = x² + 6x + 9 ve (x − 3)² = x² − 6x + 9.\nFark: x² + 6x + 9 − x² + 6x − 9 = 12x.\n103 = 100 + 3 ve 97 = 100 − 3 olduğundan x = 100 alınır: 12 · 100 = 1200.",
+   "ids": [
+    "83484b52-4b01-4d1c-0f64-08dcd95de321"
+   ]
+  },
+  {
+   "ders": "Matematik",
+   "konu": "Doğrusal Fonksiyonlar",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "f(x) = x fonksiyonuna referans denir. Bu fonksiyon esnetilip ötelenerek g(x) = ax + b elde edilir. MEB'in örnek sınavında bu konu 38 puan tutuyor.",
+   "noktalar": [
+    "a eğimdir: x bir artınca sonucun ne kadar değiştiğini gösterir. b, grafiğin y eksenini kestiği yerdir.",
+    "İki noktadan eğim: a = (y farkı) / (x farkı).",
+    "a > 0 ise fonksiyon artandır, a < 0 ise azalandır.",
+    "f(x) + k grafiği k birim yukarı, f(x) − k aşağı öteler.",
+    "f(x − r) grafiği r birim sağa, f(x + r) sola öteler.",
+    "a ile çarpmak grafiğin dikliğini değiştirir. a negatifse grafik ters yöne eğilir.",
+    "Eğimi sıfır olmayan doğrusal fonksiyon bire birdir: farklı x'ler farklı sonuç verir.",
+    "Gerçek hayat sorusunda tanım kümesi sınırlıdır. Süre negatif olamaz, depo dolunca durur."
+   ],
+   "dikkat": [
+    "f(x − 3) sola değil sağa öteler.",
+    "Önce ötele sonra çarp ile önce çarp sonra ötele farklı sonuç verir: 2(x − 3) ile 2x − 3 aynı değildir.",
+    "Tanım kümesi R ise eğimi sıfır olmayan doğrusal fonksiyonun en büyük ya da en küçük değeri yoktur.",
+    "Grafikten okurken eksenleri kestiği iki noktayı kullan, en az hata böyle yapılır."
+   ],
+   "soru": "Bir mumun boyu yakıldıktan 2 saat sonra 16 cm, 5 saat sonra 10 cm ölçülüyor. Mum sabit hızla kısalıyor.\na) Boyu veren B(t) fonksiyonunu yazınız.\nb) Tanım kümesini bulunuz.\nc) Fonksiyon artan mı azalan mıdır?",
+   "cozum": "a) 3 saatte 16 − 10 = 6 cm kısalmış, saatte 2 cm. Eğim −2. Başlangıç boyu 16 + 2·2 = 20 cm. B(t) = −2t + 20.\nb) Mum bitince 0 = −2t + 20, t = 10. Tanım kümesi [0, 10].\nc) Eğim negatif olduğundan azalandır.",
+   "ids": [
+    "57d6b9af-0719-406f-0e84-08dcd961fedc"
+   ]
+  },
+  {
+   "ders": "Kimya",
+   "konu": "Atom Teorileri ve Atomun Temel Tanecikleri",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Atom modeli yeni deneyler yapıldıkça değişti. Sınavda bir modelin neyi açıkladığı, neyi açıklayamadığı ve bunun bilimsel bilginin değişebildiğini nasıl gösterdiği sorulur.",
+   "noktalar": [
+    "Dalton: atom içi dolu, bölünemeyen bir küredir. Aynı elementin atomları aynıdır.",
+    "Thomson: elektronu keşfetti. Atom artı yüklü bir gövdedir, elektronlar içine dağılmıştır (üzümlü kek).",
+    "Rutherford: altın levha deneyi. Artı yük çok küçük bir çekirdekte toplanmıştır, atomun çoğu boşluktur.",
+    "Bohr: elektronlar çekirdek çevresinde belirli enerji düzeylerinde bulunur.",
+    "Modern (bulut) model: elektronun yeri kesin bilinmez, bulunma olasılığının yüksek olduğu bölgelere orbital denir.",
+    "Proton artı yüklüdür ve çekirdektedir. Nötron yüksüzdür ve çekirdektedir. Elektron eksi yüklüdür ve çekirdeğin çevresindedir.",
+    "Atom numarası = proton sayısı. Kütle numarası = proton + nötron."
+   ],
+   "dikkat": [
+    "Eski modele \"tamamen yanlıştı\" deme. O günün deneylerini açıklıyordu, yeni deneyler gelince geliştirildi.",
+    "Proton sayısı elementin kimliğidir. Elektron sayısı değişince element değişmez, iyon oluşur.",
+    "Bohr'daki yörünge ile orbital aynı şey değildir. Yörünge çizgi gibi bir yoldur, orbital bir olasılık bölgesidir."
+   ],
+   "soru": "Rutherford, ince altın levhaya alfa taneciği gönderdiğinde çoğunun düz geçtiğini, çok azının geri döndüğünü gördü.\na) Çoğunun düz geçmesi neyi gösterir?\nb) Birkaçının geri dönmesi neyi gösterir?\nc) Bu deney Thomson modelini neden değiştirdi?",
+   "cozum": "a) Atomun büyük kısmının boşluk olduğunu.\nb) Artı yükün ve kütlenin çok küçük bir bölgede, çekirdekte toplandığını.\nc) Thomson artı yükün bütün atoma yayıldığını söylüyordu. Öyle olsaydı tanecikler geri dönmezdi. Yeni kanıt modeli değiştirdi, bu da bilimsel bilginin değişebildiğini gösterir.",
+   "ids": [
+    "b4dc2d79-d83a-4712-5b75-08dcd6f24f9a"
+   ]
+  },
+  {
+   "ders": "Kimya",
+   "konu": "Orbitaller ve Elektron Dağılımı",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Elektronlar orbitallere rastgele değil üç kurala göre yerleşir. Sınavda ya elektron dizilimi yazdırılır ya da şemadan kural çıkarman istenir.",
+   "noktalar": [
+    "Orbital türleri: s (1 orbital, en çok 2 elektron), p (3 orbital, 6 elektron), d (5 orbital, 10 elektron), f (7 orbital, 14 elektron).",
+    "Enerji sırası: 1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p.",
+    "1. kural (Aufbau): elektron önce enerjisi en düşük orbitale girer.",
+    "2. kural (Pauli): bir orbitalde en çok iki elektron bulunur ve spinleri zıttır.",
+    "3. kural (Hund): eş enerjili orbitallere elektronlar önce birer birer ve aynı spinle girer, sonra eşleşir.",
+    "Örnek: 8O için 1s² 2s² 2p⁴. Üç p orbitalinden birinde iki, diğer ikisinde birer elektron vardır."
+   ],
+   "dikkat": [
+    "4s, 3d'den önce dolar. 20Ca 4s² ile biter, 3d² ile değil.",
+    "Üs elektron sayısıdır. Bütün üsleri toplayınca atomun elektron sayısını bulmalısın, bu iyi bir kontroldür.",
+    "Kural yazarken yalnız sorudaki atomu anlatma. \"Bütün atomlarda\" geçerli olacak biçimde yaz.",
+    "\"Oklar zıt yönlü\" yerine \"elektronların spinleri zıttır\" yaz."
+   ],
+   "soru": "a) 15P atomunun elektron dizilimini yazınız.\nb) 3p orbitallerinde elektronlar nasıl yerleşmiştir? Hangi kural geçerlidir?\nc) Kaç tane tek elektronu vardır?",
+   "cozum": "a) 1s² 2s² 2p⁶ 3s² 3p³ (2+2+6+2+3 = 15).\nb) Üç p orbitalinin her birinde birer elektron, hepsi aynı spinli. Hund kuralı.\nc) Üç.",
+   "ids": [
+    "07872b00-b7f8-42b5-5b76-08dcd6f24f9a"
+   ]
+  },
+  {
+   "ders": "Kimya",
+   "konu": "Periyodik Tabloda Yer Bulma ve İyon Oluşumu",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Elektron dizilimini bilen, elementin tablodaki yerini ve hangi iyonu oluşturacağını bulabilir. Bu iki beceri MEB'in senaryolarının hepsinde soruluyor.",
+   "noktalar": [
+    "Periyot = dizilimdeki en büyük baş kuantum sayısı (en yüksek enerji düzeyi).",
+    "A grubu numarası = en dış düzeydeki s ve p elektronlarının toplamı.",
+    "B grubu (3B ile 7B arası) = en dıştaki s ile bir alttaki d elektronlarının toplamı.",
+    "Blok = son elektronun girdiği orbitalin türü.",
+    "Metal elektron verir, artı yüklü iyon (katyon) olur: Na⁺, Mg²⁺, Al³⁺.",
+    "Ametal elektron alır, eksi yüklü iyon (anyon) olur: F⁻, O²⁻, N³⁻.",
+    "A grubu iyonları en yakın soy gazın dizilimine ulaşır."
+   ],
+   "dikkat": [
+    "Helyum 1s² ile biter ama 8A grubundadır.",
+    "Metal iyon olurken önce en dış düzeyden elektron verir.",
+    "3d elektronu olan element 4. periyottadır, çünkü 4s de doludur. Periyodu 3 diye yazma.",
+    "Proton sayısı iyonlaşmada değişmez."
+   ],
+   "soru": "16S atomunun\na) elektron dizilimini,\nb) periyodunu, grubunu ve bloğunu,\nc) oluşturacağı iyonu ve iyonun dizilimini yazınız.",
+   "cozum": "a) 1s² 2s² 2p⁶ 3s² 3p⁴\nb) 3. periyot, 6A grubu (2 + 4 = 6), p bloğu.\nc) İki elektron alır: S²⁻. Dizilimi 1s² 2s² 2p⁶ 3s² 3p⁶, yani argonla aynı.",
+   "ids": [
+    "b3c91296-3c56-448b-5b77-08dcd6f24f9a",
+    "ad:İyon Oluşumu"
+   ]
+  },
+  {
+   "ders": "Kimya",
+   "konu": "İyonik ve Kovalent Bağ",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Üç güçlü etkileşim vardır: metalik, iyonik ve kovalent bağ. Sorularda deney gözlemleri verilir, sen bunların hangi bağı desteklediğini ve hangi bilginin gözlemden gelmediğini ayırırsın.",
+   "noktalar": [
+    "İyonik bağ: metal elektron verir, ametal alır. Oluşan zıt yüklü iyonlar birbirini çeker (NaCl, MgO).",
+    "İyonik katı elektriği iletmez, çünkü iyonlar yerinde sabittir. Eriyince ya da suda çözününce iletir, çünkü iyonlar serbest kalır.",
+    "İyon yükü büyüdükçe çekim artar, erime noktası yükselir. MgO (+2, −2), NaCl'den (+1, −1) çok daha zor erir.",
+    "Kovalent bağ: ametal atomları elektronları ortak kullanır (H₂, O₂, H₂O).",
+    "Kovalent bağda iki çekirdek, aralarındaki ortak elektronları çeker. Atomları bir arada tutan budur.",
+    "Gözleme dayalı bilgi: gördüğün, ölçtüğün şey (alev rengi, iletkenlik). Gözleme dayalı olmayan bilgi: orbital, elektron aktarımı gibi ön bilgiden gelen açıklama."
+   ],
+   "dikkat": [
+    "İletkenliği anlatırken \"iyonlar serbest hareket eder\" cümlesini mutlaka kur. Yalnız \"iletir\" demek yarım puandır.",
+    "İyonik bileşikte molekül yoktur, düzenli bir kristal vardır.",
+    "Metallerde iletkenliği serbest elektronlar, iyonik eriyikte serbest iyonlar sağlar. Karıştırma."
+   ],
+   "soru": "Beyaz bir X katısı katı hâlde elektriği iletmiyor, suda çözününce iletiyor ve 801 °C'de eriyor. Y maddesi ise iki ametal atomunun elektronları ortak kullanmasıyla oluşmuş.\na) X'in bağ türü nedir? Hangi gözlemler destekler?\nb) Y'nin bağ türü nedir?\nc) \"X'te metal atomu elektron vermiştir.\" ifadesi gözleme dayalı mıdır?",
+   "cozum": "a) İyonik. Katıda iletmemesi iyonların sabit, çözeltide iletmesi iyonların serbest olduğunu gösterir. Yüksek erime noktası çekimin güçlü olduğunu destekler.\nb) Kovalent.\nc) Hayır. Elektron aktarımı gözle görülmez, elektron dizilimi bilgisine dayanır.",
+   "ids": [
+    "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee"
+   ]
+  },
+  {
+   "ders": "Coğrafya",
+   "konu": "Türkiye'nin Konumu ve Mekânsal Bilgi Teknolojileri",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Bu konuda iki beceri istenir: Türkiye'nin çevresindeki yerleri haritada bulmak ve bir coğrafi bilgi sistemi (CBS) örneğinde beş bileşeni ayırt etmek.",
+   "noktalar": [
+    "Mutlak konum: enlem ve boylamla belirtilir. Türkiye 36° ile 42° kuzey enlemleri, 26° ile 45° doğu boylamları arasındadır.",
+    "Göreceli konum: çevresine göre yeridir. Asya, Avrupa ve Afrika'nın birbirine yaklaştığı yerde, üç tarafı denizle çevrili bir yarımadadır.",
+    "Çevresi: kuzeyde Karadeniz, güneyde Akdeniz, batıda Adalar Denizi, kuzeybatıda Balkanlar, kuzeydoğuda Kafkaslar, doğuda Hazar Havzası, güneydoğuda Orta Doğu, güneybatıda (Akdeniz'in karşısında) Kuzey Afrika.",
+    "CBS'nin beş bileşeni: kullanıcı (insan), veri, donanım, yazılım, yöntem.",
+    "Uzaktan algılama: uydu ya da uçakla dokunmadan veri toplama. GNSS (GPS gibi): konum belirleme."
+   ],
+   "dikkat": [
+    "Donanım elle tutulan alettir (bilgisayar, telefon), yazılım içindeki programdır. En çok bu ikisi karışır.",
+    "Veri \"ne bilgisi\", yöntem \"nasıl işlendiği\"dir. Nüfus verisi bir veridir, ağırlıklandırma bir yöntemdir.",
+    "Bileşenin yalnız adını yazmak yetmez, metindeki sözle eşleştir.",
+    "Haritada önce denizleri yerleştir, kalan yerler kolaylaşır."
+   ],
+   "soru": "Bir belediye yeni parkların yerini seçiyor. Şehir plancıları; nüfus, yeşil alan ve yol bilgilerini bilgisayarlarda bir harita programına giriyor, ölçütlere puan verip en uygun yerleri çıkarıyor.\nBu çalışmadaki CBS bileşenlerini metinle eşleştiriniz.",
+   "cozum": "Kullanıcı: şehir plancıları.\nVeri: nüfus, yeşil alan ve yol bilgileri.\nDonanım: bilgisayarlar.\nYazılım: harita programı.\nYöntem: ölçütlere puan verip karşılaştırma.",
+   "ids": [
+    "b4423f4f-670d-49a5-1f8d-08dcc1da9fcf"
+   ]
+  },
+  {
+   "ders": "Coğrafya",
+   "konu": "Hava Olayları ve Günlük Hayat",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Hava durumu kısa sürelidir ve gün içinde değişebilir. İklim uzun yılların ortalamasıdır. Sınavda bir hava olayı verilir, bunun ulaşım, tarım, sağlık ya da turizme etkisini tahmin etmen istenir.",
+   "noktalar": [
+    "Ölçüm: sıcaklık termometre, basınç barometre, rüzgâr hızı anemometre, nem higrometre, yağış plüviyometre ile ölçülür.",
+    "Meteorolojik uyarı renkleri: yeşil (sorun yok), sarı (dikkat), turuncu (tehlikeli), kırmızı (çok tehlikeli).",
+    "Şiddetli yağış: su baskını, heyelan, görüşün azalması.",
+    "Kuvvetli rüzgâr: ağaç ve çatı devrilmesi, dalga, uçuş ve feribot iptali.",
+    "Sis: kara, deniz ve hava ulaşımında gecikme. Don: tarımda zarar, yollarda buzlanma."
+   ],
+   "dikkat": [
+    "Hava durumu ile iklimi karıştırma. \"Bugün yağmurlu\" hava durumudur, \"kışları yağışlıdır\" iklimdir.",
+    "Etki sorusunda zincir kur: olay, ne yaptığı, günlük hayata sonucu. Yalnız \"ulaşım aksar\" yazmak az puan getirir.",
+    "Kaç örnek istendiğine bak. Fazlası puan getirmez, eksiği puan kaybettirir."
+   ],
+   "soru": "Meteoroloji, İç Anadolu için yoğun kar ve buzlanma uyarısı yapıyor. Bu hava olayının günlük hayata üç etkisini nedeniyle yazınız.",
+   "cozum": "1. Yollar buzlanır, araçların tutunması azalır, kazalar artar.\n2. Okullar tatil edilebilir, çünkü servislerin yola çıkması tehlikelidir.\n3. Isınma ihtiyacı arttığı için enerji tüketimi yükselir.",
+   "ids": [
+    "9685b57f-0c8f-4061-e2d9-08dcc21cbbfd"
+   ]
+  },
+  {
+   "ders": "Coğrafya",
+   "konu": "İklim Sisteminin Bileşenleri",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "İklim beş bileşenin birbirini etkilemesiyle oluşur. MEB'in bütün senaryolarında bu konudan soru var, çoğunda ikişer tane.",
+   "noktalar": [
+    "Atmosfer (hava küre): sıcaklık, basınç, rüzgâr, nem, yağış burada gerçekleşir.",
+    "Hidrosfer (su küre): okyanus, deniz, göl. Buharlaşmayla nem sağlar, geç ısınıp geç soğur.",
+    "Litosfer (taş küre): karalar, dağlar. Çabuk ısınıp çabuk soğur, dağlar havayı yükseltip yağış bıraktırır.",
+    "Kriyosfer (buz küre): buzullar, kar. Güneş ışığını yansıtır.",
+    "Biyosfer (canlı küre): bitki örtüsü, insan. Nem ve karbon dengesini etkiler.",
+    "Rüzgâr yüksek basınçtan alçak basınca eser.",
+    "Türkiye'yi kışın etkileyen iki merkez: Sibirya yüksek basıncı soğuk ve kuru hava, İzlanda alçak basıncı ılık ve yağışlı hava getirir.",
+    "Muson: yazın kara sıcak ve alçak basınçtır, rüzgâr denizden karaya eser, yağış bırakır. Kışın tersi olur, kuru eser."
+   ],
+   "dikkat": [
+    "Termik basınç sıcaklık farkından, dinamik basınç hava hareketlerinden oluşur.",
+    "Yüksek basınçta hava alçalır, gökyüzü genellikle açıktır. Alçak basınçta hava yükselir, bulut ve yağış oluşur.",
+    "Metinde \"bileşen\" soruluyorsa atmosfer, hidrosfer gibi adları yaz. Sıcaklık ve basınç bileşen değil değişkendir."
+   ],
+   "soru": "Yazın Karadeniz'den gelen nemli hava, kıyıya paralel dağların denize bakan yamaçlarında yükselip yağış bırakıyor.\nBu olayda hangi iklim sistemi bileşenleri etkilidir? Her birinin görevini yazınız.",
+   "cozum": "Hidrosfer: denizden buharlaşan su havaya nem verir.\nLitosfer: dağlar nemli havayı yükselmeye zorlar.\nAtmosfer: yükselen hava soğur, nem yoğunlaşır ve yağış oluşur.",
+   "ids": [
+    "ad:İklim Sisteminin Bileşenleri",
+    "addaad29-13f8-426a-e2db-08dcc21cbbfd",
+    "d5f3b586-7e56-4c6c-e2dc-08dcc21cbbfd"
+   ]
+  },
+  {
+   "ders": "Coğrafya",
+   "konu": "İklim Türleri ve İklim Grafiği",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Bu konuda aylık sıcaklık ve yağış değerleri verilir. Grafiği doğru çizmen ve hangi iklim olduğunu bulman istenir.",
+   "noktalar": [
+    "İklim grafiğinde sıcaklık çizgiyle, yağış sütunla gösterilir.",
+    "Akdeniz iklimi: yazlar sıcak ve kurak, kışlar ılık ve yağışlı.",
+    "Karadeniz iklimi: her mevsim yağışlı, yazlar serin, kışlar ılık.",
+    "Karasal iklim: kışlar soğuk ve kar yağışlı, yazlar sıcak ve kurak, yıllık sıcaklık farkı büyük. Türkiye'de en çok yağış ilkbaharda düşer.",
+    "Ekvatoral iklim: bütün yıl sıcak ve yağışlı, sıcaklık farkı çok az.",
+    "Muson iklimi: yazlar yağışlı, kışlar kurak.",
+    "Çöl iklimi: yıllık yağış çok az, gece ile gündüz sıcaklık farkı büyük."
+   ],
+   "dikkat": [
+    "Önce yarım küreye bak. En sıcak ay Ocak ise yer Güney Yarım Küre'dedir, orada Aralık, Ocak, Şubat yazdır.",
+    "Kurak dönem hangi mevsimde? Yazın kuraksa Akdeniz, kışın kuraksa muson düşün.",
+    "Yağışı çizgiyle, sıcaklığı sütunla çizersen değerler doğru olsa bile puan düşer."
+   ],
+   "soru": "Bir yerin en sıcak ayı Temmuz (27 °C), en soğuk ayı Ocak (10 °C). Temmuz yağışı 5 mm, Ocak yağışı 130 mm.\na) Hangi yarım kürededir?\nb) İklim türü nedir? Nedenini yazınız.\nc) Yıllık sıcaklık farkı kaç derecedir?",
+   "cozum": "a) Kuzey Yarım Küre, çünkü en sıcak ay Temmuz.\nb) Akdeniz iklimi. Yaz sıcak ve kurak, kış ılık ve yağışlı.\nc) 27 − 10 = 17 °C.",
+   "ids": [
+    "61f6e60a-3549-49ce-e2dd-08dcc21cbbfd"
+   ]
+  },
+  {
+   "ders": "Coğrafya",
+   "konu": "İklim Sisteminde Yaşanan Değişiklikler",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "İklim geçmişte doğal nedenlerle değişti. Bugünkü hızlı ısınmanın başlıca nedeni ise insan faaliyetleridir. Sınavda neden, sonuç ve çözüm ilişkisi kurman istenir.",
+   "noktalar": [
+    "Doğal nedenler: Dünya'nın yörüngesindeki ve eksen eğikliğindeki değişmeler, Güneş enerjisindeki değişmeler, volkan patlamaları, levha hareketleri.",
+    "İnsan kaynaklı nedenler: kömür, petrol ve doğal gaz yakılması, ormanların yok edilmesi, sanayi, hayvancılık ve çöpler.",
+    "Sera etkisi doğaldır ve yaşam için gereklidir. Sorun, sera gazlarının artıp etkiyi güçlendirmesidir.",
+    "Başlıca sera gazları: karbondioksit, metan, azot oksit, su buharı.",
+    "Sonuçlar: buzulların erimesi, deniz seviyesinin yükselmesi, kuraklık, sel ve sıcak dalgalarının artması, canlı türlerinin zarar görmesi.",
+    "Çözümler: yenilenebilir enerji, toplu taşıma, ağaçlandırma, geri dönüşüm, su ve enerji tasarrufu."
+   ],
+   "dikkat": [
+    "Ozon tabakasının incelmesi ile küresel ısınma aynı şey değildir.",
+    "Tek bir soğuk kış iklimin değişmediğini göstermez. İklim uzun yılların ortalamasıdır.",
+    "Grafik sorusunda önce eğilimi yaz (artıyor, azalıyor), sonra nedenini açıkla."
+   ],
+   "soru": "Bir buzulun alanı 1980'de 40 km², 2020'de 25 km² ölçülüyor.\na) Değişimi yazınız.\nb) Bunun olası bir nedenini açıklayınız.\nc) Buzulun küçülmesi ısınmayı neden daha da artırabilir?",
+   "cozum": "a) 40 yılda 15 km² azalmış.\nb) Sera gazlarının artmasıyla ortalama sıcaklığın yükselmesi.\nc) Buz güneş ışığını yansıtır. Buz azalınca açığa çıkan koyu zemin daha çok ısı tutar, ısınma hızlanır.",
+   "ids": [
+    "5b16f108-d2c4-4548-e2de-08dcc21cbbfd"
+   ]
+  },
+  {
+   "ders": "Türk Dili ve Edebiyatı",
+   "konu": "Şiir: Söz Sanatları ve Örtük İleti",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Bir şiir verilir. Altı çizili dizedeki söz sanatını bulman, ne kattığını yazman ya da şairin açıkça söylemediği düşünceyi çıkarman istenir.",
+   "noktalar": [
+    "Teşhis (kişileştirme): insan olmayana insan özelliği vermek. \"Rüzgâr kapımızı çaldı.\"",
+    "İntak (konuşturma): insan olmayanı konuşturmak. Konuşan varlık aynı anda kişileşmiş olur, yani intak varsa teşhis de vardır.",
+    "Teşbih (benzetme): \"aslan gibi güçlü\". Benzeyen ve benzetilen birlikte söylenir.",
+    "İstiare (eğretileme): benzetmenin yalnız bir yanı söylenir. \"Aslanım sahaya çıktı.\"",
+    "Mübalağa (abartma): \"Bir of çeksem dağlar yıkılır\" gibi.",
+    "Tezat (karşıtlık): zıt kavramları bir arada kullanmak.",
+    "Açık ileti metinde doğrudan söylenir. Örtük ileti sezdirilir, imge ve sembolden çıkarılır."
+   ],
+   "dikkat": [
+    "Sanatın yalnız adını yazma, dizeye ne kattığını da yaz: anlatımı canlandırır, duyguyu güçlendirir, gözde canlandırır.",
+    "Konuşturma gördüğünde iki sanatı da yaz: teşhis ve intak.",
+    "Örtük iletide şiiri özetleme. \"Şair aslında şunu söylüyor\" diye bir düşünce çıkar."
+   ],
+   "soru": "Kendi yazdığımız dize: \"Eski saat, geç kaldın artık, dedi bana duvardan.\"\na) Hangi söz sanatları vardır?\nb) Dizeye ne katmıştır?\nc) Örtük iletisi ne olabilir?",
+   "cozum": "a) Teşhis ve intak. Saate insan özelliği verilmiş ve konuşturulmuş.\nb) Zamanın geçişi soyut kalmamış, canlı bir sahne gibi anlatılmış, etkisi artmış.\nc) Zaman beklemez, insan bazı fırsatları kaçırabilir.",
+   "ids": [
+    "a1636e40-c316-4b96-4ff3-08dcd25a64d3"
+   ]
+  },
+  {
+   "ders": "Türk Dili ve Edebiyatı",
+   "konu": "Deneme: Yazarın Düşüncesini Bulma",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Deneme, yazarın bir konudaki kişisel düşüncelerini kesin yargıya varmadan, konuşur gibi anlattığı yazıdır. Sorular konu, ana düşünce, anlatım özelliği ve tür ayrımı üzerine kurulur.",
+   "noktalar": [
+    "Deneme özellikleri: kişisel ve içten anlatım, kanıtlama kaygısı yok, konu serbest.",
+    "Dünyada ilk büyük adı Montaigne'dir. Türk edebiyatında Nurullah Ataç ve Suut Kemal Yetkin öne çıkar.",
+    "Konu \"ne anlatılıyor\", ana düşünce \"ne demek isteniyor\" sorusunun cevabıdır.",
+    "Makale kanıtlamaya çalışır, fıkra güncel olayları kısa anlatır, sohbet okurla konuşur, deneme yazarın kendisiyle konuşmasıdır.",
+    "Düşünceyi geliştirme yolları: tanımlama, örnekleme, karşılaştırma, tanık gösterme, benzetme, sayısal verilerden yararlanma."
+   ],
+   "dikkat": [
+    "Ana düşünceyi tek kelimeyle yazma. \"Dostluk\" konudur, \"Gerçek dostluk zor günde belli olur\" ana düşüncedir.",
+    "Kendi görüşünü yazarın görüşü gibi yazma, cevabı metindeki bir cümleye dayandır.",
+    "Tanık gösterme bir başkasının sözünü aktarmaktır, örneklemeyle karıştırma."
+   ],
+   "soru": "Kendi yazdığımız paragraf: \"Bence bir evin en kalabalık yeri mutfağıdır. Salonda misafir oturur, mutfakta aile. Çayın dumanı yükselirken söylenen sözler nedense daha doğrudur.\"\na) Metnin türü nedir? Nereden anladınız?\nb) Ana düşüncesi nedir?\nc) Hangi düşünceyi geliştirme yolu kullanılmıştır?",
+   "cozum": "a) Deneme. \"Bence\" ve \"nedense\" sözleriyle kişisel bir görüş, kanıtlamaya çalışmadan anlatılıyor.\nb) Ailenin en içten paylaşımları gündelik, sade yerlerde olur.\nc) Karşılaştırma (salon ile mutfak).",
+   "ids": [
+    "cc4dc270-c2e4-45b6-4ff4-08dcd25a64d3"
+   ]
+  },
+  {
+   "ders": "Türk Dili ve Edebiyatı",
+   "konu": "Yazma: Şiiri Betimleme Paragrafına Çevirme",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Bu soru her senaryoda var ve örnek sınavda 25 puan. Bir şiir verilir, onu kendi cümlelerinle, verilen yönergeye uyarak betimleyici bir paragrafa çevirirsin.",
+   "noktalar": [
+    "Önce yönergeyi maddelere ayır. Her madde ayrı puandır.",
+    "Betimleme, okurun gözünde canlandırmaktır. En az üç duyu kullan: ne görünüyor, ne duyuluyor, hava nasıl kokuyor?",
+    "Plan: 1. cümle yer ve zaman, sonraki 3-4 cümle ayrıntılar, son cümle duygu.",
+    "Zorunlu kelimeleri taslağa önce yaz, sonra cümleye yerleştir.",
+    "Kelimeleri say: her satırda ortalama 8-10 kelime varsa 7-9 satır yeterlidir.",
+    "Şiirdeki duyguyu koru, kelimelerini kopyalama."
+   ],
+   "dikkat": [
+    "Şiiri özetlemek betimleme değildir.",
+    "\"Çok güzeldi\" yerine nasıl güzel olduğunu göster.",
+    "Bitirince noktalama ve büyük harf için bir kez daha oku. -de/-da ve -ki yazımı en sık hatadır.",
+    "Kelime sınırını aşma, altında da kalma."
+   ],
+   "soru": "Şu yönergeyle bir paragraf yazınız: Konu yağmurlu bir okul çıkışı. 40-60 kelime. \"Şemsiye, asfalt, sıcak\" kelimeleri kullanılacak. En az iki duyuya seslenilecek.",
+   "cozum": "Örnek: Zil çalınca kapıdan bir renk seli aktı. Şemsiyeler açıldı, damlalar üstlerinde küçük davullar gibi çaldı. Islak asfalt parlıyor, topraktan taze bir koku yükseliyordu. Köşedeki fırının sıcak buğusu camı kaplamıştı. Arkadaşım simidini ikiye böldü, yarısını bana uzattı. Yağmur hızlandı ama ikimiz de adımlarımızı hızlandırmadık.\n(Görme, işitme, koklama ve dokunma duyuları var.)",
+   "ids": [
+    "d00747d7-acb9-4f04-1bb6-08dcec4d0520"
+   ]
+  },
+  {
+   "ders": "İngilizce",
+   "konu": "School Life: Ülke, Milliyet, Dil ve Kutlama Kelimeleri",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Bu temada farklı ülkelerden öğrenciler, başkentler, diller, turistik yerler ve millî günler geçer. Kelime sorusunda kutudaki sözcüğü cümlenin anlamına göre yerleştirirsin.",
+   "noktalar": [
+    "country (ülke), nationality (milliyet), language (dil): Brazil, Brazilian, Portuguese. South Korea, South Korean, Korean. Spain, Spanish, Spanish. Poland, Polish, Polish.",
+    "capital (başkent): The capital of Brazil is Brasília.",
+    "official language (resmî dil), national holiday (millî bayram), celebrate (kutlamak), parade (geçit töreni).",
+    "tourist attraction (turistik yer), palace (saray), building (bina), visit (ziyaret etmek).",
+    "greeting (selamlama), culture (kültür), traditional (geleneksel).",
+    "Yemek kelimeleri 8. sınıf tekrarından gelebilir: homemade (ev yapımı), regional (yöresel), dessert (tatlı), beans (fasulye), dressing (salata sosu), healthy (sağlıklı), recommend (önermek)."
+   ],
+   "dikkat": [
+    "Ülke, milliyet ve dil adları büyük harfle başlar: Turkish, Korean.",
+    "Brezilya'nın başkenti Rio değil Brasília, dili Brezilyaca değil Portekizcedir.",
+    "Boşluktan önce a/an varsa isim ya da sıfat + isim gelir. \"a healthy choice\" gibi.",
+    "Kutuda hep bir fazla kelime olur. Önce emin olduklarını yaz, kalanları ele."
+   ],
+   "soru": "Boşlukları doldurunuz: capital, language, celebrate, traditional\n1. People ______ Republic Day on 29 October.\n2. Ankara is the ______ of Türkiye.\n3. Baklava is a ______ Turkish dessert.\n4. Korean is the official ______ of South Korea.",
+   "cozum": "1. celebrate (kutlamak)\n2. capital (başkent)\n3. traditional (geleneksel)\n4. language (dil)",
+   "ids": [
+    "5f7f21f6-a89a-47a6-cb45-08dde0b257e4"
+   ]
+  },
+  {
+   "ders": "İngilizce",
+   "konu": "School Life: Okuma Soruları Nasıl Çözülür?",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Okuma sorusunda üç iş istenir: paragrafı başlığıyla eşleştirmek, kısa not doldurmak ve soruya cevap vermek. Üçünün yolu farklıdır.",
+   "noktalar": [
+    "Başlık eşleştirme (skimming): ayrıntıya takılma, paragrafın ilk ve son cümlesini oku.",
+    "Not doldurma (scanning): soruda geçen özel adı, tarihi ya da sayıyı metinde ara, yanındaki bilgiyi yaz.",
+    "Soru cevaplama: soru kelimesine bak. What (ne), When (ne zaman), Where (nerede), Who (kim), Why (neden), How (nasıl).",
+    "Cevabı metindeki sözlerle kısa yaz. Tam cümle şart değilse kısa cevap da kabul edilir.",
+    "Why sorusuna because ile başla."
+   ],
+   "dikkat": [
+    "Başlıktaki tek kelime paragrafta geçiyor diye eşleştirme, bütün paragrafın konusunu düşün.",
+    "İki fazla başlık olur, hepsini kullanmaya çalışma.",
+    "He/she/they kimin yerine geçiyor? Bir önceki cümleye bak.",
+    "Soru iki şey istiyorsa ikisini de yaz."
+   ],
+   "soru": "Kısa metin: \"Emma is from Canada. She speaks English and French. On 1 July, her family watches the fireworks because it is Canada Day.\"\n1. What languages does Emma speak?\n2. Why does her family watch the fireworks?",
+   "cozum": "1. She speaks English and French.\n2. Because it is Canada Day (on 1 July).",
+   "ids": [
+    "df528b47-24b0-4b65-2e1e-08dde3400bd5"
+   ]
+  },
+  {
+   "ders": "İngilizce",
+   "konu": "Classroom Life: Simple Present (Geniş Zaman)",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Günlük rutin ve alışkanlıkları geniş zamanla anlatırız. Sınavda fiili özneye göre doğru biçimde, olumlu ya da olumsuz yazman istenir.",
+   "noktalar": [
+    "I, you, we, they: fiil yalın kalır. I get up at seven.",
+    "he, she, it: fiile -s ya da -es gelir. She gets up at seven.",
+    "-es alanlar: go, goes / do, does / watch, watches / wash, washes / finish, finishes.",
+    "Ünsüz + y: study, studies. Ünlü + y: play, plays.",
+    "Olumsuz: don't (I, you, we, they), doesn't (he, she, it) + yalın fiil. He doesn't like tea.",
+    "Soru: Do you…? Does she…? + yalın fiil.",
+    "Sıklık zarfları fiilden önce gelir: always, usually, often, sometimes, rarely, never.",
+    "Kelimeler: hit the books (sıkı ders çalışmak), call it a day (günü bitirmek), learn by heart (ezberlemek), run errands (ayak işlerini yapmak), highlight (altını çizmek)."
+   ],
+   "dikkat": [
+    "doesn't'ten sonra -s gelmez: She doesn't goes değil, She doesn't go.",
+    "my brother = he, my parents = they, my mum = she, Ali and I = we. Özneyi önce zamire çevir.",
+    "Yanında (not) yazıyorsa don't ya da doesn't kullan.",
+    "have fiili he/she/it ile has olur."
+   ],
+   "soru": "Fiilleri doğru biçimde yazınız.\n1. My sister ______ (study) in the library.\n2. We ______ (not / watch) TV in the morning.\n3. ______ your father ______ (drive) to work?\n4. Can ______ (not / like) maths.",
+   "cozum": "1. studies (she, y düşer -ies gelir)\n2. don't watch (we)\n3. Does … drive (he, soruda fiil yalın)\n4. doesn't like (Can = he)",
+   "ids": [
+    "ec0b031a-fbd1-479a-2e1c-08dde3400bd5"
+   ]
+  },
+  {
+   "ders": "İngilizce",
+   "konu": "Personal Life: Görünüş ve Kişilik",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "İnsanları anlatırken görünüş ve kişilik sıfatlarını, be fiilini (am, is, are) ve too / enough kalıplarını kullanırız.",
+   "noktalar": [
+    "Yaş: young (genç), middle-aged (orta yaşlı), elderly (yaşlı). in his late forties = 40'larının sonlarında.",
+    "Vücut: tall, short, slim (ince), plump (tombul), well-built (yapılı).",
+    "Saç: straight (düz), wavy (dalgalı), curly (kıvırcık), long, short, blonde, grey.",
+    "Kişilik: cheerful (neşeli), generous (cömert), calm (sakin), shy (utangaç), polite (kibar), helpful (yardımsever).",
+    "am: I. is: he, she, it. are: you, we, they.",
+    "too + sıfat: gereğinden fazla, olumsuz anlam. He is too young to drive.",
+    "sıfat + enough: yeterince. She is old enough to vote.",
+    "have got / has got: She has got long hair."
+   ],
+   "dikkat": [
+    "enough sıfattan sonra gelir: enough old değil, old enough.",
+    "too ile very aynı değildir. very tall çok uzun, too tall gereğinden fazla uzun demektir.",
+    "Sıfat sırası: long straight grey hair (uzunluk, biçim, renk).",
+    "İpucunu bul: spor yapıyorsa well-built, sık sık hediye alıyorsa generous, hiç kızmıyorsa calm."
+   ],
+   "soru": "Boşluklara uygun kelimeyi yazınız: too, enough, is, are\n1. My cousins ______ very friendly.\n2. This bag is ______ heavy for me. I can't carry it.\n3. Elif ______ tall ______ to reach the shelf.",
+   "cozum": "1. are (my cousins = they)\n2. too (taşıyamıyor, olumsuz sonuç)\n3. is, enough (is tall enough = yeterince uzun)",
+   "ids": [
+    "3a468c65-77d6-4e5a-cd36-08dde8c08e90"
+   ]
+  },
+  {
+   "ders": "İngilizce",
+   "konu": "Personal Life: Bir Kişiyi Anlatan Paragraf Yazma",
+   "sayfa": null,
+   "kaynak": "MEB öğretim programı ve konu soru dağılım tablosu",
+   "ozet": "Okuma, yazma ve konuşmada birini tanıtman istenir. Hazır bir sıran olursa hiçbir maddeyi atlamazsın.",
+   "noktalar": [
+    "1. Kim: This is my best friend, Mert. He is 15 years old.",
+    "2. Görünüş: He is tall and slim. He has got short curly hair and brown eyes.",
+    "3. Kişilik: He is cheerful and helpful.",
+    "4. Neden: He always helps me with my homework, so I think he is kind.",
+    "5. Birlikte ne yaparsınız: We usually play basketball after school.",
+    "6. Kapanış: I am happy to have a friend like him.",
+    "Bağlaçlar: and (ve), but (ama), because (çünkü), so (bu yüzden), also (ayrıca)."
+   ],
+   "dikkat": [
+    "is ile has got karışmasın: He is tall, He has got brown eyes.",
+    "Her cümle büyük harfle başlar, noktayla biter. I her yerde büyük yazılır.",
+    "Örnek metni kopyalama, adı değiştirip vermek özgünlük puanını sıfırlar.",
+    "İstenen madde sayısını yazmadan önce numaralandır, bitince işaretle."
+   ],
+   "soru": "Bir öğretmeninizi en az beş cümleyle anlatınız. Yaşını, görünüşünü, kişiliğini ve nedenini yazınız.",
+   "cozum": "Örnek: This is my English teacher, Ms Aydın. She is in her early thirties. She is slim and she has got long wavy hair. She is very patient because she explains everything again and again. She is also cheerful, so we enjoy her lessons.",
+   "ids": [
+    "eac957ad-bc68-44a7-cd37-08dde8c08e90"
+   ]
+  },
+  {
+   "ders": "Din Kültürü ve Ahlak Bilgisi",
+   "konu": "Doğruyu Arayan Bir Varlık Olarak İnsan",
+   "sayfa": "sayfa 16 ile 21 arası",
+   "kaynak": "MEB 9. sınıf Din Kültürü ve Ahlak Bilgisi ders kitabı (2026)",
+   "ozet": "İnsan doğruya duyularıyla, aklıyla ve vahiyle ulaşır. Sınavda bu yolların nasıl birbirini tamamladığı ve vahye neden ihtiyaç duyulduğu sorulur.",
+   "noktalar": [
+    "Duyular ilk bilgi kaynağıdır: görür, duyar, dokunuruz.",
+    "Akıl, duyulardan gelen bilgiyi değerlendirir, doğruyu yanlıştan ayırır.",
+    "Tefekkür: bir şeyin anlamını kavramak için derin düşünmek. Kur'an düşünmeye çağırır.",
+    "Vahiy: Allah'ın peygamberleri aracılığıyla gönderdiği bilgi. Hz. Âdem ile başlar, Hz. Muhammed ile tamamlanır.",
+    "Yaratılışın amacı, ahiret, ibadetin şekli gibi konulara akıl ve duyu tek başına ulaşamaz, vahye ihtiyaç vardır.",
+    "Fıtrat: insanın doğuştan getirdiği, hakikate yönelten özellik.",
+    "Mükellef: akıl sahibi ve ergenlik çağına gelmiş, dinî sorumluluğu olan kişi."
+   ],
+   "dikkat": [
+    "Akıl ile vahyi birbirine karşıt gösterme. Kitap aklı ve düşünmeyi över, vahye ise aklın ve duyuların ulaşamadığı konularda ihtiyaç olduğunu söyler.",
+    "Duyular yanılabilir (sudaki kaşığın kırık görünmesi). Bu yüzden akılla değerlendirilir.",
+    "Fıtrat ile mükellefi karıştırma. Fıtrat doğuştan gelir, mükelleflik sonradan başlar."
+   ],
+   "soru": "Aşağıdaki bilgilere hangi yolla ulaşıldığını yazınız.\na) Çayın sıcak olduğunu dokunarak anlamak\nb) Islak yolları görüp gece yağmur yağdığı sonucuna varmak\nc) Ahirette hesap verileceğini bilmek\nç) c'deki bilgiye neden diğer yollarla ulaşılamaz?",
+   "cozum": "a) Duyular.\nb) Akıl. Görülen bir izden sonuç çıkarılmıştır.\nc) Vahiy.\nç) Ahiret görülemez, ölçülemez ve denenemez. Akıl böyle bir hayatın olabileceğini düşünebilir ama ayrıntısını ancak vahiy bildirir.",
+   "ids": [
+    "ec3b9e2a-b900-424c-a983-08dde95c3d31"
+   ]
+  },
+  {
+   "ders": "Din Kültürü ve Ahlak Bilgisi",
+   "konu": "İbadet ve Dua Eden Bir Varlık Olarak İnsan",
+   "sayfa": "sayfa 21 ile 30 arası",
+   "kaynak": "MEB 9. sınıf Din Kültürü ve Ahlak Bilgisi ders kitabı (2026)",
+   "ozet": "İnsan Allah ile ibadet, dua, Kur'an okuma ve tövbe yoluyla iletişim kurar. Sorularda verilen bir davranışın hangisi olduğu ve insana ne kazandırdığı istenir.",
+   "noktalar": [
+    "İbadet: Allah'ın rızasına uygun bütün davranışlar. Namaz da, iyi ahlak da bunun içindedir.",
+    "Dua: kulun bütün benliğiyle Allah'a yönelip dileğini iletmesi. Kendisi de bir ibadettir.",
+    "Hamt: Allah'ı sevgi ve saygıyla övmek, şükretmek.",
+    "Tövbe: günahtan pişman olup bir daha yapmamaya karar vermek.",
+    "Kur'an okumak Allah'ın sözüyle buluşmaktır.",
+    "Allah'ın bazı isimleri: Mucib (dileklere karşılık veren), Tevvab (tövbeleri kabul eden), Settar (kusurları örten), Gaffar (çok bağışlayan), Afüv (affeden)."
+   ],
+   "dikkat": [
+    "Tövbe yalnız \"pişmanım\" demek değildir. Bırakmak ve bir daha yapmamaya karar vermek de gerekir.",
+    "Dua yalnız sıkıntıda edilmez, şükretmek için de edilir.",
+    "Dua etmek çalışmayı bırakmak değildir. Önce elinden geleni yapar, sonra dua edersin.",
+    "İsimleri karıştırma: Mucib dua ile, Tevvab tövbe ile ilgilidir."
+   ],
+   "soru": "Selin sınava düzenli çalışıyor, sonra Allah'tan yardım diliyor. Sınavdan sonra kopya çekmeyi düşündüğü için pişman olup bir daha aklından geçirmemeye karar veriyor. Sonucu alınca şükrediyor.\nMetinde geçen iletişim yollarını bulunuz ve her birini kanıtlayınız.",
+   "cozum": "Dua: çalıştıktan sonra yardım dilemesi.\nTövbe: pişman olması ve bir daha yapmamaya karar vermesi.\nHamt: sonucu alınca şükretmesi.",
+   "ids": [
+    "336cbdf0-303a-4715-a984-08dde95c3d31"
+   ]
+  },
+  {
+   "ders": "Din Kültürü ve Ahlak Bilgisi",
+   "konu": "Rum Suresi 17-27. Ayetlerin Mesajları",
+   "sayfa": "sayfa 31 ile 36 arası",
+   "kaynak": "MEB 9. sınıf Din Kültürü ve Ahlak Bilgisi ders kitabı (2026)",
+   "ozet": "Rum suresi Kur'an'ın 30. suresidir, 60 ayettir ve Mekke'de inmiştir. 17-27. ayetler, çevremizdeki olayları Allah'ın varlığının ve kudretinin işareti olarak anlatır.",
+   "noktalar": [
+    "17-18: Günün belli vakitlerinde Allah'ı anmak. Âlimler bunu namaz vakitlerine işaret saymıştır.",
+    "19: Ölü toprağın baharda canlanması, öldükten sonra dirilmenin örneğidir.",
+    "20: İnsanın topraktan yaratılıp yeryüzüne yayılması.",
+    "21: Eşler arasındaki sevgi ve merhamet, ailenin önemi.",
+    "22: Göklerin ve yerin yaratılması, dillerin ve renklerin farklı oluşu. Farklılık üstünlük değil zenginliktir.",
+    "23: Uyku ve çalışma, dinlenmenin ve rızık aramanın önemi.",
+    "24-25: Şimşek, yağmur ve evrendeki düzen.",
+    "26-27: Her şey Allah'a aittir. İlk kez yaratan, yeniden yaratmaya da gücü yetendir."
+   ],
+   "dikkat": [
+    "Bu ayetlerde iki ana konu öne çıkar: Allah'ın kudreti ve öldükten sonra dirilme. Cevabını bunlardan birine bağla.",
+    "Dil ve renk farklılığı ayetini ayrımcılık konusuyla ilişkilendirebilirsin. Üstünlük takva iledir.",
+    "Ayet sorusunda ayeti aynen yazmak yerine mesajını kendi cümlenle açıkla."
+   ],
+   "soru": "Ayetlerdeki şu konulardan çıkarılacak mesajı yazınız.\na) Kurumuş toprağın yağmurla yeşermesi\nb) İnsanların farklı dil ve renklerde yaratılması\nc) Eşler arasına sevgi ve merhamet konulması",
+   "cozum": "a) Ölü toprağı canlandıran Allah, insanları da öldükten sonra diriltebilir.\nb) Farklılıklar Allah'ın kudretinin işaretidir, kimse dili ya da rengi yüzünden üstün ya da aşağı görülemez.\nc) Aile sevgi ve merhamet üzerine kurulur, toplumun temelidir.",
+   "ids": [
+    "1d3d095a-c7e6-45a3-a985-08dde95c3d31"
+   ]
+  },
+  {
+   "ders": "Din Kültürü ve Ahlak Bilgisi",
+   "konu": "İman ve İmanın Mahiyeti",
+   "sayfa": "sayfa 46 ile 50 arası",
+   "kaynak": "MEB 9. sınıf Din Kültürü ve Ahlak Bilgisi ders kitabı (2026)",
+   "ozet": "İman, Allah'a ve peygamberlerin bildirdiklerine kalpten inanmaktır. Bu konu altı senaryonun hepsinde var, ikisinde iki soru geliyor.",
+   "noktalar": [
+    "İman: inanmak, doğrulamak, güvenmek. İnanan kişiye mümin denir.",
+    "Tasdik: kalpten onaylamak. İmanın geçerli olması için bu yeterlidir.",
+    "İkrar: inandığını dille söylemek. Kişinin Müslüman olarak tanınması için gereklidir.",
+    "Amel: imana uygun davranış. İman iyi amele yöneltir, iyi amel de imanı güçlendirir.",
+    "Taklidî iman: çevreden görerek, araştırmadan inanmak. Şüpheye açıktır.",
+    "Tahkikî iman: araştırarak, düşünerek, delile dayanarak inanmak. Daha sağlamdır.",
+    "İnanma ihtiyacı insanın yaratılışında vardır. Göbeklitepe gibi çok eski ibadet yerleri bunu gösterir."
+   ],
+   "dikkat": [
+    "Tasdik kalple, ikrar dille olur. En çok bu ikisi karışır.",
+    "Taklidî imana \"geçersiz\" yazma. Kitap onu araştırmadan edinilmiş ve şüpheye açık diye anlatır, araştırmayla güçlenir.",
+    "Günah işleyen kişi imansız olur diye yazma. Kötü davranış imanı zayıflatabilir.",
+    "Karşılaştırma sorusunda kaynağını (çevre / araştırma) ve sağlamlığını yaz."
+   ],
+   "soru": "Ahmet ailesinden gördüğü için inanıyor, bir soru sorulunca cevap veremiyor. Zeynep ise Kur'an'ı okuyup evrendeki düzeni düşünerek inancını sağlamlaştırıyor.\na) Kimin imanı hangi türdür?\nb) Ahmet imanını nasıl güçlendirebilir?\nc) \"İman yalnız sözle söylemektir.\" ifadesi doğru mudur?",
+   "cozum": "a) Ahmet'inki taklidî, Zeynep'inki tahkikî.\nb) Okuyarak, soru sorarak, düşünerek ve güvenilir kaynaklardan öğrenerek. Öğrendiğini davranışına yansıtması da imanı güçlendirir.\nc) Yanlış. Aslı kalpten tasdiktir. Söz (ikrar) bunu açıklamaktır.",
+   "ids": [
+    "a9d917ce-5b1f-4218-0b9c-08de19401a0d"
+   ]
+  },
+  {
+   "ders": "Din Kültürü ve Ahlak Bilgisi",
+   "konu": "İmanın Bireye ve Topluma Kazandırdıkları",
+   "sayfa": "sayfa 61 ile 66 arası",
+   "kaynak": "MEB 9. sınıf Din Kültürü ve Ahlak Bilgisi ders kitabı (2026)",
+   "ozet": "İman yalnız bir düşünce değildir, insanın duygularına ve davranışlarına yansır. Bu konu senaryoların hepsinde var, beşinde iki soru geliyor.",
+   "noktalar": [
+    "Bireye: huzur ve güven verir, kaygıyı ve yalnızlık duygusunu azaltır.",
+    "Bireye: sabır, cesaret ve tevekkül kazandırır.",
+    "Bireye: ahlakı güzelleştirir, sorumluluk bilinci verir.",
+    "Topluma: birlik, düzen ve güven sağlar.",
+    "Topluma: yardımlaşmayı, merhameti ve adaleti yaygınlaştırır.",
+    "Hadislerde iman ile davranış birlikte anlatılır: komşuya zarar vermemek, misafire ikram, güvenilir olmak, küçüğe merhamet, büyüğe saygı."
+   ],
+   "dikkat": [
+    "Birey ile toplum başlığını karıştırma. Sabır bireyin, yardımlaşma toplumun kazanımıdır.",
+    "Tevekkül çalışmayı bırakmak değildir. Elinden geleni yapıp sonucu Allah'a bırakmaktır.",
+    "Madde sıralama, örnekle açıkla. \"Huzur verir, çünkü…\" diye devam et."
+   ],
+   "soru": "Deprem sonrası bir mahallede insanlar evlerini açıyor, yemeklerini paylaşıyor. Yakınını kaybeden Hasan Bey üzülüyor ama umudunu kaybetmiyor, başkalarına yardım ediyor.\nMetinden imanın bireye ve topluma kazandırdıklarına ikişer örnek veriniz.",
+   "cozum": "Bireye: sabır (Hasan Bey acısına dayanıyor) ve umut (geleceğe güvenini koruyor).\nTopluma: yardımlaşma (evlerini ve yemeklerini paylaşıyorlar) ve birlik (zor günde bir arada duruyorlar).",
+   "ids": [
+    "7fe2d523-d0c2-4959-0b9e-08de19401a0d"
+   ]
+  },
+  {
+   "ders": "Din Kültürü ve Ahlak Bilgisi",
+   "konu": "Bakara Suresi 177. Ayetin Mesajları",
+   "sayfa": "sayfa 67 ile 71 arası",
+   "kaynak": "MEB 9. sınıf Din Kültürü ve Ahlak Bilgisi ders kitabı (2026)",
+   "ozet": "Bu ayet gerçek iyiliğin (birr) ne olduğunu anlatır. İyilik yüzü doğuya ya da batıya çevirmekten, yani yalnız şekilden ibaret değildir. İnanç, ibadet ve ahlak bir bütündür.",
+   "noktalar": [
+    "İnanç: Allah'a, ahiret gününe, meleklere, kitaplara ve peygamberlere iman.",
+    "İbadet: sevdiği maldan yakınlara, yetimlere, yoksullara, yolda kalmışlara, isteyenlere vermek. Namaz kılmak ve zekât vermek.",
+    "Ahlak: verdiği sözde durmak. Sıkıntıda, hastalıkta ve savaşta sabretmek.",
+    "Bu özellikleri taşıyanlar doğru sözlü ve takva sahibi (müttaki) kişilerdir.",
+    "Birr: iyilik, doğruluk ve güzel ahlakı içine alan geniş bir kavramdır."
+   ],
+   "dikkat": [
+    "Ayette kader ayrıca sayılmaz. \"Ayette geçen iman esasları\" sorulursa beş tanesini yaz.",
+    "Ayrım yaparken üç başlık kullan: inanç, ibadet, ahlak. MEB kazanımı da konuları sınıflandırmanı istiyor.",
+    "Ayette \"sevdiği maldan\" vermek vurgulanır, işe yaramayanı vermek değil."
+   ],
+   "soru": "Aşağıdaki davranışları ayetteki başlıklardan (inanç, ibadet, ahlak) biriyle eşleştiriniz.\na) Arkadaşına verdiği sözü tutmak\nb) Sevdiği montunu ihtiyacı olana vermek\nc) Ahirette hesap vereceğine inanmak\nç) Uzun süren hastalıkta sabretmek\nd) Ayetin genel mesajını bir cümleyle yazınız.",
+   "cozum": "a) Ahlak (söze bağlılık).\nb) İbadet (infak).\nc) İnanç (ahiret).\nç) Ahlak (sabır).\nd) Gerçek iyilik görünüşte değil, inancın ibadete ve güzel ahlaka yansımasındadır.",
+   "ids": [
+    "f5e77699-8f52-4e5e-0b9f-08de19401a0d"
+   ]
+  },
+  {
+   "ders": "Din Kültürü ve Ahlak Bilgisi",
+   "konu": "İslam'da İbadetin Kapsamı ve Temel İlkeleri",
+   "sayfa": "sayfa 82 ile 87 arası",
+   "kaynak": "MEB 9. sınıf Din Kültürü ve Ahlak Bilgisi ders kitabı (2026)",
+   "ozet": "İbadet yalnız namaz ve oruç değildir. Allah rızası gözetilerek yapılan her iyi davranış ibadet sayılır. Sorularda kapsam ve ilkeler örnek olayla sorulur.",
+   "noktalar": [
+    "İbadet: Allah'a saygı, sevgi ve itaatle, O'nun hoşnutluğunu kazanmak için yapılan davranış.",
+    "Geniş anlamı: rızaya uygun her iyi iş, duygu ve düşünce. Dürüstlük, yardım, adalet.",
+    "Dar anlamı: yapılışı belirlenmiş görevler. Namaz, oruç, zekât, hac, kurban.",
+    "1. ilke, Kur'an'a ve sünnete uygunluk: ibadet öğretildiği biçimde yapılır.",
+    "2. ilke, niyet: neyi kimin için yaptığını bilmek.",
+    "3. ilke, ihlas: yalnız Allah rızası için yapmak. Zıddı riyadır (gösteriş).",
+    "4. ilke, süreklilik: az da olsa düzenli yapmak.",
+    "5. ilke, itidal: aşırıya kaçmamak, dengeli olmak."
+   ],
+   "dikkat": [
+    "Niyet ile ihlası karıştırma. Niyet ne yapacağına karar vermek, ihlas onu yalnız Allah için yapmaktır.",
+    "Süreklilik çok yapmak demek değildir. Az ama devamlı olanı önemlidir.",
+    "Kendini hasta edecek kadar aç kalmak itidal ilkesine aykırıdır.",
+    "İyi bir iş gösteriş için yapılırsa ihlas ilkesi eksik kalır."
+   ],
+   "soru": "Hangi ilkeyle ilgili olduğunu yazınız.\na) Bir kişi yardımını sosyal medyada övülmek için paylaşıyor.\nb) Bir öğrenci her gün iki sayfa Kur'an okuyor.\nc) Bir genç hiç uyumadan bütün gece ibadet edip okula gidemiyor.\nç) \"Yolda duran taşı kaldırmak ibadet midir?\" sorusunu cevaplayınız.",
+   "cozum": "a) İhlasa aykırı, riya var.\nb) Süreklilik.\nc) İtidale aykırı, aşırıya kaçmış.\nç) Allah rızası için yapılırsa geniş anlamda ibadettir, çünkü insanlara zarar gelmesini önler.",
+   "ids": [
+    "96635892-1758-4d8b-0ba0-08de19401a0d"
+   ]
+  }
+ ],
  "uygulama": {
-  "kod": 18,
-  "ad": "0.8.5",
-  "not": "Sınav konuları ya da senaryolar değişince bildirim gelir. Senaryo kontrolü üç günde bir hatırlatılır.",
-  "dosya": "surum/dogu-takip-18.bin",
-  "sha256": "a6f909b14d92baec6c94bcdeaec62f058b98b5e60734661f85deccbc530d4228"
- }
+  "kod": 19,
+  "ad": "0.9",
+  "not": "Yeni renkler ve animasyonlar. Dokuz dersin sınav notları, MEB'in 56 örnek sorusu ve çözümleri. Yatay tablette açılış düzeldi.",
+  "dosya": "surum/dogu-takip-19.bin",
+  "sha256": "1630392f792518b5eaa8c9233edb5b612042b7b4e5ada8e3bf8c012845eb3e38"
+ },
+ "meb": [
+  {
+   "ders": "Fizik",
+   "ad": "Yazılıya Hazırlanıyorum, 1. dönem 2. yazılı",
+   "url": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum?sinif=4fc2a7ed-7772-4a14-a4c5-08dcb630897d&ders=0f9ec053-19d1-f111-b31c-005056a7d529",
+   "nasil": "Açılan sayfada 2. Yazılı dosyasını seç.",
+   "sorular": [
+    {
+     "no": 1,
+     "sayfa": "1",
+     "cevap": "8",
+     "puan": 10,
+     "ids": [
+      "6daf58be-7fb1-418e-5423-08dcdd58d2c5"
+     ],
+     "ne": "Serada ölçülen on niceliğin SI birimini yazman ve her birini temel ya da türetilmiş diye ayırman isteniyor.",
+     "cozum": "Önce yedi temel niceliği hatırla, listede olanlar temel, kalanlar türetilmiştir.\n\nTemel olanlar: 1 bitki boyu (metre), 2 süre (saniye), 4 ışık şiddeti (kandela), 5 kütle (kilogram), 8 madde miktarı (mol), 9 akım (amper), 10 sıcaklık (kelvin).\n\nTüretilmiş olanlar: 3 yoğunluk (kilogram/metreküp), 6 kuvvet (newton), 7 sürat (metre/saniye).",
+     "dikkat": "Tabloda cm, dakika, g/cm³ ve ton verilmiş. Bunlar SI birimi değil, aynen yazarsan puan kaybedersin. Her doğru boşluk yarım puan, bilmediğin olsa da kalanları doldur."
+    },
+    {
+     "no": 2,
+     "sayfa": "2",
+     "cevap": "8",
+     "puan": 14,
+     "ids": [
+      "6daf58be-7fb1-418e-5423-08dcdd58d2c5",
+      "66559fbb-496b-436d-3668-08dcdd596e5d"
+     ],
+     "ne": "İki operatör kamerayı aynı sürede aynı uzaklığa götürüyor, ama biri doğuya biri batıya. Hangi niceliklerin eşit çıktığı ve talimatta neyin eksik olduğu soruluyor.",
+     "cozum": "2.1. Yönü olmayanlar eşittir: kütle, süre, alınan yol, ortalama sürat.\nYönü olanlar eşit değildir: yer değiştirme, ortalama hız.\n\n2.2. Eksik bilgi yöndür.\nBirinci deneme: 8 m doğu, 8 / 4 = 2 m/s doğu.\nİkinci deneme: 8 m batı, 2 m/s batı.\nYol ve sürat skaler olduğu için aynı kaldı. Yer değiştirme ve hız vektörel olduğu için yön değişince farklı oldu.",
+     "dikkat": "Eşit olmayanlar sütununda dört boşluk var ama yalnız ikisi dolacak. Boş kalan satırları doldurmak için yanlış nicelik ekleme."
+    },
+    {
+     "no": 3,
+     "sayfa": "2 ve 3",
+     "cevap": "9",
+     "puan": 20,
+     "ids": [
+      "eb01fd80-a568-4964-3666-08dcdd596e5d"
+     ],
+     "ne": "Beş şamandıranın ölçtüğü akıntı hızı artı ve eksi işaretle verilmiş. Hız vektörlerini çizmen ve karşılaştırman isteniyor.",
+     "cozum": "3.1. Artı yukarı (kuzey), eksi aşağı (güney). Oklar sıfırdan başlar:\nK 6 kare yukarı, L 6 kare aşağı, M 6 kare yukarı, N 3 kare yukarı, P 9 kare aşağı.\n\n3.2. Eşit olanlar: K ile M (ikisi de +6).\nBüyüklüğü eşit, yönü zıt olanlar: K ile L ve L ile M.\nN = 3 / 6 = 1/2 olduğundan N, K'nin 1/2 katıdır.\nP = −9 / 6 = −3/2 olduğundan P, K'nin −3/2 katıdır.",
+     "dikkat": "Okun ucunu çizmeyi unutma, ucu olmayan çizgi vektör sayılmaz. Zıt çiftte L'nin hem K hem M ile zıt olduğunu yaz, tek çift yazarsan eksik kalır."
+    },
+    {
+     "no": 4,
+     "sayfa": "3 ve 4",
+     "cevap": "9 ve 10",
+     "puan": 14,
+     "ids": [
+      "eb01fd80-a568-4964-3666-08dcdd596e5d"
+     ],
+     "ne": "Kareli düzlemde yürüyen karıncalardan L'nin yer değiştirmesini uç uca ekleyerek, M'ninkini bileşenlerine ayırarak bulman isteniyor.",
+     "cozum": "4.1. L karıncası: 2 batı, 2 güney, 1 doğu, 1 kuzey. Okları sırayla uç uca çiz.\nSonuç: 2 − 1 = 1 birim batı, 2 − 1 = 1 birim güney. Bileşke √2 birim, güneybatı yönünde.\n\n4.2. M karıncası, her vektörü ayır:\n2√2 kuzeydoğu: 2 doğu, 2 kuzey\n3√2 güneydoğu: 3 doğu, 3 güney\n√2 kuzeybatı: 1 batı, 1 kuzey\nDoğu-batı: 2 + 3 − 1 = 4 doğu\nKuzey-güney: 2 + 1 − 3 = 0.\nYer değiştirme 4 birim, doğu yönünde.",
+     "dikkat": "4.2'de bileşenlere doğru ayırmak tek başına 4 puan. Toplamı bulamasan da bileşenleri çiz. √2'leri toplamaya çalışma, yatay ve düşey parçalara ayırınca kökler kaybolur."
+    },
+    {
+     "no": 5,
+     "sayfa": "4 ve 5",
+     "cevap": "10 ve 11",
+     "puan": 14,
+     "ids": [
+      "e65a592e-f900-4e29-3667-08dcdd596e5d"
+     ],
+     "ne": "Dört temel kuvvetin kendine özgü ve ortak özelliklerini şemaya yazman, sonra her birine bir örnek vermen isteniyor.",
+     "cozum": "5.1. Yalnız o kuvvete ait olan:\nGüçlü nükleer: en güçlü kuvvettir.\nZayıf nükleer: etki mesafesi en kısa olandır.\nKütle çekim: en zayıf kuvvettir.\nElektromanyetik: hem itebilir hem çekebilir, etki mesafesi sonsuzdur.\n\nOrtak olan:\nİki nükleer kuvvet: yalnız atom çekirdeği içindeki mesafelerde etkilidir.\nKütle çekim ve elektromanyetik: etki mesafeleri sonsuzdur.\n\n5.2. Örnekler:\nGüçlü nükleer: bir atomun çekirdeğinin dağılmadan durması.\nZayıf nükleer: radyoaktif bir çekirdeğin bozunması.\nKütle çekim: elmanın yere düşmesi.\nElektromanyetik: mıknatısın çiviyi çekmesi.",
+     "dikkat": "\"Sadece bu kuvvete ait\" denilen kutuya ortak özelliği yazma. Örneğin kütle çekime \"etki mesafesi sonsuzdur\" yazarsan yanlış olur, bu elektromanyetik kuvvette de var. Kendi doğru örneğin de kabul ediliyor."
+    },
+    {
+     "no": 6,
+     "sayfa": "5",
+     "cevap": "11 ve 12",
+     "puan": 14,
+     "ids": [
+      "66559fbb-496b-436d-3668-08dcdd596e5d"
+     ],
+     "ne": "Bir kurye blokların arasından dolaşarak K'den L'ye 20 saniyede gidiyor. Ortalama sürati ve ortalama hızının büyüklüğü soruluyor.",
+     "cozum": "6.1. Yolu parça parça topla:\n60 + 65 + 30 + 50 + 30 + 65 + 60 = 360 m\nOrtalama sürat = 360 / 20 = 18 m/s\n\n6.2. K ile L'yi düz çizgiyle birleştir. Yatay uzaklık 50 + 15 + 15 = 80 m, düşey uzaklık 30 + 30 = 60 m.\nYer değiştirme² = 80² + 60² = 10000, yer değiştirme 100 m\nOrtalama hız = 100 / 20 = 5 m/s",
+     "dikkat": "En çok hata yol parçalarında olur. Aynı renkteki blokların boyu aynı, 65 m olan parçalar 50 + 15'tir. Yolu doğru bulmak 4 puan, yer değiştirmeyi doğru bulmak 3 puan getirir, işlemleri mutlaka yaz."
+    },
+    {
+     "no": 7,
+     "sayfa": "6",
+     "cevap": "12",
+     "puan": 14,
+     "ids": [
+      "66559fbb-496b-436d-3668-08dcdd596e5d"
+     ],
+     "ne": "Lambaların önünden geçen bir araç durgun hâlden hızlanıyor. Yol ile yer değiştirme karşılaştırılıyor, sonra ivme soruluyor.",
+     "cozum": "7.1. 6. lambadan 1. lambaya 5 aralık var: 5 × 5 = 25 m.\nAlınan yol 25 m, yer değiştirme 25 m batı. Büyüklükleri eşit, çünkü araç düz yolda ve hiç yön değiştirmeden gitti.\nBu her zaman geçerli değildir. Yol kıvrımlıysa ya da araç yön değiştirirse alınan yol yer değiştirmeden büyük olur.\n\n7.2. İlk hız 0, son hız 5 m/s, süre 10 s.\nİvme = (5 − 0) / 10 = 0,5 m/s². Araç batıya doğru hızlandığı için ivmenin yönü batıdır.",
+     "dikkat": "Altı lamba var ama aralık beş tane, 30 m yazma. İvmenin yönü 3 puan, büyüklüğü 3 puan. 7.1'de \"her durumda geçerli değil\" kısmının nedenini yazmak 6 puan."
+    }
+   ]
+  },
+  {
+   "ders": "Biyoloji",
+   "ad": "Yazılıya Hazırlanıyorum, 1. dönem 2. yazılı",
+   "url": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum?sinif=4fc2a7ed-7772-4a14-a4c5-08dcb630897d&ders=f779eb46-19d1-f111-b31c-005056a7d529",
+   "nasil": "Açılan sayfada 2. Yazılı dosyasını seç.",
+   "sorular": [
+    {
+     "no": 1,
+     "sayfa": "1",
+     "cevap": "9",
+     "puan": 20,
+     "ids": [
+      "32fa0344-d02d-47bd-83c1-08dcd1721bab"
+     ],
+     "ne": "Yıllara göre bakteri hastalıklarından ölüm oranını gösteren bir grafik veriliyor. Penisilinin katkısı, sonra yeni nesil aşıların kişiye ve topluma katkısı soruluyor.",
+     "cozum": "1.1. Önce grafiği oku: 1941'de 100.000 kişide 240 olan ölüm 1950'de 80'e, 1980'de 35'e inmiş.\nSonra anlamını yaz: eskiden öldüren enfeksiyonlar tedavi edilebilir oldu, ameliyatlar ve yaralanmalar daha az tehlikeli hâle geldi, insan ömrü uzadı.\nNottaki uyarıyı da ekle: düşüşte temizlik ve sağlık hizmetlerinin de payı var.\n\n1.2. Kişiye katkısı: bağışıklık hastalıkla karşılaşmadan hazırlanır, hastalanma ve ağır geçirme riski azalır.\nTopluma katkısı: bulaşma yavaşlar, aşı olamayanlar da korunur, hastanelerin yükü azalır.\nGerekçe: antibiyotik virüse etki etmediği için virüs hastalıklarında asıl korunma yolu aşıdır.",
+     "dikkat": "1.1'de grafikten sayı kullanmazsan ya da insan hayatına etkisini yazmazsan 5 puan alırsın. 1.2'de yalnız kişiyi ya da yalnız toplumu yazmak da 5 puanda kalır."
+    },
+    {
+     "no": 2,
+     "sayfa": "1 ve 2",
+     "cevap": "10",
+     "puan": 20,
+     "ids": [
+      "32fa0344-d02d-47bd-83c1-08dcd1721bab"
+     ],
+     "ne": "Bir grup, nane yapraklarının neden sarardığını farklı kaynaklardan araştırıyor. Bilimin iki özelliğini bu araştırmadan örnekle göstermen ve iki iddiayı değerlendirmen isteniyor.",
+     "cozum": "2.1. Birinci özellik: bilimsel bilgi kanıta dayanır. Blog tek neden olarak azotu söylüyor. Araştırmalar ise toprak, sulama, ışık ve kök sağlığını inceliyor.\nİkinci özellik: bilimde tek yöntem yoktur. Bir araştırma bitkileri gözlemlemiş, diğeri farklı sulanan grupları karşılaştırmış.\n\n2.2. Birinci iddia hatalı. Aynı soruya bir grup gözlemle, diğer grup karşılaştırmayla yanıt aramış, yani tek yöntem yok.\nİkinci iddia hatalı. İlk bulgu son söz değildir. Grup tek kaynakla yetinmemiş, birden fazla araştırmayı incelemiş.",
+     "dikkat": "Yalnız \"hatalı\" diye işaretlemek 3 puan. Nedenini metindeki bir olayla, kendi cümlenle yaz. Metni aynen kopyalarsan da puan kırılıyor."
+    },
+    {
+     "no": 3,
+     "sayfa": "3",
+     "cevap": "11",
+     "puan": 20,
+     "ids": [
+      "bff0fadc-903a-4828-3aa3-08dcd702dbee"
+     ],
+     "ne": "Bir ayçiçeği fidesinin üç günlük gözlemi, sonra bakteri ile bakteriyofajın iki ortamdaki sayıları veriliyor.",
+     "cozum": "3.1. Işığa eğilmesi: uyarılara tepki.\nBoyunun uzaması, yeni yaprak: büyüme ve gelişme.\nYapraktan su kaybı: homeostazi. Terleme yaprağın sıcaklığını dengeler, su ve minerallerin taşınmasına yardım eder.\n\n3.2. Kültür ortamında bakteri 100'den 1600'e çıkmış, bakteriyofaj 100'de kalmış. Canlı bakteri bulunan ortamda ise bakteriyofaj 100'den 2400'e çıkmış, bakteri 1000'den 250'ye düşmüş.\nNeden: bakteriyofajın hücresi ve metabolizması yok, konak bakterinin yapılarını kullanmak zorunda.\nSınıflandırma: kalıtsal madde taşıması ve konakta çoğalması canlıya, hücresinin ve metabolizmasının olmaması cansıza benzer. Bu yüzden tek gruba konamaz.",
+     "dikkat": "Su kaybını \"boşaltım\" diye yazma, MEB burada homeostazi bekliyor. 3.2'de hem sayıları hem sınıflandırma nedenini yaz, biri eksikse 5 puan gider."
+    },
+    {
+     "no": 4,
+     "sayfa": "4",
+     "cevap": "12",
+     "puan": 10,
+     "ids": [
+      "bff0fadc-903a-4828-3aa3-08dcd702dbee"
+     ],
+     "ne": "Bir tavşan, havuç bitkisi ve ne olduğu bilinmeyen bir \"K etkeni\" inceleniyor. Tavşanın davranışı ve K etkeninin neden sınıflandırılamadığı soruluyor.",
+     "cozum": "4.1. Uyarılara tepki. Uyaran havuç bitkisinin kokusu, tepki tavşanın bitkiye yönelmesi.\n\n4.2. K etkeni virüs gibi davranıyor.\nCanlı sayılamamasının nedenleri: canlı hücre olmayan ortamda çoğalmıyor, orada metabolik faaliyet göstermiyor.\nCansız sayılamamasının nedenleri: kalıtsal maddesi konak hücrede kopyalanıyor, konak hücrede yeni K etkenleri oluşuyor.",
+     "dikkat": "4.1'e gözlemde olmayan beslenme gibi bir özelliği eklersen puan kırılıyor. 4.2'de dört kutu var, her doğru neden ayrı puan, sütunları karıştırma."
+    },
+    {
+     "no": 5,
+     "sayfa": "5",
+     "cevap": "13",
+     "puan": 10,
+     "ids": [
+      "bff0fadc-903a-4828-3aa3-08dcd702dbee"
+     ],
+     "ne": "Akvaryumda palyaço balığı, penguen ve denizanası gözlemleniyor. Üçünde de görülen ortak özellik, sonra virüsle ilgili bir çıkarım soruluyor.",
+     "cozum": "5.1. Tek özellik seç ve üç canlı için de örnek ver. Örneğin uyarılara tepki:\nBalık: el cama gelince uzaklaşıp sonra yaklaşıyor.\nPenguen: bakıcının elindeki balığa yöneliyor.\nDenizanası: cama yaklaşan ele doğru yöneliyor.\n(Hareket ya da beslenme de seçilebilir.)\n\n5.2. Selin'in çıkarımı eksik. Virüs genetik madde taşır ve çoğalır, bu canlıya benzer. Ama hücresi ve kendi metabolizması yoktur, yalnız konak hücrede çoğalır, bu da canlılardan ayrıldığı yandır. Bu yüzden ne canlı ne cansız diye kesin sınıflandırılabilir.",
+     "dikkat": "5.1'de üç canlı için üç ayrı özellik yazma, aynı özelliği üçünde de göster. \"Hareket ediyor\" demek yetmez, ne yaptığını yaz."
+    },
+    {
+     "no": 6,
+     "sayfa": "6",
+     "cevap": "14",
+     "puan": 10,
+     "ids": [
+      "0567a44c-0867-42d3-c2f3-08dcd706cac0"
+     ],
+     "ne": "Su yüzeyinde yürüyen böcekler ve yüzeyi buzla kaplı göldeki balıklar anlatılıyor. Suyun hangi özelliklerinin etkili olduğu soruluyor.",
+     "cozum": "6.1. Yüzey gerilimi. Su molekülleri birbirini çeker, buna kohezyon denir. Bu çekim yüzeyde gergin bir zar varmış gibi bir etki yapar. Suyun kendi içindeki kohezyon, böceğin ayağıyla su arasındaki adezyondan büyük olduğu için böcek batmaz.\n\n6.2. Suyun yoğunluğu +4 °C'de en yüksektir, buzun yoğunluğu sudan düşüktür, bu yüzden buz üstte kalır. Üstteki buz tabakası yalıtım yapar, alttaki su donmaz.\nAyrıca suyun özgül ısısı yüksektir, sıcaklığı yavaş değişir.",
+     "dikkat": "Yalnız \"yüzey gerilimi\" yazmak 2 puan, nedeni olan kohezyonu da yaz. 6.2'de tek özellik 3 puan, hem yoğunluğu hem özgül ısıyı yaz."
+    },
+    {
+     "no": 7,
+     "sayfa": "7",
+     "cevap": "15",
+     "puan": 10,
+     "ids": [
+      "0567a44c-0867-42d3-c2f3-08dcd706cac0"
+     ],
+     "ne": "Magnezyum ve demirin bitkide ve insanda ne işe yaradığı tabloda veriliyor. Eksikliklerinde ne olacağını açıklaman isteniyor.",
+     "cozum": "Bitkide: magnezyum klorofilin yapısındadır, demir klorofilin sentezinde görev alır. Biri eksik olursa yaprak sararır, fotosentez yavaşlar.\nİnsanda: magnezyum eksikse kasların ve sinirlerin çalışması aksar. Demir eksikse hemoglobin azalır, dokulara az oksijen taşınır, kansızlık ve hâlsizlik görülür.\nSonuç cümlesi: aynı mineral farklı canlılarda farklı görev yapabilir ve mineraller yaşamsal olayların düzenli sürmesi için gereklidir.",
+     "dikkat": "Dört durumu da (iki mineral, iki canlı) yaz ve sonunda genel bir sonuç çıkar. Sonuç cümlesini yazmayan tam puan alamıyor."
+    }
+   ]
+  },
+  {
+   "ders": "Tarih",
+   "ad": "Yazılıya Hazırlanıyorum, 1. dönem 2. yazılı",
+   "url": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum?sinif=4fc2a7ed-7772-4a14-a4c5-08dcb630897d&ders=996941be-a1d0-f111-b31c-005056a7d529",
+   "nasil": "Açılan sayfada 2. Yazılı dosyasını seç.",
+   "sorular": [
+    {
+     "no": 1,
+     "sayfa": "1",
+     "cevap": "6",
+     "puan": 15,
+     "ids": [
+      "1342dde3-8303-4b36-e99d-08dce2dab3fc"
+     ],
+     "ne": "Bir tarih çalışmasının nasıl yazılması gerektiğini anlatan kısa bir metin var. Bir eserin bilimsel sayılması için gerekenleri nedenleriyle yazman isteniyor.",
+     "cozum": "Metinde dört ölçüt var, her birinin yanına nedenini yaz:\n1. Kaynakça gösterilmeli. Çünkü okuyan bilgiyi kontrol edebilir, başkasının emeğine saygı gösterilmiş olur.\n2. Akademik yazım kurallarına uyulmalı. Çünkü açık ve tutarlı yazı yanlış anlaşılmayı önler.\n3. Olaylar kendi dönemi içinde ve zaman sırasıyla anlatılmalı. Çünkü neden-sonuç ilişkisi ancak böyle doğru kurulur.\n4. Yeni bir bilgi ya da bakış açısı getirmeli. Çünkü çalışmanın amacı tarih bilgisini ilerletmektir.",
+     "dikkat": "Dört ölçütü nedensiz sıralarsan en çok 8 puan alırsın. Tam puan için her maddeye \"çünkü\" ile bir neden ekle."
+    },
+    {
+     "no": 2,
+     "sayfa": "1",
+     "cevap": "7",
+     "puan": 15,
+     "ids": [
+      "0bc1ad9e-e82a-4b6b-e99e-08dce2dab3fc"
+     ],
+     "ne": "Geleneksel ve dijital tarih araştırması karşılaştırılıyor. Dijital yöntemin veri toplama ve incelemedeki üç avantajı soruluyor.",
+     "cozum": "Herhangi üçünü yazman yeter, her biri 5 puan:\n1. Kaynağa kolay ulaşılır, arşive gitmeden internetten bakılabilir.\n2. İnceleme hızlanır, çok sayıda belge kısa sürede taranır.\n3. Büyük veri setleri istatistik araçlarıyla çözümlenebilir.\nDiğerleri: harita (CBS), sosyal ağ ve dil işleme gibi yeni yöntemler, aynı veri üzerinde birlikte çalışma, belgelerin düzenli saklanması, zaman ve masraf tasarrufu.",
+     "dikkat": "Soru veri toplama ve inceleme avantajlarını soruyor. \"Dijital daha modern\" gibi genel bir cümle puan getirmez."
+    },
+    {
+     "no": 3,
+     "sayfa": "1",
+     "cevap": "7 ve 8",
+     "puan": 15,
+     "ids": [
+      "cf11f631-bb0a-49a2-e99f-08dce2dab3fc"
+     ],
+     "ne": "Paleolitik Çağ'daki yaşam ile Tarım Devrimi sonrası anlatılıyor. Mezopotamya'nın toplum yapısında neyin değiştiği soruluyor.",
+     "cozum": "Dört değişikliği sırayla yaz:\n1. Nüfus arttı. Yiyecek bulma kaygısı azaldı, tarlada çalışacak insana ihtiyaç doğdu.\n2. Özel mülkiyet ortaya çıktı. İnsanlar toprağı, aleti ve ürünü sahiplendi.\n3. Yeni meslekler doğdu. Herkes yiyecek aramak zorunda kalmayınca zanaatkâr, tüccar, asker, yönetici ortaya çıktı.\n4. Sınıf farkı oluştu. Eşitliğe dayanan yapının yerini zengin ve güçlü grupların bulunduğu bir düzen aldı.",
+     "dikkat": "Soru toplum yapısını soruyor. \"Buğday ekildi, sulama yapıldı\" ekonomik bir değişimdir, onu toplumsal sonuca bağla. MEB dört madde bekliyor."
+    },
+    {
+     "no": 4,
+     "sayfa": "2",
+     "cevap": "8",
+     "puan": 20,
+     "ids": [
+      "cf11f631-bb0a-49a2-e99f-08dce2dab3fc"
+     ],
+     "ne": "Bir kelime bulutu veriliyor. Tarım Devrimi'nin kültürel faaliyetlere etkisini, her cümlede buluttan en az bir kavram kullanarak beş cümleyle anlatman isteniyor.",
+     "cozum": "Örnek metin (kavramlar büyük harfle):\n1. SULAMA ve yeni ÜRETİM TEKNİKLERİ sayesinde insanlar ihtiyaçlarından fazla ürün elde etti.\n2. Bu ARTI ÜRÜN başka toplumlara satıldı, TİCARET ile birlikte kültürler birbirini tanıdı.\n3. Ürünün ve VERGİnin hesabını tutma ihtiyacı YAZInın ortaya çıkmasını sağladı.\n4. TARLA ÖLÇÜMÜ yapmak matematik ve geometri bilgisini geliştirdi.\n5. Ekim zamanını bilmek için DOĞA OLAYLARI ve gökyüzü GÖZLEMlendi, bu bilgiler TABLETlere yazıldı.",
+     "dikkat": "Her cümle 2, her kavram 2 puan. Beş cümle yaz, birini bile kavramsız bırakma. Cümleler Tarım Devrimi'nin kültüre etkisini anlatmalı, konu dışı cümle sayılmıyor."
+    },
+    {
+     "no": 5,
+     "sayfa": "3",
+     "cevap": "9",
+     "puan": 15,
+     "ids": [
+      "ad:Yönetenler ve Savaşanlar"
+     ],
+     "ne": "Hititler ile Asya Hunlarının yönetimini anlatan iki kısa metin var. Benzerlikleri soruluyor.",
+     "cozum": "Üç benzerlik, her biri 5 puan:\n1. Yetki dine dayanır. Hitit kralı Fırtına Tanrısı'nın temsilcisidir, Hun hükümdarı kutu Tanrı'dan alır.\n2. Meclis vardır. Hititlerde pankuş, Hunlarda toy ya da kurultay.\n3. Taht aynı soyda kalır. Hükümdardan sonra onun soyundan biri başa geçer.",
+     "dikkat": "Soru yalnız benzerlikleri soruyor, farkları yazmak puan getirmez. Her maddede iki devletten de örnek ver."
+    },
+    {
+     "no": 6,
+     "sayfa": "4",
+     "cevap": "9 ve 10",
+     "puan": 20,
+     "ids": [
+      "ad:Yönetenler ve Savaşanlar"
+     ],
+     "ne": "Sümer kentlerini ve Akad Krallığı'nı anlatan iki kaynak veriliyor. Yönetim biçiminin ordunun kullanım amacına nasıl yansıdığı soruluyor.",
+     "cozum": "Sümerler: her kent bağımsız ve kendi hükümdarı var. Kentler toprak ve su yüzünden anlaşmazlık yaşıyor. Bu yüzden ordu kenti ve kaynakları savunmak için kullanılıyor, kentlerin çevresinde surlar var.\n\nAkadlar: Sargon birçok kenti Agade'ye bağlayıp merkezî bir devlet kurmuş. Egemenlik alanını büyütmek istiyorlar. Bu yüzden ordu uzak bölgelere sefer yapmak, ham madde ve zenginlik elde etmek için kullanılıyor.",
+     "dikkat": "Yönetimi ve ordunun amacını ayrı ayrı yazıp aralarına \"bu yüzden\" bağını koymazsan her devlet için 10 yerine 5 puan alırsın."
+    }
+   ]
+  },
+  {
+   "ders": "Matematik",
+   "ad": "Yazılıya Hazırlanıyorum, 1. dönem 2. yazılı",
+   "url": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum?sinif=4fc2a7ed-7772-4a14-a4c5-08dcb630897d&ders=567d47b5-a1d0-f111-b31c-005056a7d529",
+   "nasil": "Açılan sayfada 2. Yazılı dosyasını seç.",
+   "sorular": [
+    {
+     "no": 1,
+     "sayfa": "1",
+     "cevap": "10",
+     "puan": 12,
+     "ids": [
+      "d5e13c32-7dbc-486a-0f63-08dcd95de321"
+     ],
+     "ne": "Farklı iki sayının arasında hep aynı kümeden bir sayı bulunur mu? Bir öğrenci tam sayılar için, diğeri rasyonel sayılar için \"evet\" diyor. İki görüşü değerlendirmen isteniyor.",
+     "cozum": "a) Atilla yanlış. Karşı örnek: 1 ile 2 farklı tam sayılardır ama aralarında tam sayı yoktur. Kural her çift için geçerli olmadığından tam sayılar bu oyunda kullanılamaz.\n\nb) Eymen doğru. p < q iki rasyonel sayı olsun. Ortalamalarını al: x = (p + q) / 2.\nx rasyoneldir, çünkü rasyonellerin toplamı ve 2'ye bölümü yine rasyoneldir.\np < q eşitsizliğine önce p sonra q eklenince 2p < p + q < 2q, 2'ye bölünce p < x < q çıkar. Yani x tam aralarındadır. p ve q herhangi iki sayı olduğu için kural hep geçerlidir.",
+     "dikkat": "b şıkkında yalnız \"1/2 ile 1/3 arasında 5/12 var\" gibi bir örnek yetmez. \"Herhangi iki\" dediği için harfle göstermelisin."
+    },
+    {
+     "no": 2,
+     "sayfa": "2",
+     "cevap": "11",
+     "puan": 14,
+     "ids": [
+      "83484b52-4b01-4d1c-0f64-08dcd95de321"
+     ],
+     "ne": "(a + 2b)² − (a − 2b)² = 8ab özdeşliğini önce işlemle, sonra dört dikdörtgen ve bir kareden oluşan şekille göstermen isteniyor.",
+     "cozum": "a) (a + 2b)² = a² + 4ab + 4b²\n(a − 2b)² = a² − 4ab + 4b²\nFark: a² + 4ab + 4b² − a² + 4ab − 4b² = 8ab.\n\nb) Her dikdörtgenin kenarları a ve 2b, alanı 2ab. Dördü 8ab eder.\nDış karenin kenarı a + 2b, alanı (a + 2b)².\nOrtadaki karenin kenarı a − 2b, alanı (a − 2b)².\nDış kareden ortadaki kareyi çıkarınca dört dikdörtgen kalır: (a + 2b)² − (a − 2b)² = 8ab.",
+     "dikkat": "En çok hata çıkarmada olur: ikinci parantezin bütün işaretleri değişmeli, −(−4ab) = +4ab. b şıkkında ortadaki karenin kenarını (a + 2b) − 4b = a − 2b diye bulduğunu yaz."
+    },
+    {
+     "no": 3,
+     "sayfa": "3",
+     "cevap": "12",
+     "puan": 14,
+     "ids": [
+      "57d6b9af-0719-406f-0e84-08dcd961fedc"
+     ],
+     "ne": "920 litrelik depo sabit hızla doluyor. 2. dakikada 38, 6. dakikada 74 litre su var. Fonksiyonu f(x) = x'ten yola çıkarak yazman ve yorumlaman isteniyor.",
+     "cozum": "a) 4 dakikada 74 − 38 = 36 litre artmış, dakikada 9 litre.\nİlk 2 dakikada 18 litre girmiş, başlangıçta 38 − 18 = 20 litre varmış.\nV(t) = 9t + 20\nDolunca 9t + 20 = 920, t = 100. Tanım kümesi [0, 100].\nDönüşüm: f(t) = t'nin değerleri 9 ile çarpılır, grafik 20 birim yukarı ötelenir.\n\nb) Evet, belirlenebilir. V artan bir fonksiyondur, bu yüzden bire birdir: her su miktarı yalnız bir anda görülür. Süre t = (V − 20) / 9 ile bulunur.",
+     "dikkat": "Depo başta boş değil, 20 litreyi unutma. Tanım kümesi de ayrı puan, depo dolunca su kesildiği için 100'de biter."
+    },
+    {
+     "no": 4,
+     "sayfa": "4",
+     "cevap": "13",
+     "puan": 12,
+     "ids": [
+      "57d6b9af-0719-406f-0e84-08dcd961fedc"
+     ],
+     "ne": "Fahrenheit ile Celsius arasındaki doğrusal ilişki tabloda verilmiş. Bir öğrencinin yazdığı formülü kontrol edip düzeltmen, sonra bir aralığı çevirmen isteniyor.",
+     "cozum": "a) Öğrencinin formülünde 32 yazılınca 5/9 · 32 − 32 = −128/9 çıkıyor, oysa 0 olmalı. 68 için 52/9 çıkıyor, 20 olmalı. Formül yanlış.\nDoğrusu: önce 32 çıkar, sonra 5/9 ile çarp.\ng(x) = 5/9 · (x − 32)\nKontrol: x = 68 için 5/9 · 36 = 20.\n\nb) g(−4) = 5/9 · (−36) = −20 ve g(104) = 5/9 · 72 = 40.\nAralık [−20, 40]. 5/9 pozitif olduğundan g artandır, en küçük x en küçük sonucu, en büyük x en büyük sonucu verir.",
+     "dikkat": "Hata parantezde: 5/9 · x − 32 ile 5/9 · (x − 32) farklıdır. b şıkkında \"artan olduğu için\" demezsen gerekçe puanı gider."
+    },
+    {
+     "no": 5,
+     "sayfa": "5",
+     "cevap": "14",
+     "puan": 12,
+     "ids": [
+      "57d6b9af-0719-406f-0e84-08dcd961fedc"
+     ],
+     "ne": "Bir doğrunun grafiği verilmiş. Doğru (0, 4) ve (2, 0) noktalarından geçiyor. Fonksiyonu yazman ve üç önermeyi değerlendirmen isteniyor.",
+     "cozum": "a) x 2 artınca y 4 azalıyor, eğim −4 / 2 = −2. y eksenini 4'te kesiyor.\ng(x) = −2x + 4\nDönüşüm: f(x) = x'in değerleri −2 ile çarpılır, sonra 4 birim yukarı ötelenir.\n\nb.1) Doğru. x < 2 iken grafik x ekseninin üstünde. −2x + 4 > 0 ise x < 2.\nb.2) Yanlış. g(−1) = 6, 4'ten büyük. x küçüldükçe g büyür, en büyük değeri yoktur.\nb.3) Doğru. g(a) = g(b) ise −2a + 4 = −2b + 4, buradan a = b.",
+     "dikkat": "b.2'de 4'ü en büyük değer sanma, 4 yalnızca y eksenini kestiği yerdir. Eğimin eksi olduğunu da unutma, doğru aşağı iniyor."
+    },
+    {
+     "no": 6,
+     "sayfa": "5 ve 6",
+     "cevap": "15",
+     "puan": 12,
+     "ids": [
+      "def21f6c-840f-4570-0e86-08dcd961fedc"
+     ],
+     "ne": "500 mL hedefli bir dolum hattında şişelerin sapması h(x) = x − 500 ile verilmiş. Sapmanın büyüklüğünü gösteren m fonksiyonu inceleniyor.",
+     "cozum": "a) Büyüklük negatif olamaz: m(x) = |h(x)| = |x − 500|.\nGrafikte h'nin x ekseni altındaki kısmı yukarı yansıtılır, üstteki kısım aynı kalır.\n\nb) m, [480, 500] aralığında azalan: miktar arttıkça hedefe yaklaşılıyor, bu şişelere sıvı eklenmeli.\nm, [500, 520] aralığında artan: miktar arttıkça hedeften uzaklaşılıyor, bu şişelerden sıvı alınmalı.\n500 mL olan şişeye dokunulmaz.\n\nc) x < 500 iken x − 500 negatiftir, işaret değişir:\nm(x) = 500 − x, 480 ≤ x < 500\nm(x) = x − 500, 500 ≤ x ≤ 520\nAralıkları ayıran nokta, içinin sıfır olduğu 500'dür.",
+     "dikkat": "Parçalı yazarken aralıkların 480 ve 520'de bittiğini unutma, x < 500 yazıp bırakma. Kritik nokta mutlak değerin içini sıfır yapan sayıdır."
+    },
+    {
+     "no": 7,
+     "sayfa": "7",
+     "cevap": "16",
+     "puan": 12,
+     "ids": [
+      "d435d892-8a45-4cfe-53b8-08dcf8d40bb6"
+     ],
+     "ne": "Bir atölyenin sabit gideri 12 000 TL, ürün başına maliyeti 200 TL. Satış fiyatı maliyetin %30 fazlası. Kâr için en az kaç satış gerektiği soruluyor.",
+     "cozum": "a) Gider: G(x) = 12 000 + 200x\nSatış fiyatı: 200 + 200 · 0,30 = 260 TL\nGelir: S(x) = 260x (x doğal sayı)\n\nb) Kâr için gelir giderden büyük olmalı:\n260x > 12 000 + 200x\n60x > 12 000\nx > 200\nEn küçük doğal sayı 201. En az 201 ürün satılmalı.",
+     "dikkat": "200 yazma. 200 üründe gelir gidere tam eşittir, kâr sıfırdır. Soru \"kâr elde edebilmek\" dediği için büyüktür işareti kullanılır."
+    },
+    {
+     "no": 8,
+     "sayfa": "8",
+     "cevap": "17",
+     "puan": 12,
+     "ids": [
+      "d435d892-8a45-4cfe-53b8-08dcf8d40bb6"
+     ],
+     "ne": "B aracı A'nın 120 km önünde, A ona 3 saatte ve 240. km'de yetişiyor. Aralarının ne zaman 160 km olacağı ve bir kontrol noktasının ne zaman ikisinin arasında kalacağı soruluyor.",
+     "cozum": "a) A'nın hızı 240 / 3 = 80 km/sa. B 3 saatte 240 − 120 = 120 km gitmiş, hızı 40 km/sa.\nKonumlar: A = 80t, B = 120 + 40t\nİlk 3 saatte aradaki uzaklık en çok 120 km, 160 olamaz.\nSonra A öndedir: 80t − (120 + 40t) = 160, 40t = 280, t = 7 saat.\n\nb) A 320. km'ye 320 / 80 = 4 saatte, B (320 − 120) / 40 = 5 saatte varır.\n4 ile 5. saatler arasında A noktayı geçmiş, B henüz gelmemiştir. Zaman aralığı (4, 5).",
+     "dikkat": "B'nin 120 km önde başladığını unutup hızını 240 / 3 = 80 bulma. b şıkkında uçlar alınmaz, 4 ve 5. saatlerde araçlardan biri tam noktadadır."
+    }
+   ]
+  },
+  {
+   "ders": "Kimya",
+   "ad": "Yazılıya Hazırlanıyorum, 1. dönem 2. yazılı",
+   "url": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum?sinif=4fc2a7ed-7772-4a14-a4c5-08dcb630897d&ders=547d47b5-a1d0-f111-b31c-005056a7d529",
+   "nasil": "Açılan sayfada 2. Yazılı dosyasını seç.",
+   "sorular": [
+    {
+     "no": 1,
+     "sayfa": "1",
+     "cevap": "11",
+     "puan": 11,
+     "ids": [
+      "07872b00-b7f8-42b5-5b76-08dcd6f24f9a"
+     ],
+     "ne": "Altı atomun orbital şemaları verilmiş. Şemalardaki düzenden genel kural çıkarman, bir yerde de verilen kurala uygun düzeni yazman isteniyor.",
+     "cozum": "I. Kural: Elektronlar orbitallere en düşük enerjiliden başlayarak yerleşir. Düşük enerjili orbital dolmadan daha yükseğe geçilmez.\n\nII. Kural: Bir orbitalde en çok iki elektron bulunur ve bunların spinleri zıttır.\n\nIII. Düzen: Borda bir, karbonda iki, azotta üç 2p orbitalinde birer ok var, yani elektronlar önce tek tek yerleşmiş. Bu tek okların hepsi aynı yönde. Eşleşme üç orbital de yarı dolduktan sonra, ilk kez oksijende başlıyor.",
+     "dikkat": "I ve II'de helyumu ya da boru anlatma, her atom için geçerli bir cümle yaz. III'te ise tersine, şemada gördüğün atomları say."
+    },
+    {
+     "no": 2,
+     "sayfa": "2",
+     "cevap": "11",
+     "puan": 11,
+     "ids": [
+      "b3c91296-3c56-448b-5b77-08dcd6f24f9a"
+     ],
+     "ne": "Elektron dizilimi verilen elementlerin tablodaki yerinden kural çıkarman, sonra silisyum ve manganın yerini bulman isteniyor.",
+     "cozum": "a) Periyot: elektron bulunan en yüksek enerji düzeyinin numarası.\nA grubu: en dıştaki s ve p elektronlarının toplamı.\nB grubu: en dıştaki s ile bir alttaki d elektronlarının toplamı.\nBlok: son elektronun girdiği orbital türü.\n\nb) Si: 3s² 3p² ile bitiyor. 3. periyot, 2 + 2 = 4A (14), p bloğu.\nMn: 4s² 3d⁵ ile bitiyor. 4. periyot, 2 + 5 = 7B (7), d bloğu.",
+     "dikkat": "Manganın dizilimi 3d ile bitiyor diye 3. periyot yazma, en yüksek düzey 4. Kuralda takılırsan b şıkkını yine de yap, ayrı puanlanıyor."
+    },
+    {
+     "no": 3,
+     "sayfa": "3",
+     "cevap": "12",
+     "puan": 12,
+     "ids": [
+      "ad:İyon Oluşumu",
+      "b3c91296-3c56-448b-5b77-08dcd6f24f9a"
+     ],
+     "ne": "Maden suyu ve diş macunundaki iyonlardan yola çıkılıyor. Dört atomun iyonunu ve dizilimini yazman, sonra genel kuralı çıkarman isteniyor.",
+     "cozum": "O: 2 elektron alır, O²⁻, 1s² 2s² 2p⁶\nAl: 3 elektron verir, Al³⁺, 1s² 2s² 2p⁶\nCl: 1 elektron alır, Cl⁻, 1s² 2s² 2p⁶ 3s² 3p⁶\nK: 1 elektron verir, K⁺, 1s² 2s² 2p⁶ 3s² 3p⁶\n\nKural: Metaller en dış düzeydeki elektronlarını verip katyon, ametaller elektron alıp anyon oluşturur. İki durumda da iyonun dizilimi en yakın soy gazınkiyle aynı olur.",
+     "dikkat": "Kuralın iki parçası var: elektron alıp verme ve soy gaz dizilimi. Birini yazmazsan 2 puan gider. İyon yükünü yazarken işareti unutma."
+    },
+    {
+     "no": 4,
+     "sayfa": "4",
+     "cevap": "12",
+     "puan": 11,
+     "ids": [
+      "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a"
+     ],
+     "ne": "İkinci ve üçüncü periyot elementlerinin atom yarıçapları grafikte verilmiş. Değişimi sayılarla göstermen ve nedenini açıklaman isteniyor.",
+     "cozum": "Aynı periyotta soldan sağa: azalır.\nÖrnek: Li 152 pm, F 72 pm.\nNeden: Katman sayısı aynı kalırken proton sayısı (çekirdek yükü) artar. Çekirdek elektronları daha güçlü çeker, atom küçülür.\n\nAynı grupta yukarıdan aşağıya: artar.\nÖrnek: Li 152 pm, Na 186 pm.\nNeden: Katman sayısı artar, dıştaki elektronlar çekirdekten uzaklaşır, atom büyür.",
+     "dikkat": "Seçtiğin iki element doğru yerden olmalı: periyot için aynı sıradan, grup için aynı sütundan. Yarıçap değerlerini yazmazsan örnek puanı verilmez."
+    },
+    {
+     "no": 5,
+     "sayfa": "5",
+     "cevap": "12 ve 13",
+     "puan": 11,
+     "ids": [
+      "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a"
+     ],
+     "ne": "İyonlaşma enerjisi ve elektronegatiflik değerleri iki tabloda verilmiş. Değişimi etkileyen iki etmeni örnekle açıklaman isteniyor.",
+     "cozum": "1. etmen, çekirdek yükü: Periyotta soldan sağa proton sayısı artar, çekirdek elektronları daha güçlü çeker. Elektron koparmak zorlaşır, bağ elektronunu çekme isteği artar. Örnek: Li'den F'ye iyonlaşma enerjisi 520'den 1681 kJ/mol'e, elektronegatiflik 1,0'dan 4,0'a çıkar.\n\n2. etmen, katman sayısı: Grupta aşağı indikçe katman artar, elektron çekirdekten uzaklaşır, çekim azalır. Örnek: Li'den K'ye iyonlaşma enerjisi 520'den 419'a, elektronegatiflik 1,0'dan 0,8'e düşer.\n\nEtkisi: İki etmen de bu iki özelliği aynı yönde etkiler.",
+     "dikkat": "Tabloda Be ile B ve N ile O arasında küçük bir terslik var, onu açıklaman beklenmiyor. Son cümleyi (aynı yönde) unutma, ayrı 1 puan."
+    },
+    {
+     "no": 6,
+     "sayfa": "6",
+     "cevap": "13",
+     "puan": 11,
+     "ids": [
+      "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee"
+     ],
+     "ne": "Sodyum, magnezyum ve alüminyumun metalik bağ modelleri ile kaynama noktaları verilmiş. Bağın nasıl oluştuğunu ve kuvvetini neyin belirlediğini yazman isteniyor.",
+     "cozum": "Oluşumu: Metal atomlarının değerlik elektronları tek bir atoma bağlı kalmaz, artı yüklü metal iyonlarının arasında serbestçe dolaşır (elektron denizi). Metalik bağ, bu iyonlarla elektron denizi arasındaki çekimdir.\n\nKuvveti: İyon yükü ve serbest elektron sayısı arttıkça çekim güçlenir. Kanıtı kaynama noktaları: Na (1 elektron) 883 °C, Mg (2) 1090 °C, Al (3) 2519 °C.",
+     "dikkat": "Kuvvet kısmında kaynama noktalarını yazmazsan 3 puan gider. Oluşum kısmında \"elektrostatik çekim\" sözünü mutlaka kullan."
+    },
+    {
+     "no": 7,
+     "sayfa": "7",
+     "cevap": "13",
+     "puan": 11,
+     "ids": [
+      "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee"
+     ],
+     "ne": "Sodyum ile klorun tepkimesinden beş gözlem verilmiş. İki cümlenin gözleme dayalı olup olmadığını nedeniyle yazman isteniyor.",
+     "cozum": "I. Gözleme dayalı olmayan. Çözeltinin elektriği iletmesi iyon olduğunu düşündürür, ama elektronun hangi orbitalden çıktığı deneyde görülemez. Bu, elektron dizilimi bilgisinden gelir.\n\nII. Gözleme dayalı olan. Parlak sarı alev deney sırasında doğrudan görülmüş, 1. gözlemde yazıyor.",
+     "dikkat": "I. cümle bilimsel olarak doğru, ama soru doğru mu diye sormuyor, gözlendi mi diye soruyor. İşaretin yanlışsa gerekçen de puan almıyor."
+    },
+    {
+     "no": 8,
+     "sayfa": "8",
+     "cevap": "14",
+     "puan": 11,
+     "ids": [
+      "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee"
+     ],
+     "ne": "Magnezyum yakılınca oluşan MgO'nun gözlemleri verilmiş. Bir öğrencinin \"bu iyonik bileşiktir\" tahminini gözlemlerle sınaman isteniyor.",
+     "cozum": "a) 1. ve 2. gözlem yetmez. Işık, ısı ve beyaz toz, katının hangi taneciklerden oluştuğunu söylemez.\n3. gözlem: Katı iletmiyor, demek ki serbest hareket eden yüklü tanecik yok.\n4. gözlem: Eriyince iletiyor, demek ki iyonlar serbest kalmış. İkisi birlikte katının yerinde sabit duran iyonlardan oluştuğunu gösterir, tahmini destekler.\n\nb) Sonuç: 2800 °C gibi çok yüksek bir erime sıcaklığı, Mg²⁺ ile O²⁻ arasındaki çekimin çok güçlü olduğunu gösterir.\nYükle ilişkisi: İyonların yükleri +2 ve −2, yani büyük. Yük büyüdükçe çekim artar.",
+     "dikkat": "3. ve 4. gözlemi yalnız tekrar edersen her birinden 1 puan alırsın, iyonların hareketine bağla. b'de +2 ve −2 yüklerini açıkça yaz."
+    },
+    {
+     "no": 9,
+     "sayfa": "9",
+     "cevap": "14",
+     "puan": 11,
+     "ids": [
+      "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee"
+     ],
+     "ne": "İki hidrojen atomunun yaklaşıp H₂ oluşturduğu üç kare gösteriliyor. Karelerden iki önerme çıkarman, sonra iki önermeyi değerlendirmen isteniyor.",
+     "cozum": "a) 1. önerme: İki çekirdek, aralarındaki ortak elektronları çeker ve bu çekim atomları bir arada tutar.\nDurum: 3. karede çekirdeklerin arasındaki bölge koyu, elektronların orada bulunma olasılığı yüksek.\n2. önerme: Elektronlar iki atom tarafından ortak kullanılır.\nDurum: 2. ve 3. karede elektron bulutları iç içe geçiyor.\n\nb) I ilişkili: Atomlar yaklaştıkça mavi bölgelerin iç içe geçtiği karelerde görülüyor.\nII ilişkili değil: Animasyonda sodyum da elektronegatiflik değeri de yok, bu bilgi başka kaynaktan geliyor.",
+     "dikkat": "II. önerme doğru bir bilgi, ama karelerde görünmüyor. Kararı ve nedeni birlikte yazmazsan puan düşer."
+    }
+   ]
+  },
+  {
+   "ders": "Coğrafya",
+   "ad": "Yazılıya Hazırlanıyorum, 1. dönem 2. yazılı",
+   "url": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum?sinif=4fc2a7ed-7772-4a14-a4c5-08dcb630897d&ders=b933d494-a1d0-f111-b31c-005056a7d529",
+   "nasil": "Açılan sayfada 2. Yazılı dosyasını seç.",
+   "sorular": [
+    {
+     "no": 1,
+     "sayfa": "1",
+     "cevap": "5",
+     "puan": 20,
+     "ids": [
+      "b4423f4f-670d-49a5-1f8d-08dcc1da9fcf"
+     ],
+     "ne": "Türkiye'yi ve çevresini anlatan bir metin ile boş kutulu bir harita var. Metindeki on yeri doğru kutuya yazman isteniyor.",
+     "cozum": "Türkiye'yi ortaya koy ve yönlere göre ilerle:\nKuzey: Karadeniz (Türkiye'nin hemen üstü), daha yukarıda Rusya.\nKuzeydoğu: Kafkaslar.\nDoğu: Hazar Havzası.\nGüneydoğu: Orta Doğu.\nGüney: Akdeniz, karşı kıyısında Kuzey Afrika.\nBatı: Adalar Denizi.\nKuzeybatı: Balkanlar, daha uzakta Avrupa.",
+     "dikkat": "Oklar kutudan haritadaki yere gidiyor, kutunun yerine değil okun ucuna bak. Üstteki iki kutudan Karadeniz soldaki, Kafkaslar sağdaki. Her yer 2 puan, boş bırakma."
+    },
+    {
+     "no": 2,
+     "sayfa": "1",
+     "cevap": "6",
+     "puan": 20,
+     "ids": [
+      "b4423f4f-670d-49a5-1f8d-08dcc1da9fcf"
+     ],
+     "ne": "İstanbul Pendik'te otopark yeri seçimi için yapılan bir CBS çalışması anlatılıyor. Hangi bileşenlerin geçtiğini metindeki sözlerle eşleştirmen isteniyor.",
+     "cozum": "Beş bileşen de metinde var:\nKullanıcı: analizi yapan uzmanlar.\nVeri: konum, yol ağı, bina, arazi kullanımı, mevcut ve aday otoparklar, park davranışları, araç sahipliği, nüfus yoğunluğu.\nYazılım: uygun programlar.\nDonanım: bilgisayarlar.\nYöntem: ölçüt belirleme, ağırlıklandırma, mekânsal analiz.",
+     "dikkat": "Bileşenin adını yazmak 1, metindeki sözü göstermek 3 puan. Veriyi ve yöntemi eksik sayarsan 2 puan alırsın, hepsini yaz."
+    },
+    {
+     "no": 3,
+     "sayfa": "2",
+     "cevap": "6 ve 7",
+     "puan": 15,
+     "ids": [
+      "9685b57f-0c8f-4061-e2d9-08dcc21cbbfd"
+     ],
+     "ne": "Antalya için şiddetli yağış, fırtına ve hortum uyarısı yapılmış. Bunun ulaşıma beş etkisini açıklaman isteniyor.",
+     "cozum": "Her biri için olayı ve sonucunu birlikte yaz:\n1. Şiddetli yağış altyapıyı zorlar, caddeleri su basar, şehir içi trafik durur.\n2. Rüzgâr ağaç ve çatı parçalarını yola düşürür, yollar kapanır.\n3. Dalgalar yükselir, liman ve feribot seferleri aksar.\n4. Eğimli yerlerde heyelan olur, kara yolu kapanır.\n5. Fırtına ve hortum nedeniyle uçak seferleri gecikir ya da iptal edilir.",
+     "dikkat": "Soru yalnız ulaşımı soruyor, \"evler zarar görür\" yazma. Hava olayı 1, etkinin nasıl olduğu 2 puan. Beşten fazlası sayılmıyor."
+    },
+    {
+     "no": 4,
+     "sayfa": "2",
+     "cevap": "7",
+     "puan": 12,
+     "ids": [
+      "ad:İklim Sisteminin Bileşenleri",
+      "d5f3b586-7e56-4c6c-e2dc-08dcc21cbbfd"
+     ],
+     "ne": "Kışın Türkiye'yi etkileyen Sibirya yüksek basıncı ile İzlanda alçak basıncı anlatılıyor. İkisini sıcaklık ve yağış bakımından karşılaştırman isteniyor.",
+     "cozum": "Sibirya yüksek basıncı: Soğuk kara üzerinde oluştuğu için havası soğuk ve kurudur. Etkili olduğunda Türkiye'de sıcaklık düşer, yağış azalır, ayaz görülür.\n\nİlişki: Sibirya zayıflayınca İzlanda alçak basıncı etki alanını Türkiye'ye doğru genişletir.\n\nİzlanda alçak basıncı: Okyanus üzerinden geldiği için havası ılık ve nemlidir. Etkili olduğunda kış ılık ve yağışlı geçer.",
+     "dikkat": "Dört ayrı bilgi 3'er puan: Sibirya'nın özelliği, etkisi, aradaki ilişki, İzlanda'nın etkisi. En çok unutulan aradaki ilişkidir."
+    },
+    {
+     "no": 5,
+     "sayfa": "3",
+     "cevap": "7 ve 8",
+     "puan": 18,
+     "ids": [
+      "ad:İklim Sisteminin Bileşenleri",
+      "d5f3b586-7e56-4c6c-e2dc-08dcc21cbbfd"
+     ],
+     "ne": "Yaz ve kış musonlarını anlatan bir metin var. İklim sisteminin hangi bileşenlerinin geçtiğini ve her birinin olaylarla ilişkisini yazman isteniyor.",
+     "cozum": "Atmosfer: Alçak ve yüksek basınç alanları oluşur, muson rüzgârları eser, hava kütleleri yükselip soğur, yağış düşer.\n\nHidrosfer: Hint ve Büyük Okyanus karadan geç ısınıp geç soğur. Yazın okyanustan buharlaşan su havaya nem verir ve yağışa dönüşür.\n\nLitosfer: Asya kıtası yazın çok ısınıp alçak basınç, kışın çok soğuyup yüksek basınç oluşturur. Himalayalar ve Batı Gat Dağları nemli havayı yükselterek yamaçlara bol yağış bıraktırır.",
+     "dikkat": "Her bileşen 6 puan: adı 1, ilişkilendirdiğin her olay 1. Yani her birine en az beş ayrıntı yazmaya çalış. Metinde olmayan buz küreyi ekleme."
+    },
+    {
+     "no": 6,
+     "sayfa": "4",
+     "cevap": "8",
+     "puan": 15,
+     "ids": [
+      "61f6e60a-3549-49ce-e2dd-08dcc21cbbfd"
+     ],
+     "ne": "Avustralya'daki bir yerin aylık sıcaklık ve yağış değerleri dağınık bir tabloda verilmiş. Grafiğini çizip iklim türünü bulman isteniyor.",
+     "cozum": "Önce ayları sırala (sıcaklık, yağış):\nOcak 24 °C, 2 mm\nŞubat 21,5 °C, 5 mm\nMart 20 °C, 10 mm\nNisan 18 °C, 32 mm\nMayıs 15,2 °C, 53 mm\nHaziran 13,5 °C, 85 mm\nTemmuz 13 °C, 95 mm\nAğustos 13,5 °C, 90 mm\nEylül 15 °C, 55 mm\nEkim 17 °C, 38 mm\nKasım 19 °C, 30 mm\nAralık 22 °C, 10 mm\n\nSıcaklığı çizgiyle, yağışı sütunla çiz.\nİklim: Akdeniz iklimi. Yaz (Aralık, Ocak, Şubat) sıcak ve kurak, kış (Haziran, Temmuz, Ağustos) ılık ve yağışlı.",
+     "dikkat": "Avustralya Güney Yarım Küre'dedir, mevsimler bizimkinin tersidir. Temmuz'u en sıcak ay çizersen 1 puana düşersin. Yalnız iklimin adı 5 puan, grafik yarım kalsa da onu yaz."
+    }
+   ]
+  },
+  {
+   "ders": "Türk Dili ve Edebiyatı",
+   "ad": "Yazılıya Hazırlanıyorum, 1. dönem 2. yazılı",
+   "url": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum?sinif=4fc2a7ed-7772-4a14-a4c5-08dcb630897d&ders=014360c7-a1d0-f111-b31c-005056a7d529",
+   "nasil": "Açılan sayfada 2. Yazılı dosyasını seç.",
+   "sorular": [
+    {
+     "no": 1,
+     "sayfa": "1",
+     "cevap": "6",
+     "puan": 15,
+     "ids": [
+      "a1636e40-c316-4b96-4ff3-08dcd25a64d3"
+     ],
+     "ne": "Bir bulutun dilek söylediği kısa bir şiir var. Altı çizili dizedeki edebî sanatları ve kattığı anlamı yazman isteniyor.",
+     "cozum": "Sanatlar: teşhis (kişileştirme) ve intak (konuşturma). Bulut insan gibi bir şey istiyor ve bunu söylüyor.\n\nKattığı anlam: Doğadaki bir varlık duygusu olan biri gibi karşımıza çıkıyor. Böylece özlem ve özgürlük isteği daha canlı ve etkileyici anlatılıyor.",
+     "dikkat": "İki sanatın adı 10, kattığı anlam 5 puan. Yalnız birini yazarsan ya da anlamı atlarsan tam puan alamazsın."
+    },
+    {
+     "no": 2,
+     "sayfa": "1",
+     "cevap": "6",
+     "puan": 15,
+     "ids": [
+      "a1636e40-c316-4b96-4ff3-08dcd25a64d3"
+     ],
+     "ne": "Âşık Veysel'in uzun bir yolu anlatan şiiri veriliyor. Açıkça söylenmeyen iletilerden üçünü yazman isteniyor.",
+     "cozum": "1. Yol, insanın doğumdan ölüme giden hayatıdır. Yürüyüş gerçek bir yolculuk değil yaşamın kendisidir.\n2. Hayat durmadan akar, insan istese de duramaz. Gece gündüz yürümek bunu anlatır.\n3. Dünya geçicidir. İki kapılı han benzetmesinde bir kapı doğum, diğeri ölümdür, insan burada kısa süre kalır.\n(Bir başkası: İnsan hayatın anlamını arar ve belirsizlik duyar.)",
+     "dikkat": "Her ileti 5 puan. \"Şair yolda yürüyor\" açık anlamdır, puan getirmez. Yolun ve hanın neyi temsil ettiğini yaz."
+    },
+    {
+     "no": 3,
+     "sayfa": "2",
+     "cevap": "6",
+     "puan": 15,
+     "ids": [
+      "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3",
+      "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3"
+     ],
+     "ne": "Yaralı bir leyleğin uçmaya çalıştığı bir hikâye parçası var. \"Ayakları yerden kesilmek\" sözünü parçadakinden başka bir anlamda kullanman isteniyor.",
+     "cozum": "Parçada gerçek anlamda: leylek havalanıyor.\nBaşka anlamları: çok sevinmek ya da bir taşıta kavuşup yürümekten kurtulmak.\n\nÖrnek cümleler:\nTakıma seçildiğini duyunca ayakları yerden kesildi.\nİkinci el bir bisiklet aldık, hiç değilse ayağımız yerden kesildi.",
+     "dikkat": "Cümlen hangi anlamı kullandığını belli etmeli. \"Ayakları yerden kesildi.\" diye tek başına yazarsan anlam anlaşılmaz. Kuş ya da uçma örneği verme, o parçadaki anlamdır."
+    },
+    {
+     "no": 4,
+     "sayfa": "2",
+     "cevap": "6",
+     "puan": 15,
+     "ids": [
+      "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3",
+      "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3"
+     ],
+     "ne": "Biri Mehmet Akif'i anlatan, diğeri bir anne ile kızı anlatan iki metin var. Hangisinin öğretici olduğunu bulman ve tür ile gerçeklik bakımından karşılaştırman isteniyor.",
+     "cozum": "a) I. metin öğreticidir. Yazar gerçekten tanıdığı kişileri anlatıp okura bilgi veriyor, sanat yapmaktan çok aktarmayı amaçlıyor.\n\nb) Tür: I. metin anı, II. metin hikâye.\nGerçeklikle ilişkisi: I. metinde yaşanmış gerçek bir olay anlatılıyor. II. metinde olay kurgulanmış.",
+     "dikkat": "a şıkkında yalnız \"I. metin\" yazmak 3 puan, gerekçe 4 puan daha. Anıda \"ben\" diyen yazarın kendisidir, hikâyede anlatıcı yazardan farklıdır."
+    },
+    {
+     "no": 5,
+     "sayfa": "3",
+     "cevap": "7",
+     "puan": 15,
+     "ids": [
+      "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3",
+      "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3"
+     ],
+     "ne": "Halide Edip'in kışın kabak çekirdeği satan yoksul bir adamı anlatan hikâyesi var. Anlatıcının hayranlığı, adamın görünümü ve çuvalı çekmesi yorumlatılıyor.",
+     "cozum": "a) Anlatıcı onu sıradan insanlar arasında bir cesaret ve yücelik kahramanı olarak görüyor. Zor şartlara rağmen çalışmaktan vazgeçmediği için hayran.\n\nb) Büyük gelen potinler, parçalanmış pantolon, ince ve hasta yüz; yoksulluğunu, yalnızlığını ve hayatın onu yıprattığını gösteriyor.\n\nc) Çuvalı zorlanarak çekmesi, zayıf bedenine rağmen sürdürdüğü yaşam mücadelesini ve çalışma zorunluluğunu temsil ediyor.",
+     "dikkat": "Tek kelime yazma. \"Cesur\" ya da \"yoksul\" diye bırakırsan 3 puanda kalır, tam cümle kur ve metinden bir ayrıntı göster."
+    },
+    {
+     "no": 6,
+     "sayfa": "4",
+     "cevap": "7",
+     "puan": 25,
+     "ids": [
+      "d00747d7-acb9-4f04-1bb6-08dcec4d0520"
+     ],
+     "ne": "Cahit Sıtkı'nın gece geçen bir treni anlattığı şiir veriliyor. Bunu bugünün dünyasına taşıyan 50-100 kelimelik bir betimleme paragrafı isteniyor.",
+     "cozum": "Örnek paragraf (64 kelime):\nGece, hızlı tren istasyondan neredeyse sessizce ayrıldı. Telefonumun ekranında annemin mesajı parlıyordu, avucumda ise onun verdiği poğaçanın sıcaklığı vardı. Yanağımı soğuk cama yasladım. Köprü altımızda ince ince titredi, ardından tünel bütün sesleri yuttu. Karanlıkta kendi yüzümü gördüm, biraz da dedeminkini. O da bu yoldan, kömür kokan bir vagonda gitmişti. Zaman trenleri hızlandırmış ama özlem aynı yavaşlıkta kalmıştı. Tünelin ucunda beliren aydınlık yüzüme vurunca gülümsedim.\n\nKontrol: Yedi anahtar kelime var. Görme, işitme, dokunma ve koklama duyuları kullanıldı. Bugün (hızlı tren, telefon) ile değişmeyen duygu (özlem) yan yana.",
+     "dikkat": "Beş madde 5'er puan: kelime sayısı, yazım, anahtar kelimeler, duyular, özgünlük. Yazmayı bitirince yedi anahtar kelimeyi tek tek işaretle, en kolay puan orada."
+    }
+   ]
+  },
+  {
+   "ders": "İngilizce",
+   "ad": "Yazılıya Hazırlanıyorum, 1. dönem 2. yazılı",
+   "url": "https://ogmmateryal.eba.gov.tr/yaziliya-hazirlaniyorum?sinif=4fc2a7ed-7772-4a14-a4c5-08dcb630897d&ders=8f378fa3-a1d0-f111-b31c-005056a7d529",
+   "nasil": "Açılan sayfada 2. Yazılı dosyasını seç.",
+   "sorular": [
+    {
+     "no": 1,
+     "sayfa": "1",
+     "cevap": "9",
+     "puan": 14,
+     "ids": [
+      "5f7f21f6-a89a-47a6-cb45-08dde0b257e4"
+     ],
+     "ne": "Üç ülkeden öğrencinin yemek yazıları var. Kutudaki kelimeleri boşluklara yerleştiriyorsun, bir kelime fazla. Konu 8. sınıf tekrarından.",
+     "cozum": "1. homemade: Büyükanne evde yapıyor, dükkândan almıyorlar.\n2. dessert: Baklava bir tatlı, yemekten sonra yeniyor.\n3. regional: Her yemek ülkenin ayrı bir bölgesine ait.\n4. beans: Beyaz ve sebzeyle ağır ağır pişiyor.\n5. dressing: Yoğurt, limon ve tuzla yapılan salata sosu.\n6. healthy: Sebzesi çok, yağı az.\n7. recommend: Ziyaretçiye bir yemek öneriyor.\nFazla kelime: beef.",
+     "dikkat": "Boşluğun ardındaki cümle hep ipucu veriyor, önce onu oku. Kelimeyi küçük bir yazım hatasıyla yazarsan 1 puan alırsın."
+    },
+    {
+     "no": 2,
+     "sayfa": "2",
+     "cevap": "9 ve 10",
+     "puan": 14,
+     "ids": [
+      "df528b47-24b0-4b65-2e1e-08dde3400bd5"
+     ],
+     "ne": "Bir sınıf internet üzerinden Brezilya ve Güney Kore'yi geziyor. Başlık eşleştirme, not doldurma ve iki soru var.",
+     "cozum": "a) 1. paragraf B (yolculuğa hazırlık), 2. paragraf E (Brezilya'dan selamlama ve kutlama), 3. paragraf A (harfler ve tarih), 4. paragraf D (iki ülke üzerine düşünme). Fazla: C ve F.\n\nb) 1. A virtual world tour\n2. To learn about different countries and cultures\n3. The National Congress building\n4. Independence Day\n5. Gyeongbokgung Palace\n6. Hangeul Day\n\nc) 1. They celebrate with parades and other events.\n2. They are excited to discover more places around the world.",
+     "dikkat": "c1'de iki bilgi var: parades ve other events. Yalnız birini yazarsan 1 puan. c2'de \"surprised\" cümlesini yazma, o duygularını anlatıyor, ne yapmak istediklerini değil."
+    },
+    {
+     "no": 3,
+     "sayfa": "3",
+     "cevap": "11",
+     "puan": 14,
+     "ids": [
+      "694876db-adba-423a-2e1d-08dde3400bd5"
+     ],
+     "ne": "Erken kalkan Beren ile geç kalkan Ayşe'nin günlük düzenleri karşılaştırılıyor. Tablo doldurma ve dört soru var.",
+     "cozum": "a) 1. walks to school / 2. takes the school bus\n3. plans her tasks (ya da takes notes carefully) / 4. reads aloud (ya da learns by heart)\n5. watches a documentary / 6. watches series\n\nb) 1. a: önce çalış, sonra dinlen.\n2. She takes a break and checks messages. (Telefonunu şarj etmesi de olur.)\n3. Beren helps Ayşe organise notes, and Ayşe helps Beren practise presentations.\n4. They study together and help each other.",
+     "dikkat": "Tabloda sütunları karıştırma, Beren solda. b3'te iki kızın yardımını da yaz, biri eksikse 1 puan. She kullanınca fiile -s eklemeyi unutma."
+    },
+    {
+     "no": 4,
+     "sayfa": "4",
+     "cevap": "12",
+     "puan": 16,
+     "ids": [
+      "ec0b031a-fbd1-479a-2e1c-08dde3400bd5"
+     ],
+     "ne": "Zeynep arkadaşı Ece ile farklarını yazıyor. İki çoktan seçmeli soru, sonra fiilleri doğru biçimde yazma var.",
+     "cozum": "a) 1. a) daily routines. 2. b) habits.\n\nb) 1. go (I)\n2. wakes (he = Kerem)\n3. checks (he)\n4. doesn't comb (she = Elif, olumsuz)\n5. don't understand (they = my parents, olumsuz)\n6. makes (she = my mum)\nFazla kelime: sleep.",
+     "dikkat": "Doğru fiili seçip ekini unutursan 1 puan gider. doesn't combs yazma, doesn't'ten sonra fiil yalın kalır. My parents iki kişidir, don't alır."
+    },
+    {
+     "no": 5,
+     "sayfa": "5",
+     "cevap": "13",
+     "puan": 20,
+     "ids": [
+      "694876db-adba-423a-2e1d-08dde3400bd5"
+     ],
+     "ne": "İngiltere'den Harriet'in okul yazısı örnek veriliyor. Altı maddeyi içeren en az altı cümlelik kendi yazın isteniyor.",
+     "cozum": "Örnek (her cümle bir maddeyi karşılıyor):\nHi! I am a ninth-grade student in İstanbul. (kendin)\nMy lessons start at 8.40, so I have breakfast at half past seven. (saat ve rutin)\nMy classmates are funny, and my close friend is Kerem. (arkadaşlar)\nIn science lessons, we do experiments in groups. (derste)\nAt break time, we play chess or talk about games. (teneffüste)\nAfter school, I read my notes and solve ten questions every day. (çalışma alışkanlığı)\nI like my school because I learn new things with my friends.",
+     "dikkat": "Beş ölçüt 4'er puan: içerik, düzen, kelime, doğruluk, özgünlük. Harriet'in cümlelerini alıp adını değiştirme, özgünlükten 0 gelir. Altı maddeyi yazınca tek tek işaretle."
+    },
+    {
+     "no": 6,
+     "sayfa": "6",
+     "cevap": "14",
+     "puan": 10,
+     "ids": [
+      "3a468c65-77d6-4e5a-cd36-08dde8c08e90"
+     ],
+     "ne": "Bir öğretmen ile bir büyükannenin fotoğrafları ve tanıtımları var. Görünüş ve kişilik sıfatlarını yerleştiriyorsun, bir kelime fazla.",
+     "cozum": "Selim: 1. middle-aged (40'larının sonunda), 2. well-built (kasları güçlü, spor yapıyor), 3. wavy (fotoğrafta saçı dalgalı), 4. good-looking (yüzü hoş, şık), 5. generous (kitap alıyor, paylaşıyor).\n\nMargaret: 6. elderly (70'lerinin sonunda), 7. slim, 8. straight (uzun düz saç), 9. cheerful (hep gülümsüyor), 10. calm (hiç kızmıyor).\nFazla kelime: plump.",
+     "dikkat": "Saç ve vücut için fotoğrafa bak, metinde yazmıyor. Boşluktan önce a(n) yazıyor, bu ipucu değildir, her kelime gelebilir."
+    },
+    {
+     "no": 7,
+     "sayfa": "7",
+     "cevap": "14",
+     "puan": 12,
+     "ids": [
+      "3a468c65-77d6-4e5a-cd36-08dde8c08e90"
+     ],
+     "ne": "Gönüllülük kulübünün ilanındaki boşluklara am, is, are, too ve enough yazıyorsun. Kelimeler birden çok kez kullanılabilir.",
+     "cozum": "1. are (our volunteers = they)\n2. Are … 3. enough (Are you careful enough: yeterince dikkatli misin)\n4. are 5. too (are too young: fazla küçükler)\n6. is (Mr Kaya)\n7. is (he)\n8. is 9. too (is too kind to ignore anyone: kimseyi görmezden gelemeyecek kadar kibar)\n10. am (I)\n11. are (they)\n12. are (our friends)",
+     "dikkat": "too sıfattan önce, enough sonra gelir. careful'dan sonraki boşluk bu yüzden enough. 2. boşluk soru başı, büyük harfle Are yaz."
+    }
+   ]
+  }
+ ]
 }
