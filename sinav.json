@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-26",
+ "guncelleme": "2026-12-27",
  "donem": "1. dönem 2. ortak sınav",
  "son": "2027-01-15",
  "exams": [
@@ -2037,11 +2037,11 @@
   }
  ],
  "uygulama": {
-  "kod": 22,
-  "ad": "0.9.3",
-  "not": "Çalışılan dersler ayrı kutularda. MEB örnek sorularının hepsi tek sayfada. Tarih'te Yönetenler ve Savaşanlar'ın eksik sınav notu düzeldi.",
-  "dosya": "surum/dogu-takip-22.bin",
-  "sha256": "23a9e9752587bef2ed5de73c7d4de8a3559463d4ea0c418fcbee4b2680b3274a"
+  "kod": 23,
+  "ad": "0.9.4",
+  "not": "Deneme bölümü geldi: Fizik, Matematik, Kimya ve Biyoloji kâğıtları PDF olarak kaydedilip yazdırılabiliyor.",
+  "dosya": "surum/dogu-takip-23.bin",
+  "sha256": "b22bb3906eb938b055b9f26517bebad118ccfa1514cb31baac72e71c5e6e37c5"
  },
  "meb": [
   {
@@ -2786,6 +2786,208 @@
      "dikkat": "too sıfattan önce, enough sonra gelir. careful'dan sonraki boşluk bu yüzden enough. 2. boşluk soru başı, büyük harfle Are yaz."
     }
    ]
+  }
+ ],
+ "deneme": [
+  {
+   "id": "fizik-1",
+   "ders": "Fizik",
+   "ad": "Fizik Deneme 1",
+   "sure": 40,
+   "pdf": "deneme/fizik-1.pdf",
+   "sha256": "520e3e2b353f52cdc6f662830897bba7e28c39ac004504ad1f193062e825e14d",
+   "sorular": [
+    {
+     "no": 1,
+     "puan": 10,
+     "konu": "22485974-d9a2-4c37-5f19-08dcd173a598"
+    },
+    {
+     "no": 2,
+     "puan": 10,
+     "konu": "22485974-d9a2-4c37-5f19-08dcd173a598"
+    },
+    {
+     "no": 3,
+     "puan": 18,
+     "konu": "6daf58be-7fb1-418e-5423-08dcdd58d2c5"
+    },
+    {
+     "no": 4,
+     "puan": 12,
+     "konu": "eb01fd80-a568-4964-3666-08dcdd596e5d"
+    },
+    {
+     "no": 5,
+     "puan": 14,
+     "konu": "eb01fd80-a568-4964-3666-08dcdd596e5d"
+    },
+    {
+     "no": 6,
+     "puan": 12,
+     "konu": "e65a592e-f900-4e29-3667-08dcdd596e5d"
+    },
+    {
+     "no": 7,
+     "puan": 12,
+     "konu": "66559fbb-496b-436d-3668-08dcdd596e5d"
+    },
+    {
+     "no": 8,
+     "puan": 12,
+     "konu": "66559fbb-496b-436d-3668-08dcdd596e5d"
+    }
+   ]
+  },
+  {
+   "id": "mat-1",
+   "ders": "Matematik",
+   "ad": "Matematik Deneme 1",
+   "sure": 40,
+   "pdf": "deneme/mat-1.pdf",
+   "sorular": [
+    {
+     "no": 1,
+     "puan": 12,
+     "konu": "d5e13c32-7dbc-486a-0f63-08dcd95de321"
+    },
+    {
+     "no": 2,
+     "puan": 12,
+     "konu": "83484b52-4b01-4d1c-0f64-08dcd95de321"
+    },
+    {
+     "no": 3,
+     "puan": 14,
+     "konu": "57d6b9af-0719-406f-0e84-08dcd961fedc"
+    },
+    {
+     "no": 4,
+     "puan": 12,
+     "konu": "57d6b9af-0719-406f-0e84-08dcd961fedc"
+    },
+    {
+     "no": 5,
+     "puan": 14,
+     "konu": "57d6b9af-0719-406f-0e84-08dcd961fedc"
+    },
+    {
+     "no": 6,
+     "puan": 14,
+     "konu": "def21f6c-840f-4570-0e86-08dcd961fedc"
+    },
+    {
+     "no": 7,
+     "puan": 12,
+     "konu": "d435d892-8a45-4cfe-53b8-08dcf8d40bb6"
+    },
+    {
+     "no": 8,
+     "puan": 10,
+     "konu": "d435d892-8a45-4cfe-53b8-08dcf8d40bb6"
+    }
+   ],
+   "sha256": "ee061b807e5892a5e6a782e4b2fbd71f8646ca1a56fc9ca139cfa934a59d00f2"
+  },
+  {
+   "id": "kim-1",
+   "ders": "Kimya",
+   "ad": "Kimya Deneme 1",
+   "sure": 40,
+   "pdf": "deneme/kim-1.pdf",
+   "sorular": [
+    {
+     "no": 1,
+     "puan": 16,
+     "konu": "b3c91296-3c56-448b-5b77-08dcd6f24f9a"
+    },
+    {
+     "no": 2,
+     "puan": 12,
+     "konu": "b3c91296-3c56-448b-5b77-08dcd6f24f9a"
+    },
+    {
+     "no": 3,
+     "puan": 12,
+     "konu": "ad:İyon Oluşumu"
+    },
+    {
+     "no": 4,
+     "puan": 10,
+     "konu": "ad:İyon Oluşumu"
+    },
+    {
+     "no": 5,
+     "puan": 12,
+     "konu": "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a"
+    },
+    {
+     "no": 6,
+     "puan": 12,
+     "konu": "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a"
+    },
+    {
+     "no": 7,
+     "puan": 12,
+     "konu": "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee"
+    },
+    {
+     "no": 8,
+     "puan": 14,
+     "konu": "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee"
+    }
+   ],
+   "sha256": "91204be5d9a2d770c286651232a54ed85b6aaaf21da3cfdbc90e067361b6579f"
+  },
+  {
+   "id": "biy-1",
+   "ders": "Biyoloji",
+   "ad": "Biyoloji Deneme 1",
+   "sure": 40,
+   "pdf": "deneme/biy-1.pdf",
+   "sorular": [
+    {
+     "no": 1,
+     "puan": 12,
+     "konu": "32fa0344-d02d-47bd-83c1-08dcd1721bab"
+    },
+    {
+     "no": 2,
+     "puan": 12,
+     "konu": "32fa0344-d02d-47bd-83c1-08dcd1721bab"
+    },
+    {
+     "no": 3,
+     "puan": 12,
+     "konu": "32fa0344-d02d-47bd-83c1-08dcd1721bab"
+    },
+    {
+     "no": 4,
+     "puan": 14,
+     "konu": "bff0fadc-903a-4828-3aa3-08dcd702dbee"
+    },
+    {
+     "no": 5,
+     "puan": 14,
+     "konu": "bff0fadc-903a-4828-3aa3-08dcd702dbee"
+    },
+    {
+     "no": 6,
+     "puan": 10,
+     "konu": "bff0fadc-903a-4828-3aa3-08dcd702dbee"
+    },
+    {
+     "no": 7,
+     "puan": 14,
+     "konu": "0567a44c-0867-42d3-c2f3-08dcd706cac0"
+    },
+    {
+     "no": 8,
+     "puan": 12,
+     "konu": "0567a44c-0867-42d3-c2f3-08dcd706cac0"
+    }
+   ],
+   "sha256": "00058382d631fda663df01dc68b49d75dff1f783f5ca78e678d02e28142b3fb2"
   }
  ]
 }
