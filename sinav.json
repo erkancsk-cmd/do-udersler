@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-25",
+ "guncelleme": "2026-12-26",
  "donem": "1. dönem 2. ortak sınav",
  "son": "2027-01-15",
  "exams": [
@@ -2037,11 +2037,11 @@
   }
  ],
  "uygulama": {
-  "kod": 21,
-  "ad": "0.9.2",
-  "not": "Daha koyu ve sakin renkler. Parlak lacivertin yerine füme geldi, gece modu koyu griye döndü.",
-  "dosya": "surum/dogu-takip-21.bin",
-  "sha256": "138580e51180c6af6e6f0f1d0caed54e7af652b5dfb32ffa5836894fdf229c30"
+  "kod": 22,
+  "ad": "0.9.3",
+  "not": "Çalışılan dersler ayrı kutularda. MEB örnek sorularının hepsi tek sayfada. Tarih'te Yönetenler ve Savaşanlar'ın eksik sınav notu düzeldi.",
+  "dosya": "surum/dogu-takip-22.bin",
+  "sha256": "23a9e9752587bef2ed5de73c7d4de8a3559463d4ea0c418fcbee4b2680b3274a"
  },
  "meb": [
   {
