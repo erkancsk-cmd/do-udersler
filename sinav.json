@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 24,
-  "ad": "0.9.5",
-  "not": "Sınavlar bölümü artık MEBİ'deki çalışma planını gösteriyor: yalnızca çalışılacak konular, günleriyle birlikte. Matematik'in soru sayıları eklendi.",
-  "dosya": "surum/dogu-takip-24.bin",
-  "sha256": "d47f1e467f2019d301a576d9d100b75f76c28fff0109bacf812e09c5393d7cc8"
+  "kod": 25,
+  "ad": "0.9.6",
+  "not": "Bu hafta bölümü artık bugünün çalışmalarıyla açılıyor, geçmiş günler en altta. Kısa sayfa açılışları çalışma sayılmıyor.",
+  "dosya": "surum/dogu-takip-25.bin",
+  "sha256": "fa887fb265c2e207cbd6f99477fd0e7c95a0ba2cbfb0dd60f6b7de8b4bffab55"
  },
  "meb": [
   {
