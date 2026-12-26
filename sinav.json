@@ -690,7 +690,59 @@
    "units": [],
    "names": [],
    "yok": [],
-   "tablo": "https://meb.ai/ankmeb8"
+   "tablo": "https://meb.ai/ankmeb8",
+   "soru": {
+    "d5e13c32-7dbc-486a-0f63-08dcd95de321": {
+     "p": [
+      [
+       "Sayı Kümeleri",
+       [
+        1
+       ]
+      ]
+     ]
+    },
+    "83484b52-4b01-4d1c-0f64-08dcd95de321": {
+     "p": [
+      [
+       "İşlem Özellikleri ve Cebirsel Gösterim",
+       [
+        1
+       ]
+      ]
+     ]
+    },
+    "57d6b9af-0719-406f-0e84-08dcd961fedc": {
+     "p": [
+      [
+       "Doğrusal Fonksiyonlar",
+       [
+        3
+       ]
+      ]
+     ]
+    },
+    "def21f6c-840f-4570-0e86-08dcd961fedc": {
+     "p": [
+      [
+       "Mutlak Değer Fonksiyonu",
+       [
+        1
+       ]
+      ]
+     ]
+    },
+    "d435d892-8a45-4cfe-53b8-08dcf8d40bb6": {
+     "p": [
+      [
+       "Denklem ve Eşitsizlikler",
+       [
+        2
+       ]
+      ]
+     ]
+    }
+   }
   },
   {
    "ders": "Tarih",
@@ -2037,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 23,
-  "ad": "0.9.4",
-  "not": "Deneme bölümü geldi: Fizik, Matematik, Kimya ve Biyoloji kâğıtları PDF olarak kaydedilip yazdırılabiliyor.",
-  "dosya": "surum/dogu-takip-23.bin",
-  "sha256": "b22bb3906eb938b055b9f26517bebad118ccfa1514cb31baac72e71c5e6e37c5"
+  "kod": 24,
+  "ad": "0.9.5",
+  "not": "Sınavlar bölümü artık MEBİ'deki çalışma planını gösteriyor: yalnızca çalışılacak konular, günleriyle birlikte. Matematik'in soru sayıları eklendi.",
+  "dosya": "surum/dogu-takip-24.bin",
+  "sha256": "d47f1e467f2019d301a576d9d100b75f76c28fff0109bacf812e09c5393d7cc8"
  },
  "meb": [
   {
@@ -2989,5 +3041,6 @@
    ],
    "sha256": "00058382d631fda663df01dc68b49d75dff1f783f5ca78e678d02e28142b3fb2"
   }
- ]
+ ],
+ "planBas": "2026-12-27"
 }
