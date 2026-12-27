@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 25,
-  "ad": "0.9.6",
-  "not": "Bu hafta bölümü artık bugünün çalışmalarıyla açılıyor, geçmiş günler en altta. Kısa sayfa açılışları çalışma sayılmıyor.",
-  "dosya": "surum/dogu-takip-25.bin",
-  "sha256": "fa887fb265c2e207cbd6f99477fd0e7c95a0ba2cbfb0dd60f6b7de8b4bffab55"
+  "kod": 26,
+  "ad": "0.9.7",
+  "not": "MEB örnek soruları artık tarif edilmiyor, sorunun kendisi tablo ve şekilleriyle görünüyor. Dokununca büyüyor.",
+  "dosya": "surum/dogu-takip-26.bin",
+  "sha256": "3e33824741cbd5565ecce1d669c71399bfb52a929cf71b2c2417556b695e0bf1"
  },
  "meb": [
   {
@@ -2112,7 +2112,14 @@
      ],
      "ne": "Serada ölçülen on niceliğin SI birimini yazman ve her birini temel ya da türetilmiş diye ayırman isteniyor.",
      "cozum": "Önce yedi temel niceliği hatırla, listede olanlar temel, kalanlar türetilmiştir.\n\nTemel olanlar: 1 bitki boyu (metre), 2 süre (saniye), 4 ışık şiddeti (kandela), 5 kütle (kilogram), 8 madde miktarı (mol), 9 akım (amper), 10 sıcaklık (kelvin).\n\nTüretilmiş olanlar: 3 yoğunluk (kilogram/metreküp), 6 kuvvet (newton), 7 sürat (metre/saniye).",
-     "dikkat": "Tabloda cm, dakika, g/cm³ ve ton verilmiş. Bunlar SI birimi değil, aynen yazarsan puan kaybedersin. Her doğru boşluk yarım puan, bilmediğin olsa da kalanları doldur."
+     "dikkat": "Tabloda cm, dakika, g/cm³ ve ton verilmiş. Bunlar SI birimi değil, aynen yazarsan puan kaybedersin. Her doğru boşluk yarım puan, bilmediğin olsa da kalanları doldur.",
+     "yer": [
+      [
+       1,
+       0.119,
+       0.944
+      ]
+     ]
     },
     {
      "no": 2,
@@ -2125,7 +2132,14 @@
      ],
      "ne": "İki operatör kamerayı aynı sürede aynı uzaklığa götürüyor, ama biri doğuya biri batıya. Hangi niceliklerin eşit çıktığı ve talimatta neyin eksik olduğu soruluyor.",
      "cozum": "2.1. Yönü olmayanlar eşittir: kütle, süre, alınan yol, ortalama sürat.\nYönü olanlar eşit değildir: yer değiştirme, ortalama hız.\n\n2.2. Eksik bilgi yöndür.\nBirinci deneme: 8 m doğu, 8 / 4 = 2 m/s doğu.\nİkinci deneme: 8 m batı, 2 m/s batı.\nYol ve sürat skaler olduğu için aynı kaldı. Yer değiştirme ve hız vektörel olduğu için yön değişince farklı oldu.",
-     "dikkat": "Eşit olmayanlar sütununda dört boşluk var ama yalnız ikisi dolacak. Boş kalan satırları doldurmak için yanlış nicelik ekleme."
+     "dikkat": "Eşit olmayanlar sütununda dört boşluk var ama yalnız ikisi dolacak. Boş kalan satırları doldurmak için yanlış nicelik ekleme.",
+     "yer": [
+      [
+       2,
+       0.052,
+       0.625
+      ]
+     ]
     },
     {
      "no": 3,
@@ -2137,7 +2151,19 @@
      ],
      "ne": "Beş şamandıranın ölçtüğü akıntı hızı artı ve eksi işaretle verilmiş. Hız vektörlerini çizmen ve karşılaştırman isteniyor.",
      "cozum": "3.1. Artı yukarı (kuzey), eksi aşağı (güney). Oklar sıfırdan başlar:\nK 6 kare yukarı, L 6 kare aşağı, M 6 kare yukarı, N 3 kare yukarı, P 9 kare aşağı.\n\n3.2. Eşit olanlar: K ile M (ikisi de +6).\nBüyüklüğü eşit, yönü zıt olanlar: K ile L ve L ile M.\nN = 3 / 6 = 1/2 olduğundan N, K'nin 1/2 katıdır.\nP = −9 / 6 = −3/2 olduğundan P, K'nin −3/2 katıdır.",
-     "dikkat": "Okun ucunu çizmeyi unutma, ucu olmayan çizgi vektör sayılmaz. Zıt çiftte L'nin hem K hem M ile zıt olduğunu yaz, tek çift yazarsan eksik kalır."
+     "dikkat": "Okun ucunu çizmeyi unutma, ucu olmayan çizgi vektör sayılmaz. Zıt çiftte L'nin hem K hem M ile zıt olduğunu yaz, tek çift yazarsan eksik kalır.",
+     "yer": [
+      [
+       2,
+       0.625,
+       0.944
+      ],
+      [
+       3,
+       0.052,
+       0.552
+      ]
+     ]
     },
     {
      "no": 4,
@@ -2149,7 +2175,19 @@
      ],
      "ne": "Kareli düzlemde yürüyen karıncalardan L'nin yer değiştirmesini uç uca ekleyerek, M'ninkini bileşenlerine ayırarak bulman isteniyor.",
      "cozum": "4.1. L karıncası: 2 batı, 2 güney, 1 doğu, 1 kuzey. Okları sırayla uç uca çiz.\nSonuç: 2 − 1 = 1 birim batı, 2 − 1 = 1 birim güney. Bileşke √2 birim, güneybatı yönünde.\n\n4.2. M karıncası, her vektörü ayır:\n2√2 kuzeydoğu: 2 doğu, 2 kuzey\n3√2 güneydoğu: 3 doğu, 3 güney\n√2 kuzeybatı: 1 batı, 1 kuzey\nDoğu-batı: 2 + 3 − 1 = 4 doğu\nKuzey-güney: 2 + 1 − 3 = 0.\nYer değiştirme 4 birim, doğu yönünde.",
-     "dikkat": "4.2'de bileşenlere doğru ayırmak tek başına 4 puan. Toplamı bulamasan da bileşenleri çiz. √2'leri toplamaya çalışma, yatay ve düşey parçalara ayırınca kökler kaybolur."
+     "dikkat": "4.2'de bileşenlere doğru ayırmak tek başına 4 puan. Toplamı bulamasan da bileşenleri çiz. √2'leri toplamaya çalışma, yatay ve düşey parçalara ayırınca kökler kaybolur.",
+     "yer": [
+      [
+       3,
+       0.552,
+       0.944
+      ],
+      [
+       4,
+       0.052,
+       0.549
+      ]
+     ]
     },
     {
      "no": 5,
@@ -2161,7 +2199,19 @@
      ],
      "ne": "Dört temel kuvvetin kendine özgü ve ortak özelliklerini şemaya yazman, sonra her birine bir örnek vermen isteniyor.",
      "cozum": "5.1. Yalnız o kuvvete ait olan:\nGüçlü nükleer: en güçlü kuvvettir.\nZayıf nükleer: etki mesafesi en kısa olandır.\nKütle çekim: en zayıf kuvvettir.\nElektromanyetik: hem itebilir hem çekebilir, etki mesafesi sonsuzdur.\n\nOrtak olan:\nİki nükleer kuvvet: yalnız atom çekirdeği içindeki mesafelerde etkilidir.\nKütle çekim ve elektromanyetik: etki mesafeleri sonsuzdur.\n\n5.2. Örnekler:\nGüçlü nükleer: bir atomun çekirdeğinin dağılmadan durması.\nZayıf nükleer: radyoaktif bir çekirdeğin bozunması.\nKütle çekim: elmanın yere düşmesi.\nElektromanyetik: mıknatısın çiviyi çekmesi.",
-     "dikkat": "\"Sadece bu kuvvete ait\" denilen kutuya ortak özelliği yazma. Örneğin kütle çekime \"etki mesafesi sonsuzdur\" yazarsan yanlış olur, bu elektromanyetik kuvvette de var. Kendi doğru örneğin de kabul ediliyor."
+     "dikkat": "\"Sadece bu kuvvete ait\" denilen kutuya ortak özelliği yazma. Örneğin kütle çekime \"etki mesafesi sonsuzdur\" yazarsan yanlış olur, bu elektromanyetik kuvvette de var. Kendi doğru örneğin de kabul ediliyor.",
+     "yer": [
+      [
+       4,
+       0.549,
+       0.944
+      ],
+      [
+       5,
+       0.052,
+       0.245
+      ]
+     ]
     },
     {
      "no": 6,
@@ -2173,7 +2223,14 @@
      ],
      "ne": "Bir kurye blokların arasından dolaşarak K'den L'ye 20 saniyede gidiyor. Ortalama sürati ve ortalama hızının büyüklüğü soruluyor.",
      "cozum": "6.1. Yolu parça parça topla:\n60 + 65 + 30 + 50 + 30 + 65 + 60 = 360 m\nOrtalama sürat = 360 / 20 = 18 m/s\n\n6.2. K ile L'yi düz çizgiyle birleştir. Yatay uzaklık 50 + 15 + 15 = 80 m, düşey uzaklık 30 + 30 = 60 m.\nYer değiştirme² = 80² + 60² = 10000, yer değiştirme 100 m\nOrtalama hız = 100 / 20 = 5 m/s",
-     "dikkat": "En çok hata yol parçalarında olur. Aynı renkteki blokların boyu aynı, 65 m olan parçalar 50 + 15'tir. Yolu doğru bulmak 4 puan, yer değiştirmeyi doğru bulmak 3 puan getirir, işlemleri mutlaka yaz."
+     "dikkat": "En çok hata yol parçalarında olur. Aynı renkteki blokların boyu aynı, 65 m olan parçalar 50 + 15'tir. Yolu doğru bulmak 4 puan, yer değiştirmeyi doğru bulmak 3 puan getirir, işlemleri mutlaka yaz.",
+     "yer": [
+      [
+       5,
+       0.245,
+       0.944
+      ]
+     ]
     },
     {
      "no": 7,
@@ -2185,9 +2242,17 @@
      ],
      "ne": "Lambaların önünden geçen bir araç durgun hâlden hızlanıyor. Yol ile yer değiştirme karşılaştırılıyor, sonra ivme soruluyor.",
      "cozum": "7.1. 6. lambadan 1. lambaya 5 aralık var: 5 × 5 = 25 m.\nAlınan yol 25 m, yer değiştirme 25 m batı. Büyüklükleri eşit, çünkü araç düz yolda ve hiç yön değiştirmeden gitti.\nBu her zaman geçerli değildir. Yol kıvrımlıysa ya da araç yön değiştirirse alınan yol yer değiştirmeden büyük olur.\n\n7.2. İlk hız 0, son hız 5 m/s, süre 10 s.\nİvme = (5 − 0) / 10 = 0,5 m/s². Araç batıya doğru hızlandığı için ivmenin yönü batıdır.",
-     "dikkat": "Altı lamba var ama aralık beş tane, 30 m yazma. İvmenin yönü 3 puan, büyüklüğü 3 puan. 7.1'de \"her durumda geçerli değil\" kısmının nedenini yazmak 6 puan."
+     "dikkat": "Altı lamba var ama aralık beş tane, 30 m yazma. İvmenin yönü 3 puan, büyüklüğü 3 puan. 7.1'de \"her durumda geçerli değil\" kısmının nedenini yazmak 6 puan.",
+     "yer": [
+      [
+       6,
+       0.052,
+       0.944
+      ]
+     ]
     }
-   ]
+   ],
+   "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/0a6a1f18-9630-4766-894e-533074f7b040/pdf.pdf"
   },
   {
    "ders": "Biyoloji",
@@ -2205,11 +2270,18 @@
      ],
      "ne": "Yıllara göre bakteri hastalıklarından ölüm oranını gösteren bir grafik veriliyor. Penisilinin katkısı, sonra yeni nesil aşıların kişiye ve topluma katkısı soruluyor.",
      "cozum": "1.1. Önce grafiği oku: 1941'de 100.000 kişide 240 olan ölüm 1950'de 80'e, 1980'de 35'e inmiş.\nSonra anlamını yaz: eskiden öldüren enfeksiyonlar tedavi edilebilir oldu, ameliyatlar ve yaralanmalar daha az tehlikeli hâle geldi, insan ömrü uzadı.\nNottaki uyarıyı da ekle: düşüşte temizlik ve sağlık hizmetlerinin de payı var.\n\n1.2. Kişiye katkısı: bağışıklık hastalıkla karşılaşmadan hazırlanır, hastalanma ve ağır geçirme riski azalır.\nTopluma katkısı: bulaşma yavaşlar, aşı olamayanlar da korunur, hastanelerin yükü azalır.\nGerekçe: antibiyotik virüse etki etmediği için virüs hastalıklarında asıl korunma yolu aşıdır.",
-     "dikkat": "1.1'de grafikten sayı kullanmazsan ya da insan hayatına etkisini yazmazsan 5 puan alırsın. 1.2'de yalnız kişiyi ya da yalnız toplumu yazmak da 5 puanda kalır."
+     "dikkat": "1.1'de grafikten sayı kullanmazsan ya da insan hayatına etkisini yazmazsan 5 puan alırsın. 1.2'de yalnız kişiyi ya da yalnız toplumu yazmak da 5 puanda kalır.",
+     "yer": [
+      [
+       1,
+       0.126,
+       0.942
+      ]
+     ]
     },
     {
      "no": 2,
-     "sayfa": "1 ve 2",
+     "sayfa": "2",
      "cevap": "10",
      "puan": 20,
      "ids": [
@@ -2217,7 +2289,14 @@
      ],
      "ne": "Bir grup, nane yapraklarının neden sarardığını farklı kaynaklardan araştırıyor. Bilimin iki özelliğini bu araştırmadan örnekle göstermen ve iki iddiayı değerlendirmen isteniyor.",
      "cozum": "2.1. Birinci özellik: bilimsel bilgi kanıta dayanır. Blog tek neden olarak azotu söylüyor. Araştırmalar ise toprak, sulama, ışık ve kök sağlığını inceliyor.\nİkinci özellik: bilimde tek yöntem yoktur. Bir araştırma bitkileri gözlemlemiş, diğeri farklı sulanan grupları karşılaştırmış.\n\n2.2. Birinci iddia hatalı. Aynı soruya bir grup gözlemle, diğer grup karşılaştırmayla yanıt aramış, yani tek yöntem yok.\nİkinci iddia hatalı. İlk bulgu son söz değildir. Grup tek kaynakla yetinmemiş, birden fazla araştırmayı incelemiş.",
-     "dikkat": "Yalnız \"hatalı\" diye işaretlemek 3 puan. Nedenini metindeki bir olayla, kendi cümlenle yaz. Metni aynen kopyalarsan da puan kırılıyor."
+     "dikkat": "Yalnız \"hatalı\" diye işaretlemek 3 puan. Nedenini metindeki bir olayla, kendi cümlenle yaz. Metni aynen kopyalarsan da puan kırılıyor.",
+     "yer": [
+      [
+       2,
+       0.058,
+       0.942
+      ]
+     ]
     },
     {
      "no": 3,
@@ -2229,7 +2308,14 @@
      ],
      "ne": "Bir ayçiçeği fidesinin üç günlük gözlemi, sonra bakteri ile bakteriyofajın iki ortamdaki sayıları veriliyor.",
      "cozum": "3.1. Işığa eğilmesi: uyarılara tepki.\nBoyunun uzaması, yeni yaprak: büyüme ve gelişme.\nYapraktan su kaybı: homeostazi. Terleme yaprağın sıcaklığını dengeler, su ve minerallerin taşınmasına yardım eder.\n\n3.2. Kültür ortamında bakteri 100'den 1600'e çıkmış, bakteriyofaj 100'de kalmış. Canlı bakteri bulunan ortamda ise bakteriyofaj 100'den 2400'e çıkmış, bakteri 1000'den 250'ye düşmüş.\nNeden: bakteriyofajın hücresi ve metabolizması yok, konak bakterinin yapılarını kullanmak zorunda.\nSınıflandırma: kalıtsal madde taşıması ve konakta çoğalması canlıya, hücresinin ve metabolizmasının olmaması cansıza benzer. Bu yüzden tek gruba konamaz.",
-     "dikkat": "Su kaybını \"boşaltım\" diye yazma, MEB burada homeostazi bekliyor. 3.2'de hem sayıları hem sınıflandırma nedenini yaz, biri eksikse 5 puan gider."
+     "dikkat": "Su kaybını \"boşaltım\" diye yazma, MEB burada homeostazi bekliyor. 3.2'de hem sayıları hem sınıflandırma nedenini yaz, biri eksikse 5 puan gider.",
+     "yer": [
+      [
+       3,
+       0.058,
+       0.942
+      ]
+     ]
     },
     {
      "no": 4,
@@ -2241,7 +2327,14 @@
      ],
      "ne": "Bir tavşan, havuç bitkisi ve ne olduğu bilinmeyen bir \"K etkeni\" inceleniyor. Tavşanın davranışı ve K etkeninin neden sınıflandırılamadığı soruluyor.",
      "cozum": "4.1. Uyarılara tepki. Uyaran havuç bitkisinin kokusu, tepki tavşanın bitkiye yönelmesi.\n\n4.2. K etkeni virüs gibi davranıyor.\nCanlı sayılamamasının nedenleri: canlı hücre olmayan ortamda çoğalmıyor, orada metabolik faaliyet göstermiyor.\nCansız sayılamamasının nedenleri: kalıtsal maddesi konak hücrede kopyalanıyor, konak hücrede yeni K etkenleri oluşuyor.",
-     "dikkat": "4.1'e gözlemde olmayan beslenme gibi bir özelliği eklersen puan kırılıyor. 4.2'de dört kutu var, her doğru neden ayrı puan, sütunları karıştırma."
+     "dikkat": "4.1'e gözlemde olmayan beslenme gibi bir özelliği eklersen puan kırılıyor. 4.2'de dört kutu var, her doğru neden ayrı puan, sütunları karıştırma.",
+     "yer": [
+      [
+       4,
+       0.058,
+       0.942
+      ]
+     ]
     },
     {
      "no": 5,
@@ -2253,7 +2346,14 @@
      ],
      "ne": "Akvaryumda palyaço balığı, penguen ve denizanası gözlemleniyor. Üçünde de görülen ortak özellik, sonra virüsle ilgili bir çıkarım soruluyor.",
      "cozum": "5.1. Tek özellik seç ve üç canlı için de örnek ver. Örneğin uyarılara tepki:\nBalık: el cama gelince uzaklaşıp sonra yaklaşıyor.\nPenguen: bakıcının elindeki balığa yöneliyor.\nDenizanası: cama yaklaşan ele doğru yöneliyor.\n(Hareket ya da beslenme de seçilebilir.)\n\n5.2. Selin'in çıkarımı eksik. Virüs genetik madde taşır ve çoğalır, bu canlıya benzer. Ama hücresi ve kendi metabolizması yoktur, yalnız konak hücrede çoğalır, bu da canlılardan ayrıldığı yandır. Bu yüzden ne canlı ne cansız diye kesin sınıflandırılabilir.",
-     "dikkat": "5.1'de üç canlı için üç ayrı özellik yazma, aynı özelliği üçünde de göster. \"Hareket ediyor\" demek yetmez, ne yaptığını yaz."
+     "dikkat": "5.1'de üç canlı için üç ayrı özellik yazma, aynı özelliği üçünde de göster. \"Hareket ediyor\" demek yetmez, ne yaptığını yaz.",
+     "yer": [
+      [
+       5,
+       0.058,
+       0.942
+      ]
+     ]
     },
     {
      "no": 6,
@@ -2265,7 +2365,14 @@
      ],
      "ne": "Su yüzeyinde yürüyen böcekler ve yüzeyi buzla kaplı göldeki balıklar anlatılıyor. Suyun hangi özelliklerinin etkili olduğu soruluyor.",
      "cozum": "6.1. Yüzey gerilimi. Su molekülleri birbirini çeker, buna kohezyon denir. Bu çekim yüzeyde gergin bir zar varmış gibi bir etki yapar. Suyun kendi içindeki kohezyon, böceğin ayağıyla su arasındaki adezyondan büyük olduğu için böcek batmaz.\n\n6.2. Suyun yoğunluğu +4 °C'de en yüksektir, buzun yoğunluğu sudan düşüktür, bu yüzden buz üstte kalır. Üstteki buz tabakası yalıtım yapar, alttaki su donmaz.\nAyrıca suyun özgül ısısı yüksektir, sıcaklığı yavaş değişir.",
-     "dikkat": "Yalnız \"yüzey gerilimi\" yazmak 2 puan, nedeni olan kohezyonu da yaz. 6.2'de tek özellik 3 puan, hem yoğunluğu hem özgül ısıyı yaz."
+     "dikkat": "Yalnız \"yüzey gerilimi\" yazmak 2 puan, nedeni olan kohezyonu da yaz. 6.2'de tek özellik 3 puan, hem yoğunluğu hem özgül ısıyı yaz.",
+     "yer": [
+      [
+       6,
+       0.058,
+       0.942
+      ]
+     ]
     },
     {
      "no": 7,
@@ -2277,9 +2384,17 @@
      ],
      "ne": "Magnezyum ve demirin bitkide ve insanda ne işe yaradığı tabloda veriliyor. Eksikliklerinde ne olacağını açıklaman isteniyor.",
      "cozum": "Bitkide: magnezyum klorofilin yapısındadır, demir klorofilin sentezinde görev alır. Biri eksik olursa yaprak sararır, fotosentez yavaşlar.\nİnsanda: magnezyum eksikse kasların ve sinirlerin çalışması aksar. Demir eksikse hemoglobin azalır, dokulara az oksijen taşınır, kansızlık ve hâlsizlik görülür.\nSonuç cümlesi: aynı mineral farklı canlılarda farklı görev yapabilir ve mineraller yaşamsal olayların düzenli sürmesi için gereklidir.",
-     "dikkat": "Dört durumu da (iki mineral, iki canlı) yaz ve sonunda genel bir sonuç çıkar. Sonuç cümlesini yazmayan tam puan alamıyor."
+     "dikkat": "Dört durumu da (iki mineral, iki canlı) yaz ve sonunda genel bir sonuç çıkar. Sonuç cümlesini yazmayan tam puan alamıyor.",
+     "yer": [
+      [
+       7,
+       0.058,
+       0.942
+      ]
+     ]
     }
-   ]
+   ],
+   "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/f6f20f2a-7209-4f96-ae3b-ad1228002ad5/pdf.pdf"
   },
   {
    "ders": "Tarih",
@@ -2297,7 +2412,14 @@
      ],
      "ne": "Bir tarih çalışmasının nasıl yazılması gerektiğini anlatan kısa bir metin var. Bir eserin bilimsel sayılması için gerekenleri nedenleriyle yazman isteniyor.",
      "cozum": "Metinde dört ölçüt var, her birinin yanına nedenini yaz:\n1. Kaynakça gösterilmeli. Çünkü okuyan bilgiyi kontrol edebilir, başkasının emeğine saygı gösterilmiş olur.\n2. Akademik yazım kurallarına uyulmalı. Çünkü açık ve tutarlı yazı yanlış anlaşılmayı önler.\n3. Olaylar kendi dönemi içinde ve zaman sırasıyla anlatılmalı. Çünkü neden-sonuç ilişkisi ancak böyle doğru kurulur.\n4. Yeni bir bilgi ya da bakış açısı getirmeli. Çünkü çalışmanın amacı tarih bilgisini ilerletmektir.",
-     "dikkat": "Dört ölçütü nedensiz sıralarsan en çok 8 puan alırsın. Tam puan için her maddeye \"çünkü\" ile bir neden ekle."
+     "dikkat": "Dört ölçütü nedensiz sıralarsan en çok 8 puan alırsın. Tam puan için her maddeye \"çünkü\" ile bir neden ekle.",
+     "yer": [
+      [
+       1,
+       0.126,
+       0.345
+      ]
+     ]
     },
     {
      "no": 2,
@@ -2309,7 +2431,14 @@
      ],
      "ne": "Geleneksel ve dijital tarih araştırması karşılaştırılıyor. Dijital yöntemin veri toplama ve incelemedeki üç avantajı soruluyor.",
      "cozum": "Herhangi üçünü yazman yeter, her biri 5 puan:\n1. Kaynağa kolay ulaşılır, arşive gitmeden internetten bakılabilir.\n2. İnceleme hızlanır, çok sayıda belge kısa sürede taranır.\n3. Büyük veri setleri istatistik araçlarıyla çözümlenebilir.\nDiğerleri: harita (CBS), sosyal ağ ve dil işleme gibi yeni yöntemler, aynı veri üzerinde birlikte çalışma, belgelerin düzenli saklanması, zaman ve masraf tasarrufu.",
-     "dikkat": "Soru veri toplama ve inceleme avantajlarını soruyor. \"Dijital daha modern\" gibi genel bir cümle puan getirmez."
+     "dikkat": "Soru veri toplama ve inceleme avantajlarını soruyor. \"Dijital daha modern\" gibi genel bir cümle puan getirmez.",
+     "yer": [
+      [
+       1,
+       0.345,
+       0.64
+      ]
+     ]
     },
     {
      "no": 3,
@@ -2321,7 +2450,14 @@
      ],
      "ne": "Paleolitik Çağ'daki yaşam ile Tarım Devrimi sonrası anlatılıyor. Mezopotamya'nın toplum yapısında neyin değiştiği soruluyor.",
      "cozum": "Dört değişikliği sırayla yaz:\n1. Nüfus arttı. Yiyecek bulma kaygısı azaldı, tarlada çalışacak insana ihtiyaç doğdu.\n2. Özel mülkiyet ortaya çıktı. İnsanlar toprağı, aleti ve ürünü sahiplendi.\n3. Yeni meslekler doğdu. Herkes yiyecek aramak zorunda kalmayınca zanaatkâr, tüccar, asker, yönetici ortaya çıktı.\n4. Sınıf farkı oluştu. Eşitliğe dayanan yapının yerini zengin ve güçlü grupların bulunduğu bir düzen aldı.",
-     "dikkat": "Soru toplum yapısını soruyor. \"Buğday ekildi, sulama yapıldı\" ekonomik bir değişimdir, onu toplumsal sonuca bağla. MEB dört madde bekliyor."
+     "dikkat": "Soru toplum yapısını soruyor. \"Buğday ekildi, sulama yapıldı\" ekonomik bir değişimdir, onu toplumsal sonuca bağla. MEB dört madde bekliyor.",
+     "yer": [
+      [
+       1,
+       0.64,
+       0.942
+      ]
+     ]
     },
     {
      "no": 4,
@@ -2333,7 +2469,14 @@
      ],
      "ne": "Bir kelime bulutu veriliyor. Tarım Devrimi'nin kültürel faaliyetlere etkisini, her cümlede buluttan en az bir kavram kullanarak beş cümleyle anlatman isteniyor.",
      "cozum": "Örnek metin (kavramlar büyük harfle):\n1. SULAMA ve yeni ÜRETİM TEKNİKLERİ sayesinde insanlar ihtiyaçlarından fazla ürün elde etti.\n2. Bu ARTI ÜRÜN başka toplumlara satıldı, TİCARET ile birlikte kültürler birbirini tanıdı.\n3. Ürünün ve VERGİnin hesabını tutma ihtiyacı YAZInın ortaya çıkmasını sağladı.\n4. TARLA ÖLÇÜMÜ yapmak matematik ve geometri bilgisini geliştirdi.\n5. Ekim zamanını bilmek için DOĞA OLAYLARI ve gökyüzü GÖZLEMlendi, bu bilgiler TABLETlere yazıldı.",
-     "dikkat": "Her cümle 2, her kavram 2 puan. Beş cümle yaz, birini bile kavramsız bırakma. Cümleler Tarım Devrimi'nin kültüre etkisini anlatmalı, konu dışı cümle sayılmıyor."
+     "dikkat": "Her cümle 2, her kavram 2 puan. Beş cümle yaz, birini bile kavramsız bırakma. Cümleler Tarım Devrimi'nin kültüre etkisini anlatmalı, konu dışı cümle sayılmıyor.",
+     "yer": [
+      [
+       2,
+       0.058,
+       0.942
+      ]
+     ]
     },
     {
      "no": 5,
@@ -2345,7 +2488,14 @@
      ],
      "ne": "Hititler ile Asya Hunlarının yönetimini anlatan iki kısa metin var. Benzerlikleri soruluyor.",
      "cozum": "Üç benzerlik, her biri 5 puan:\n1. Yetki dine dayanır. Hitit kralı Fırtına Tanrısı'nın temsilcisidir, Hun hükümdarı kutu Tanrı'dan alır.\n2. Meclis vardır. Hititlerde pankuş, Hunlarda toy ya da kurultay.\n3. Taht aynı soyda kalır. Hükümdardan sonra onun soyundan biri başa geçer.",
-     "dikkat": "Soru yalnız benzerlikleri soruyor, farkları yazmak puan getirmez. Her maddede iki devletten de örnek ver."
+     "dikkat": "Soru yalnız benzerlikleri soruyor, farkları yazmak puan getirmez. Her maddede iki devletten de örnek ver.",
+     "yer": [
+      [
+       3,
+       0.058,
+       0.942
+      ]
+     ]
     },
     {
      "no": 6,
@@ -2357,9 +2507,17 @@
      ],
      "ne": "Sümer kentlerini ve Akad Krallığı'nı anlatan iki kaynak veriliyor. Yönetim biçiminin ordunun kullanım amacına nasıl yansıdığı soruluyor.",
      "cozum": "Sümerler: her kent bağımsız ve kendi hükümdarı var. Kentler toprak ve su yüzünden anlaşmazlık yaşıyor. Bu yüzden ordu kenti ve kaynakları savunmak için kullanılıyor, kentlerin çevresinde surlar var.\n\nAkadlar: Sargon birçok kenti Agade'ye bağlayıp merkezî bir devlet kurmuş. Egemenlik alanını büyütmek istiyorlar. Bu yüzden ordu uzak bölgelere sefer yapmak, ham madde ve zenginlik elde etmek için kullanılıyor.",
-     "dikkat": "Yönetimi ve ordunun amacını ayrı ayrı yazıp aralarına \"bu yüzden\" bağını koymazsan her devlet için 10 yerine 5 puan alırsın."
+     "dikkat": "Yönetimi ve ordunun amacını ayrı ayrı yazıp aralarına \"bu yüzden\" bağını koymazsan her devlet için 10 yerine 5 puan alırsın.",
+     "yer": [
+      [
+       4,
+       0.058,
+       0.942
+      ]
+     ]
     }
-   ]
+   ],
+   "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/f816649c-f306-4b7f-83d8-ee2ff5b78bab/pdf.pdf"
   },
   {
    "ders": "Matematik",
@@ -2377,7 +2535,14 @@
      ],
      "ne": "Farklı iki sayının arasında hep aynı kümeden bir sayı bulunur mu? Bir öğrenci tam sayılar için, diğeri rasyonel sayılar için \"evet\" diyor. İki görüşü değerlendirmen isteniyor.",
      "cozum": "a) Atilla yanlış. Karşı örnek: 1 ile 2 farklı tam sayılardır ama aralarında tam sayı yoktur. Kural her çift için geçerli olmadığından tam sayılar bu oyunda kullanılamaz.\n\nb) Eymen doğru. p < q iki rasyonel sayı olsun. Ortalamalarını al: x = (p + q) / 2.\nx rasyoneldir, çünkü rasyonellerin toplamı ve 2'ye bölümü yine rasyoneldir.\np < q eşitsizliğine önce p sonra q eklenince 2p < p + q < 2q, 2'ye bölünce p < x < q çıkar. Yani x tam aralarındadır. p ve q herhangi iki sayı olduğu için kural hep geçerlidir.",
-     "dikkat": "b şıkkında yalnız \"1/2 ile 1/3 arasında 5/12 var\" gibi bir örnek yetmez. \"Herhangi iki\" dediği için harfle göstermelisin."
+     "dikkat": "b şıkkında yalnız \"1/2 ile 1/3 arasında 5/12 var\" gibi bir örnek yetmez. \"Herhangi iki\" dediği için harfle göstermelisin.",
+     "yer": [
+      [
+       1,
+       0.119,
+       0.944
+      ]
+     ]
     },
     {
      "no": 2,
@@ -2389,7 +2554,14 @@
      ],
      "ne": "(a + 2b)² − (a − 2b)² = 8ab özdeşliğini önce işlemle, sonra dört dikdörtgen ve bir kareden oluşan şekille göstermen isteniyor.",
      "cozum": "a) (a + 2b)² = a² + 4ab + 4b²\n(a − 2b)² = a² − 4ab + 4b²\nFark: a² + 4ab + 4b² − a² + 4ab − 4b² = 8ab.\n\nb) Her dikdörtgenin kenarları a ve 2b, alanı 2ab. Dördü 8ab eder.\nDış karenin kenarı a + 2b, alanı (a + 2b)².\nOrtadaki karenin kenarı a − 2b, alanı (a − 2b)².\nDış kareden ortadaki kareyi çıkarınca dört dikdörtgen kalır: (a + 2b)² − (a − 2b)² = 8ab.",
-     "dikkat": "En çok hata çıkarmada olur: ikinci parantezin bütün işaretleri değişmeli, −(−4ab) = +4ab. b şıkkında ortadaki karenin kenarını (a + 2b) − 4b = a − 2b diye bulduğunu yaz."
+     "dikkat": "En çok hata çıkarmada olur: ikinci parantezin bütün işaretleri değişmeli, −(−4ab) = +4ab. b şıkkında ortadaki karenin kenarını (a + 2b) − 4b = a − 2b diye bulduğunu yaz.",
+     "yer": [
+      [
+       2,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 3,
@@ -2401,7 +2573,14 @@
      ],
      "ne": "920 litrelik depo sabit hızla doluyor. 2. dakikada 38, 6. dakikada 74 litre su var. Fonksiyonu f(x) = x'ten yola çıkarak yazman ve yorumlaman isteniyor.",
      "cozum": "a) 4 dakikada 74 − 38 = 36 litre artmış, dakikada 9 litre.\nİlk 2 dakikada 18 litre girmiş, başlangıçta 38 − 18 = 20 litre varmış.\nV(t) = 9t + 20\nDolunca 9t + 20 = 920, t = 100. Tanım kümesi [0, 100].\nDönüşüm: f(t) = t'nin değerleri 9 ile çarpılır, grafik 20 birim yukarı ötelenir.\n\nb) Evet, belirlenebilir. V artan bir fonksiyondur, bu yüzden bire birdir: her su miktarı yalnız bir anda görülür. Süre t = (V − 20) / 9 ile bulunur.",
-     "dikkat": "Depo başta boş değil, 20 litreyi unutma. Tanım kümesi de ayrı puan, depo dolunca su kesildiği için 100'de biter."
+     "dikkat": "Depo başta boş değil, 20 litreyi unutma. Tanım kümesi de ayrı puan, depo dolunca su kesildiği için 100'de biter.",
+     "yer": [
+      [
+       3,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 4,
@@ -2413,7 +2592,14 @@
      ],
      "ne": "Fahrenheit ile Celsius arasındaki doğrusal ilişki tabloda verilmiş. Bir öğrencinin yazdığı formülü kontrol edip düzeltmen, sonra bir aralığı çevirmen isteniyor.",
      "cozum": "a) Öğrencinin formülünde 32 yazılınca 5/9 · 32 − 32 = −128/9 çıkıyor, oysa 0 olmalı. 68 için 52/9 çıkıyor, 20 olmalı. Formül yanlış.\nDoğrusu: önce 32 çıkar, sonra 5/9 ile çarp.\ng(x) = 5/9 · (x − 32)\nKontrol: x = 68 için 5/9 · 36 = 20.\n\nb) g(−4) = 5/9 · (−36) = −20 ve g(104) = 5/9 · 72 = 40.\nAralık [−20, 40]. 5/9 pozitif olduğundan g artandır, en küçük x en küçük sonucu, en büyük x en büyük sonucu verir.",
-     "dikkat": "Hata parantezde: 5/9 · x − 32 ile 5/9 · (x − 32) farklıdır. b şıkkında \"artan olduğu için\" demezsen gerekçe puanı gider."
+     "dikkat": "Hata parantezde: 5/9 · x − 32 ile 5/9 · (x − 32) farklıdır. b şıkkında \"artan olduğu için\" demezsen gerekçe puanı gider.",
+     "yer": [
+      [
+       4,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 5,
@@ -2425,11 +2611,18 @@
      ],
      "ne": "Bir doğrunun grafiği verilmiş. Doğru (0, 4) ve (2, 0) noktalarından geçiyor. Fonksiyonu yazman ve üç önermeyi değerlendirmen isteniyor.",
      "cozum": "a) x 2 artınca y 4 azalıyor, eğim −4 / 2 = −2. y eksenini 4'te kesiyor.\ng(x) = −2x + 4\nDönüşüm: f(x) = x'in değerleri −2 ile çarpılır, sonra 4 birim yukarı ötelenir.\n\nb.1) Doğru. x < 2 iken grafik x ekseninin üstünde. −2x + 4 > 0 ise x < 2.\nb.2) Yanlış. g(−1) = 6, 4'ten büyük. x küçüldükçe g büyür, en büyük değeri yoktur.\nb.3) Doğru. g(a) = g(b) ise −2a + 4 = −2b + 4, buradan a = b.",
-     "dikkat": "b.2'de 4'ü en büyük değer sanma, 4 yalnızca y eksenini kestiği yerdir. Eğimin eksi olduğunu da unutma, doğru aşağı iniyor."
+     "dikkat": "b.2'de 4'ü en büyük değer sanma, 4 yalnızca y eksenini kestiği yerdir. Eğimin eksi olduğunu da unutma, doğru aşağı iniyor.",
+     "yer": [
+      [
+       5,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 6,
-     "sayfa": "5 ve 6",
+     "sayfa": "6",
      "cevap": "15",
      "puan": 12,
      "ids": [
@@ -2437,7 +2630,14 @@
      ],
      "ne": "500 mL hedefli bir dolum hattında şişelerin sapması h(x) = x − 500 ile verilmiş. Sapmanın büyüklüğünü gösteren m fonksiyonu inceleniyor.",
      "cozum": "a) Büyüklük negatif olamaz: m(x) = |h(x)| = |x − 500|.\nGrafikte h'nin x ekseni altındaki kısmı yukarı yansıtılır, üstteki kısım aynı kalır.\n\nb) m, [480, 500] aralığında azalan: miktar arttıkça hedefe yaklaşılıyor, bu şişelere sıvı eklenmeli.\nm, [500, 520] aralığında artan: miktar arttıkça hedeften uzaklaşılıyor, bu şişelerden sıvı alınmalı.\n500 mL olan şişeye dokunulmaz.\n\nc) x < 500 iken x − 500 negatiftir, işaret değişir:\nm(x) = 500 − x, 480 ≤ x < 500\nm(x) = x − 500, 500 ≤ x ≤ 520\nAralıkları ayıran nokta, içinin sıfır olduğu 500'dür.",
-     "dikkat": "Parçalı yazarken aralıkların 480 ve 520'de bittiğini unutma, x < 500 yazıp bırakma. Kritik nokta mutlak değerin içini sıfır yapan sayıdır."
+     "dikkat": "Parçalı yazarken aralıkların 480 ve 520'de bittiğini unutma, x < 500 yazıp bırakma. Kritik nokta mutlak değerin içini sıfır yapan sayıdır.",
+     "yer": [
+      [
+       6,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 7,
@@ -2449,7 +2649,14 @@
      ],
      "ne": "Bir atölyenin sabit gideri 12 000 TL, ürün başına maliyeti 200 TL. Satış fiyatı maliyetin %30 fazlası. Kâr için en az kaç satış gerektiği soruluyor.",
      "cozum": "a) Gider: G(x) = 12 000 + 200x\nSatış fiyatı: 200 + 200 · 0,30 = 260 TL\nGelir: S(x) = 260x (x doğal sayı)\n\nb) Kâr için gelir giderden büyük olmalı:\n260x > 12 000 + 200x\n60x > 12 000\nx > 200\nEn küçük doğal sayı 201. En az 201 ürün satılmalı.",
-     "dikkat": "200 yazma. 200 üründe gelir gidere tam eşittir, kâr sıfırdır. Soru \"kâr elde edebilmek\" dediği için büyüktür işareti kullanılır."
+     "dikkat": "200 yazma. 200 üründe gelir gidere tam eşittir, kâr sıfırdır. Soru \"kâr elde edebilmek\" dediği için büyüktür işareti kullanılır.",
+     "yer": [
+      [
+       7,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 8,
@@ -2461,9 +2668,17 @@
      ],
      "ne": "B aracı A'nın 120 km önünde, A ona 3 saatte ve 240. km'de yetişiyor. Aralarının ne zaman 160 km olacağı ve bir kontrol noktasının ne zaman ikisinin arasında kalacağı soruluyor.",
      "cozum": "a) A'nın hızı 240 / 3 = 80 km/sa. B 3 saatte 240 − 120 = 120 km gitmiş, hızı 40 km/sa.\nKonumlar: A = 80t, B = 120 + 40t\nİlk 3 saatte aradaki uzaklık en çok 120 km, 160 olamaz.\nSonra A öndedir: 80t − (120 + 40t) = 160, 40t = 280, t = 7 saat.\n\nb) A 320. km'ye 320 / 80 = 4 saatte, B (320 − 120) / 40 = 5 saatte varır.\n4 ile 5. saatler arasında A noktayı geçmiş, B henüz gelmemiştir. Zaman aralığı (4, 5).",
-     "dikkat": "B'nin 120 km önde başladığını unutup hızını 240 / 3 = 80 bulma. b şıkkında uçlar alınmaz, 4 ve 5. saatlerde araçlardan biri tam noktadadır."
+     "dikkat": "B'nin 120 km önde başladığını unutup hızını 240 / 3 = 80 bulma. b şıkkında uçlar alınmaz, 4 ve 5. saatlerde araçlardan biri tam noktadadır.",
+     "yer": [
+      [
+       8,
+       0.052,
+       0.944
+      ]
+     ]
     }
-   ]
+   ],
+   "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/d05a15ab-74d5-468b-b246-e01de933ddb8/pdf.pdf"
   },
   {
    "ders": "Kimya",
@@ -2481,7 +2696,14 @@
      ],
      "ne": "Altı atomun orbital şemaları verilmiş. Şemalardaki düzenden genel kural çıkarman, bir yerde de verilen kurala uygun düzeni yazman isteniyor.",
      "cozum": "I. Kural: Elektronlar orbitallere en düşük enerjiliden başlayarak yerleşir. Düşük enerjili orbital dolmadan daha yükseğe geçilmez.\n\nII. Kural: Bir orbitalde en çok iki elektron bulunur ve bunların spinleri zıttır.\n\nIII. Düzen: Borda bir, karbonda iki, azotta üç 2p orbitalinde birer ok var, yani elektronlar önce tek tek yerleşmiş. Bu tek okların hepsi aynı yönde. Eşleşme üç orbital de yarı dolduktan sonra, ilk kez oksijende başlıyor.",
-     "dikkat": "I ve II'de helyumu ya da boru anlatma, her atom için geçerli bir cümle yaz. III'te ise tersine, şemada gördüğün atomları say."
+     "dikkat": "I ve II'de helyumu ya da boru anlatma, her atom için geçerli bir cümle yaz. III'te ise tersine, şemada gördüğün atomları say.",
+     "yer": [
+      [
+       1,
+       0.12,
+       0.944
+      ]
+     ]
     },
     {
      "no": 2,
@@ -2493,7 +2715,14 @@
      ],
      "ne": "Elektron dizilimi verilen elementlerin tablodaki yerinden kural çıkarman, sonra silisyum ve manganın yerini bulman isteniyor.",
      "cozum": "a) Periyot: elektron bulunan en yüksek enerji düzeyinin numarası.\nA grubu: en dıştaki s ve p elektronlarının toplamı.\nB grubu: en dıştaki s ile bir alttaki d elektronlarının toplamı.\nBlok: son elektronun girdiği orbital türü.\n\nb) Si: 3s² 3p² ile bitiyor. 3. periyot, 2 + 2 = 4A (14), p bloğu.\nMn: 4s² 3d⁵ ile bitiyor. 4. periyot, 2 + 5 = 7B (7), d bloğu.",
-     "dikkat": "Manganın dizilimi 3d ile bitiyor diye 3. periyot yazma, en yüksek düzey 4. Kuralda takılırsan b şıkkını yine de yap, ayrı puanlanıyor."
+     "dikkat": "Manganın dizilimi 3d ile bitiyor diye 3. periyot yazma, en yüksek düzey 4. Kuralda takılırsan b şıkkını yine de yap, ayrı puanlanıyor.",
+     "yer": [
+      [
+       2,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 3,
@@ -2506,7 +2735,14 @@
      ],
      "ne": "Maden suyu ve diş macunundaki iyonlardan yola çıkılıyor. Dört atomun iyonunu ve dizilimini yazman, sonra genel kuralı çıkarman isteniyor.",
      "cozum": "O: 2 elektron alır, O²⁻, 1s² 2s² 2p⁶\nAl: 3 elektron verir, Al³⁺, 1s² 2s² 2p⁶\nCl: 1 elektron alır, Cl⁻, 1s² 2s² 2p⁶ 3s² 3p⁶\nK: 1 elektron verir, K⁺, 1s² 2s² 2p⁶ 3s² 3p⁶\n\nKural: Metaller en dış düzeydeki elektronlarını verip katyon, ametaller elektron alıp anyon oluşturur. İki durumda da iyonun dizilimi en yakın soy gazınkiyle aynı olur.",
-     "dikkat": "Kuralın iki parçası var: elektron alıp verme ve soy gaz dizilimi. Birini yazmazsan 2 puan gider. İyon yükünü yazarken işareti unutma."
+     "dikkat": "Kuralın iki parçası var: elektron alıp verme ve soy gaz dizilimi. Birini yazmazsan 2 puan gider. İyon yükünü yazarken işareti unutma.",
+     "yer": [
+      [
+       3,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 4,
@@ -2518,7 +2754,14 @@
      ],
      "ne": "İkinci ve üçüncü periyot elementlerinin atom yarıçapları grafikte verilmiş. Değişimi sayılarla göstermen ve nedenini açıklaman isteniyor.",
      "cozum": "Aynı periyotta soldan sağa: azalır.\nÖrnek: Li 152 pm, F 72 pm.\nNeden: Katman sayısı aynı kalırken proton sayısı (çekirdek yükü) artar. Çekirdek elektronları daha güçlü çeker, atom küçülür.\n\nAynı grupta yukarıdan aşağıya: artar.\nÖrnek: Li 152 pm, Na 186 pm.\nNeden: Katman sayısı artar, dıştaki elektronlar çekirdekten uzaklaşır, atom büyür.",
-     "dikkat": "Seçtiğin iki element doğru yerden olmalı: periyot için aynı sıradan, grup için aynı sütundan. Yarıçap değerlerini yazmazsan örnek puanı verilmez."
+     "dikkat": "Seçtiğin iki element doğru yerden olmalı: periyot için aynı sıradan, grup için aynı sütundan. Yarıçap değerlerini yazmazsan örnek puanı verilmez.",
+     "yer": [
+      [
+       4,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 5,
@@ -2530,7 +2773,14 @@
      ],
      "ne": "İyonlaşma enerjisi ve elektronegatiflik değerleri iki tabloda verilmiş. Değişimi etkileyen iki etmeni örnekle açıklaman isteniyor.",
      "cozum": "1. etmen, çekirdek yükü: Periyotta soldan sağa proton sayısı artar, çekirdek elektronları daha güçlü çeker. Elektron koparmak zorlaşır, bağ elektronunu çekme isteği artar. Örnek: Li'den F'ye iyonlaşma enerjisi 520'den 1681 kJ/mol'e, elektronegatiflik 1,0'dan 4,0'a çıkar.\n\n2. etmen, katman sayısı: Grupta aşağı indikçe katman artar, elektron çekirdekten uzaklaşır, çekim azalır. Örnek: Li'den K'ye iyonlaşma enerjisi 520'den 419'a, elektronegatiflik 1,0'dan 0,8'e düşer.\n\nEtkisi: İki etmen de bu iki özelliği aynı yönde etkiler.",
-     "dikkat": "Tabloda Be ile B ve N ile O arasında küçük bir terslik var, onu açıklaman beklenmiyor. Son cümleyi (aynı yönde) unutma, ayrı 1 puan."
+     "dikkat": "Tabloda Be ile B ve N ile O arasında küçük bir terslik var, onu açıklaman beklenmiyor. Son cümleyi (aynı yönde) unutma, ayrı 1 puan.",
+     "yer": [
+      [
+       5,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 6,
@@ -2542,7 +2792,14 @@
      ],
      "ne": "Sodyum, magnezyum ve alüminyumun metalik bağ modelleri ile kaynama noktaları verilmiş. Bağın nasıl oluştuğunu ve kuvvetini neyin belirlediğini yazman isteniyor.",
      "cozum": "Oluşumu: Metal atomlarının değerlik elektronları tek bir atoma bağlı kalmaz, artı yüklü metal iyonlarının arasında serbestçe dolaşır (elektron denizi). Metalik bağ, bu iyonlarla elektron denizi arasındaki çekimdir.\n\nKuvveti: İyon yükü ve serbest elektron sayısı arttıkça çekim güçlenir. Kanıtı kaynama noktaları: Na (1 elektron) 883 °C, Mg (2) 1090 °C, Al (3) 2519 °C.",
-     "dikkat": "Kuvvet kısmında kaynama noktalarını yazmazsan 3 puan gider. Oluşum kısmında \"elektrostatik çekim\" sözünü mutlaka kullan."
+     "dikkat": "Kuvvet kısmında kaynama noktalarını yazmazsan 3 puan gider. Oluşum kısmında \"elektrostatik çekim\" sözünü mutlaka kullan.",
+     "yer": [
+      [
+       6,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 7,
@@ -2554,7 +2811,14 @@
      ],
      "ne": "Sodyum ile klorun tepkimesinden beş gözlem verilmiş. İki cümlenin gözleme dayalı olup olmadığını nedeniyle yazman isteniyor.",
      "cozum": "I. Gözleme dayalı olmayan. Çözeltinin elektriği iletmesi iyon olduğunu düşündürür, ama elektronun hangi orbitalden çıktığı deneyde görülemez. Bu, elektron dizilimi bilgisinden gelir.\n\nII. Gözleme dayalı olan. Parlak sarı alev deney sırasında doğrudan görülmüş, 1. gözlemde yazıyor.",
-     "dikkat": "I. cümle bilimsel olarak doğru, ama soru doğru mu diye sormuyor, gözlendi mi diye soruyor. İşaretin yanlışsa gerekçen de puan almıyor."
+     "dikkat": "I. cümle bilimsel olarak doğru, ama soru doğru mu diye sormuyor, gözlendi mi diye soruyor. İşaretin yanlışsa gerekçen de puan almıyor.",
+     "yer": [
+      [
+       7,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 8,
@@ -2566,7 +2830,14 @@
      ],
      "ne": "Magnezyum yakılınca oluşan MgO'nun gözlemleri verilmiş. Bir öğrencinin \"bu iyonik bileşiktir\" tahminini gözlemlerle sınaman isteniyor.",
      "cozum": "a) 1. ve 2. gözlem yetmez. Işık, ısı ve beyaz toz, katının hangi taneciklerden oluştuğunu söylemez.\n3. gözlem: Katı iletmiyor, demek ki serbest hareket eden yüklü tanecik yok.\n4. gözlem: Eriyince iletiyor, demek ki iyonlar serbest kalmış. İkisi birlikte katının yerinde sabit duran iyonlardan oluştuğunu gösterir, tahmini destekler.\n\nb) Sonuç: 2800 °C gibi çok yüksek bir erime sıcaklığı, Mg²⁺ ile O²⁻ arasındaki çekimin çok güçlü olduğunu gösterir.\nYükle ilişkisi: İyonların yükleri +2 ve −2, yani büyük. Yük büyüdükçe çekim artar.",
-     "dikkat": "3. ve 4. gözlemi yalnız tekrar edersen her birinden 1 puan alırsın, iyonların hareketine bağla. b'de +2 ve −2 yüklerini açıkça yaz."
+     "dikkat": "3. ve 4. gözlemi yalnız tekrar edersen her birinden 1 puan alırsın, iyonların hareketine bağla. b'de +2 ve −2 yüklerini açıkça yaz.",
+     "yer": [
+      [
+       8,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 9,
@@ -2578,9 +2849,17 @@
      ],
      "ne": "İki hidrojen atomunun yaklaşıp H₂ oluşturduğu üç kare gösteriliyor. Karelerden iki önerme çıkarman, sonra iki önermeyi değerlendirmen isteniyor.",
      "cozum": "a) 1. önerme: İki çekirdek, aralarındaki ortak elektronları çeker ve bu çekim atomları bir arada tutar.\nDurum: 3. karede çekirdeklerin arasındaki bölge koyu, elektronların orada bulunma olasılığı yüksek.\n2. önerme: Elektronlar iki atom tarafından ortak kullanılır.\nDurum: 2. ve 3. karede elektron bulutları iç içe geçiyor.\n\nb) I ilişkili: Atomlar yaklaştıkça mavi bölgelerin iç içe geçtiği karelerde görülüyor.\nII ilişkili değil: Animasyonda sodyum da elektronegatiflik değeri de yok, bu bilgi başka kaynaktan geliyor.",
-     "dikkat": "II. önerme doğru bir bilgi, ama karelerde görünmüyor. Kararı ve nedeni birlikte yazmazsan puan düşer."
+     "dikkat": "II. önerme doğru bir bilgi, ama karelerde görünmüyor. Kararı ve nedeni birlikte yazmazsan puan düşer.",
+     "yer": [
+      [
+       9,
+       0.052,
+       0.944
+      ]
+     ]
     }
-   ]
+   ],
+   "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/d0513c4d-59c7-4493-a978-64694429279e/pdf.pdf"
   },
   {
    "ders": "Coğrafya",
@@ -2598,7 +2877,14 @@
      ],
      "ne": "Türkiye'yi ve çevresini anlatan bir metin ile boş kutulu bir harita var. Metindeki on yeri doğru kutuya yazman isteniyor.",
      "cozum": "Türkiye'yi ortaya koy ve yönlere göre ilerle:\nKuzey: Karadeniz (Türkiye'nin hemen üstü), daha yukarıda Rusya.\nKuzeydoğu: Kafkaslar.\nDoğu: Hazar Havzası.\nGüneydoğu: Orta Doğu.\nGüney: Akdeniz, karşı kıyısında Kuzey Afrika.\nBatı: Adalar Denizi.\nKuzeybatı: Balkanlar, daha uzakta Avrupa.",
-     "dikkat": "Oklar kutudan haritadaki yere gidiyor, kutunun yerine değil okun ucuna bak. Üstteki iki kutudan Karadeniz soldaki, Kafkaslar sağdaki. Her yer 2 puan, boş bırakma."
+     "dikkat": "Oklar kutudan haritadaki yere gidiyor, kutunun yerine değil okun ucuna bak. Üstteki iki kutudan Karadeniz soldaki, Kafkaslar sağdaki. Her yer 2 puan, boş bırakma.",
+     "yer": [
+      [
+       1,
+       0.12,
+       0.512
+      ]
+     ]
     },
     {
      "no": 2,
@@ -2610,7 +2896,14 @@
      ],
      "ne": "İstanbul Pendik'te otopark yeri seçimi için yapılan bir CBS çalışması anlatılıyor. Hangi bileşenlerin geçtiğini metindeki sözlerle eşleştirmen isteniyor.",
      "cozum": "Beş bileşen de metinde var:\nKullanıcı: analizi yapan uzmanlar.\nVeri: konum, yol ağı, bina, arazi kullanımı, mevcut ve aday otoparklar, park davranışları, araç sahipliği, nüfus yoğunluğu.\nYazılım: uygun programlar.\nDonanım: bilgisayarlar.\nYöntem: ölçüt belirleme, ağırlıklandırma, mekânsal analiz.",
-     "dikkat": "Bileşenin adını yazmak 1, metindeki sözü göstermek 3 puan. Veriyi ve yöntemi eksik sayarsan 2 puan alırsın, hepsini yaz."
+     "dikkat": "Bileşenin adını yazmak 1, metindeki sözü göstermek 3 puan. Veriyi ve yöntemi eksik sayarsan 2 puan alırsın, hepsini yaz.",
+     "yer": [
+      [
+       1,
+       0.512,
+       0.944
+      ]
+     ]
     },
     {
      "no": 3,
@@ -2622,7 +2915,14 @@
      ],
      "ne": "Antalya için şiddetli yağış, fırtına ve hortum uyarısı yapılmış. Bunun ulaşıma beş etkisini açıklaman isteniyor.",
      "cozum": "Her biri için olayı ve sonucunu birlikte yaz:\n1. Şiddetli yağış altyapıyı zorlar, caddeleri su basar, şehir içi trafik durur.\n2. Rüzgâr ağaç ve çatı parçalarını yola düşürür, yollar kapanır.\n3. Dalgalar yükselir, liman ve feribot seferleri aksar.\n4. Eğimli yerlerde heyelan olur, kara yolu kapanır.\n5. Fırtına ve hortum nedeniyle uçak seferleri gecikir ya da iptal edilir.",
-     "dikkat": "Soru yalnız ulaşımı soruyor, \"evler zarar görür\" yazma. Hava olayı 1, etkinin nasıl olduğu 2 puan. Beşten fazlası sayılmıyor."
+     "dikkat": "Soru yalnız ulaşımı soruyor, \"evler zarar görür\" yazma. Hava olayı 1, etkinin nasıl olduğu 2 puan. Beşten fazlası sayılmıyor.",
+     "yer": [
+      [
+       2,
+       0.052,
+       0.555
+      ]
+     ]
     },
     {
      "no": 4,
@@ -2635,7 +2935,14 @@
      ],
      "ne": "Kışın Türkiye'yi etkileyen Sibirya yüksek basıncı ile İzlanda alçak basıncı anlatılıyor. İkisini sıcaklık ve yağış bakımından karşılaştırman isteniyor.",
      "cozum": "Sibirya yüksek basıncı: Soğuk kara üzerinde oluştuğu için havası soğuk ve kurudur. Etkili olduğunda Türkiye'de sıcaklık düşer, yağış azalır, ayaz görülür.\n\nİlişki: Sibirya zayıflayınca İzlanda alçak basıncı etki alanını Türkiye'ye doğru genişletir.\n\nİzlanda alçak basıncı: Okyanus üzerinden geldiği için havası ılık ve nemlidir. Etkili olduğunda kış ılık ve yağışlı geçer.",
-     "dikkat": "Dört ayrı bilgi 3'er puan: Sibirya'nın özelliği, etkisi, aradaki ilişki, İzlanda'nın etkisi. En çok unutulan aradaki ilişkidir."
+     "dikkat": "Dört ayrı bilgi 3'er puan: Sibirya'nın özelliği, etkisi, aradaki ilişki, İzlanda'nın etkisi. En çok unutulan aradaki ilişkidir.",
+     "yer": [
+      [
+       2,
+       0.555,
+       0.944
+      ]
+     ]
     },
     {
      "no": 5,
@@ -2648,7 +2955,14 @@
      ],
      "ne": "Yaz ve kış musonlarını anlatan bir metin var. İklim sisteminin hangi bileşenlerinin geçtiğini ve her birinin olaylarla ilişkisini yazman isteniyor.",
      "cozum": "Atmosfer: Alçak ve yüksek basınç alanları oluşur, muson rüzgârları eser, hava kütleleri yükselip soğur, yağış düşer.\n\nHidrosfer: Hint ve Büyük Okyanus karadan geç ısınıp geç soğur. Yazın okyanustan buharlaşan su havaya nem verir ve yağışa dönüşür.\n\nLitosfer: Asya kıtası yazın çok ısınıp alçak basınç, kışın çok soğuyup yüksek basınç oluşturur. Himalayalar ve Batı Gat Dağları nemli havayı yükselterek yamaçlara bol yağış bıraktırır.",
-     "dikkat": "Her bileşen 6 puan: adı 1, ilişkilendirdiğin her olay 1. Yani her birine en az beş ayrıntı yazmaya çalış. Metinde olmayan buz küreyi ekleme."
+     "dikkat": "Her bileşen 6 puan: adı 1, ilişkilendirdiğin her olay 1. Yani her birine en az beş ayrıntı yazmaya çalış. Metinde olmayan buz küreyi ekleme.",
+     "yer": [
+      [
+       3,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 6,
@@ -2660,9 +2974,17 @@
      ],
      "ne": "Avustralya'daki bir yerin aylık sıcaklık ve yağış değerleri dağınık bir tabloda verilmiş. Grafiğini çizip iklim türünü bulman isteniyor.",
      "cozum": "Önce ayları sırala (sıcaklık, yağış):\nOcak 24 °C, 2 mm\nŞubat 21,5 °C, 5 mm\nMart 20 °C, 10 mm\nNisan 18 °C, 32 mm\nMayıs 15,2 °C, 53 mm\nHaziran 13,5 °C, 85 mm\nTemmuz 13 °C, 95 mm\nAğustos 13,5 °C, 90 mm\nEylül 15 °C, 55 mm\nEkim 17 °C, 38 mm\nKasım 19 °C, 30 mm\nAralık 22 °C, 10 mm\n\nSıcaklığı çizgiyle, yağışı sütunla çiz.\nİklim: Akdeniz iklimi. Yaz (Aralık, Ocak, Şubat) sıcak ve kurak, kış (Haziran, Temmuz, Ağustos) ılık ve yağışlı.",
-     "dikkat": "Avustralya Güney Yarım Küre'dedir, mevsimler bizimkinin tersidir. Temmuz'u en sıcak ay çizersen 1 puana düşersin. Yalnız iklimin adı 5 puan, grafik yarım kalsa da onu yaz."
+     "dikkat": "Avustralya Güney Yarım Küre'dedir, mevsimler bizimkinin tersidir. Temmuz'u en sıcak ay çizersen 1 puana düşersin. Yalnız iklimin adı 5 puan, grafik yarım kalsa da onu yaz.",
+     "yer": [
+      [
+       4,
+       0.052,
+       0.944
+      ]
+     ]
     }
-   ]
+   ],
+   "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/72d8d4cb-4b2e-4c5d-a78b-d479b3fbc574/pdf.pdf"
   },
   {
    "ders": "Türk Dili ve Edebiyatı",
@@ -2680,7 +3002,14 @@
      ],
      "ne": "Bir bulutun dilek söylediği kısa bir şiir var. Altı çizili dizedeki edebî sanatları ve kattığı anlamı yazman isteniyor.",
      "cozum": "Sanatlar: teşhis (kişileştirme) ve intak (konuşturma). Bulut insan gibi bir şey istiyor ve bunu söylüyor.\n\nKattığı anlam: Doğadaki bir varlık duygusu olan biri gibi karşımıza çıkıyor. Böylece özlem ve özgürlük isteği daha canlı ve etkileyici anlatılıyor.",
-     "dikkat": "İki sanatın adı 10, kattığı anlam 5 puan. Yalnız birini yazarsan ya da anlamı atlarsan tam puan alamazsın."
+     "dikkat": "İki sanatın adı 10, kattığı anlam 5 puan. Yalnız birini yazarsan ya da anlamı atlarsan tam puan alamazsın.",
+     "yer": [
+      [
+       1,
+       0.12,
+       0.525
+      ]
+     ]
     },
     {
      "no": 2,
@@ -2692,7 +3021,14 @@
      ],
      "ne": "Âşık Veysel'in uzun bir yolu anlatan şiiri veriliyor. Açıkça söylenmeyen iletilerden üçünü yazman isteniyor.",
      "cozum": "1. Yol, insanın doğumdan ölüme giden hayatıdır. Yürüyüş gerçek bir yolculuk değil yaşamın kendisidir.\n2. Hayat durmadan akar, insan istese de duramaz. Gece gündüz yürümek bunu anlatır.\n3. Dünya geçicidir. İki kapılı han benzetmesinde bir kapı doğum, diğeri ölümdür, insan burada kısa süre kalır.\n(Bir başkası: İnsan hayatın anlamını arar ve belirsizlik duyar.)",
-     "dikkat": "Her ileti 5 puan. \"Şair yolda yürüyor\" açık anlamdır, puan getirmez. Yolun ve hanın neyi temsil ettiğini yaz."
+     "dikkat": "Her ileti 5 puan. \"Şair yolda yürüyor\" açık anlamdır, puan getirmez. Yolun ve hanın neyi temsil ettiğini yaz.",
+     "yer": [
+      [
+       1,
+       0.525,
+       0.944
+      ]
+     ]
     },
     {
      "no": 3,
@@ -2705,7 +3041,14 @@
      ],
      "ne": "Yaralı bir leyleğin uçmaya çalıştığı bir hikâye parçası var. \"Ayakları yerden kesilmek\" sözünü parçadakinden başka bir anlamda kullanman isteniyor.",
      "cozum": "Parçada gerçek anlamda: leylek havalanıyor.\nBaşka anlamları: çok sevinmek ya da bir taşıta kavuşup yürümekten kurtulmak.\n\nÖrnek cümleler:\nTakıma seçildiğini duyunca ayakları yerden kesildi.\nİkinci el bir bisiklet aldık, hiç değilse ayağımız yerden kesildi.",
-     "dikkat": "Cümlen hangi anlamı kullandığını belli etmeli. \"Ayakları yerden kesildi.\" diye tek başına yazarsan anlam anlaşılmaz. Kuş ya da uçma örneği verme, o parçadaki anlamdır."
+     "dikkat": "Cümlen hangi anlamı kullandığını belli etmeli. \"Ayakları yerden kesildi.\" diye tek başına yazarsan anlam anlaşılmaz. Kuş ya da uçma örneği verme, o parçadaki anlamdır.",
+     "yer": [
+      [
+       2,
+       0.052,
+       0.375
+      ]
+     ]
     },
     {
      "no": 4,
@@ -2718,7 +3061,14 @@
      ],
      "ne": "Biri Mehmet Akif'i anlatan, diğeri bir anne ile kızı anlatan iki metin var. Hangisinin öğretici olduğunu bulman ve tür ile gerçeklik bakımından karşılaştırman isteniyor.",
      "cozum": "a) I. metin öğreticidir. Yazar gerçekten tanıdığı kişileri anlatıp okura bilgi veriyor, sanat yapmaktan çok aktarmayı amaçlıyor.\n\nb) Tür: I. metin anı, II. metin hikâye.\nGerçeklikle ilişkisi: I. metinde yaşanmış gerçek bir olay anlatılıyor. II. metinde olay kurgulanmış.",
-     "dikkat": "a şıkkında yalnız \"I. metin\" yazmak 3 puan, gerekçe 4 puan daha. Anıda \"ben\" diyen yazarın kendisidir, hikâyede anlatıcı yazardan farklıdır."
+     "dikkat": "a şıkkında yalnız \"I. metin\" yazmak 3 puan, gerekçe 4 puan daha. Anıda \"ben\" diyen yazarın kendisidir, hikâyede anlatıcı yazardan farklıdır.",
+     "yer": [
+      [
+       2,
+       0.375,
+       0.944
+      ]
+     ]
     },
     {
      "no": 5,
@@ -2731,7 +3081,14 @@
      ],
      "ne": "Halide Edip'in kışın kabak çekirdeği satan yoksul bir adamı anlatan hikâyesi var. Anlatıcının hayranlığı, adamın görünümü ve çuvalı çekmesi yorumlatılıyor.",
      "cozum": "a) Anlatıcı onu sıradan insanlar arasında bir cesaret ve yücelik kahramanı olarak görüyor. Zor şartlara rağmen çalışmaktan vazgeçmediği için hayran.\n\nb) Büyük gelen potinler, parçalanmış pantolon, ince ve hasta yüz; yoksulluğunu, yalnızlığını ve hayatın onu yıprattığını gösteriyor.\n\nc) Çuvalı zorlanarak çekmesi, zayıf bedenine rağmen sürdürdüğü yaşam mücadelesini ve çalışma zorunluluğunu temsil ediyor.",
-     "dikkat": "Tek kelime yazma. \"Cesur\" ya da \"yoksul\" diye bırakırsan 3 puanda kalır, tam cümle kur ve metinden bir ayrıntı göster."
+     "dikkat": "Tek kelime yazma. \"Cesur\" ya da \"yoksul\" diye bırakırsan 3 puanda kalır, tam cümle kur ve metinden bir ayrıntı göster.",
+     "yer": [
+      [
+       3,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 6,
@@ -2743,9 +3100,17 @@
      ],
      "ne": "Cahit Sıtkı'nın gece geçen bir treni anlattığı şiir veriliyor. Bunu bugünün dünyasına taşıyan 50-100 kelimelik bir betimleme paragrafı isteniyor.",
      "cozum": "Örnek paragraf (64 kelime):\nGece, hızlı tren istasyondan neredeyse sessizce ayrıldı. Telefonumun ekranında annemin mesajı parlıyordu, avucumda ise onun verdiği poğaçanın sıcaklığı vardı. Yanağımı soğuk cama yasladım. Köprü altımızda ince ince titredi, ardından tünel bütün sesleri yuttu. Karanlıkta kendi yüzümü gördüm, biraz da dedeminkini. O da bu yoldan, kömür kokan bir vagonda gitmişti. Zaman trenleri hızlandırmış ama özlem aynı yavaşlıkta kalmıştı. Tünelin ucunda beliren aydınlık yüzüme vurunca gülümsedim.\n\nKontrol: Yedi anahtar kelime var. Görme, işitme, dokunma ve koklama duyuları kullanıldı. Bugün (hızlı tren, telefon) ile değişmeyen duygu (özlem) yan yana.",
-     "dikkat": "Beş madde 5'er puan: kelime sayısı, yazım, anahtar kelimeler, duyular, özgünlük. Yazmayı bitirince yedi anahtar kelimeyi tek tek işaretle, en kolay puan orada."
+     "dikkat": "Beş madde 5'er puan: kelime sayısı, yazım, anahtar kelimeler, duyular, özgünlük. Yazmayı bitirince yedi anahtar kelimeyi tek tek işaretle, en kolay puan orada.",
+     "yer": [
+      [
+       4,
+       0.052,
+       0.944
+      ]
+     ]
     }
-   ]
+   ],
+   "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/9ee1fc02-bd6d-4bc2-9331-4467e3266fcb/pdf.pdf"
   },
   {
    "ders": "İngilizce",
@@ -2763,7 +3128,14 @@
      ],
      "ne": "Üç ülkeden öğrencinin yemek yazıları var. Kutudaki kelimeleri boşluklara yerleştiriyorsun, bir kelime fazla. Konu 8. sınıf tekrarından.",
      "cozum": "1. homemade: Büyükanne evde yapıyor, dükkândan almıyorlar.\n2. dessert: Baklava bir tatlı, yemekten sonra yeniyor.\n3. regional: Her yemek ülkenin ayrı bir bölgesine ait.\n4. beans: Beyaz ve sebzeyle ağır ağır pişiyor.\n5. dressing: Yoğurt, limon ve tuzla yapılan salata sosu.\n6. healthy: Sebzesi çok, yağı az.\n7. recommend: Ziyaretçiye bir yemek öneriyor.\nFazla kelime: beef.",
-     "dikkat": "Boşluğun ardındaki cümle hep ipucu veriyor, önce onu oku. Kelimeyi küçük bir yazım hatasıyla yazarsan 1 puan alırsın."
+     "dikkat": "Boşluğun ardındaki cümle hep ipucu veriyor, önce onu oku. Kelimeyi küçük bir yazım hatasıyla yazarsan 1 puan alırsın.",
+     "yer": [
+      [
+       1,
+       0.12,
+       0.944
+      ]
+     ]
     },
     {
      "no": 2,
@@ -2775,7 +3147,14 @@
      ],
      "ne": "Bir sınıf internet üzerinden Brezilya ve Güney Kore'yi geziyor. Başlık eşleştirme, not doldurma ve iki soru var.",
      "cozum": "a) 1. paragraf B (yolculuğa hazırlık), 2. paragraf E (Brezilya'dan selamlama ve kutlama), 3. paragraf A (harfler ve tarih), 4. paragraf D (iki ülke üzerine düşünme). Fazla: C ve F.\n\nb) 1. A virtual world tour\n2. To learn about different countries and cultures\n3. The National Congress building\n4. Independence Day\n5. Gyeongbokgung Palace\n6. Hangeul Day\n\nc) 1. They celebrate with parades and other events.\n2. They are excited to discover more places around the world.",
-     "dikkat": "c1'de iki bilgi var: parades ve other events. Yalnız birini yazarsan 1 puan. c2'de \"surprised\" cümlesini yazma, o duygularını anlatıyor, ne yapmak istediklerini değil."
+     "dikkat": "c1'de iki bilgi var: parades ve other events. Yalnız birini yazarsan 1 puan. c2'de \"surprised\" cümlesini yazma, o duygularını anlatıyor, ne yapmak istediklerini değil.",
+     "yer": [
+      [
+       2,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 3,
@@ -2787,7 +3166,14 @@
      ],
      "ne": "Erken kalkan Beren ile geç kalkan Ayşe'nin günlük düzenleri karşılaştırılıyor. Tablo doldurma ve dört soru var.",
      "cozum": "a) 1. walks to school / 2. takes the school bus\n3. plans her tasks (ya da takes notes carefully) / 4. reads aloud (ya da learns by heart)\n5. watches a documentary / 6. watches series\n\nb) 1. a: önce çalış, sonra dinlen.\n2. She takes a break and checks messages. (Telefonunu şarj etmesi de olur.)\n3. Beren helps Ayşe organise notes, and Ayşe helps Beren practise presentations.\n4. They study together and help each other.",
-     "dikkat": "Tabloda sütunları karıştırma, Beren solda. b3'te iki kızın yardımını da yaz, biri eksikse 1 puan. She kullanınca fiile -s eklemeyi unutma."
+     "dikkat": "Tabloda sütunları karıştırma, Beren solda. b3'te iki kızın yardımını da yaz, biri eksikse 1 puan. She kullanınca fiile -s eklemeyi unutma.",
+     "yer": [
+      [
+       3,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 4,
@@ -2799,7 +3185,14 @@
      ],
      "ne": "Zeynep arkadaşı Ece ile farklarını yazıyor. İki çoktan seçmeli soru, sonra fiilleri doğru biçimde yazma var.",
      "cozum": "a) 1. a) daily routines. 2. b) habits.\n\nb) 1. go (I)\n2. wakes (he = Kerem)\n3. checks (he)\n4. doesn't comb (she = Elif, olumsuz)\n5. don't understand (they = my parents, olumsuz)\n6. makes (she = my mum)\nFazla kelime: sleep.",
-     "dikkat": "Doğru fiili seçip ekini unutursan 1 puan gider. doesn't combs yazma, doesn't'ten sonra fiil yalın kalır. My parents iki kişidir, don't alır."
+     "dikkat": "Doğru fiili seçip ekini unutursan 1 puan gider. doesn't combs yazma, doesn't'ten sonra fiil yalın kalır. My parents iki kişidir, don't alır.",
+     "yer": [
+      [
+       4,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 5,
@@ -2811,7 +3204,14 @@
      ],
      "ne": "İngiltere'den Harriet'in okul yazısı örnek veriliyor. Altı maddeyi içeren en az altı cümlelik kendi yazın isteniyor.",
      "cozum": "Örnek (her cümle bir maddeyi karşılıyor):\nHi! I am a ninth-grade student in İstanbul. (kendin)\nMy lessons start at 8.40, so I have breakfast at half past seven. (saat ve rutin)\nMy classmates are funny, and my close friend is Kerem. (arkadaşlar)\nIn science lessons, we do experiments in groups. (derste)\nAt break time, we play chess or talk about games. (teneffüste)\nAfter school, I read my notes and solve ten questions every day. (çalışma alışkanlığı)\nI like my school because I learn new things with my friends.",
-     "dikkat": "Beş ölçüt 4'er puan: içerik, düzen, kelime, doğruluk, özgünlük. Harriet'in cümlelerini alıp adını değiştirme, özgünlükten 0 gelir. Altı maddeyi yazınca tek tek işaretle."
+     "dikkat": "Beş ölçüt 4'er puan: içerik, düzen, kelime, doğruluk, özgünlük. Harriet'in cümlelerini alıp adını değiştirme, özgünlükten 0 gelir. Altı maddeyi yazınca tek tek işaretle.",
+     "yer": [
+      [
+       5,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 6,
@@ -2823,7 +3223,14 @@
      ],
      "ne": "Bir öğretmen ile bir büyükannenin fotoğrafları ve tanıtımları var. Görünüş ve kişilik sıfatlarını yerleştiriyorsun, bir kelime fazla.",
      "cozum": "Selim: 1. middle-aged (40'larının sonunda), 2. well-built (kasları güçlü, spor yapıyor), 3. wavy (fotoğrafta saçı dalgalı), 4. good-looking (yüzü hoş, şık), 5. generous (kitap alıyor, paylaşıyor).\n\nMargaret: 6. elderly (70'lerinin sonunda), 7. slim, 8. straight (uzun düz saç), 9. cheerful (hep gülümsüyor), 10. calm (hiç kızmıyor).\nFazla kelime: plump.",
-     "dikkat": "Saç ve vücut için fotoğrafa bak, metinde yazmıyor. Boşluktan önce a(n) yazıyor, bu ipucu değildir, her kelime gelebilir."
+     "dikkat": "Saç ve vücut için fotoğrafa bak, metinde yazmıyor. Boşluktan önce a(n) yazıyor, bu ipucu değildir, her kelime gelebilir.",
+     "yer": [
+      [
+       6,
+       0.052,
+       0.944
+      ]
+     ]
     },
     {
      "no": 7,
@@ -2835,9 +3242,17 @@
      ],
      "ne": "Gönüllülük kulübünün ilanındaki boşluklara am, is, are, too ve enough yazıyorsun. Kelimeler birden çok kez kullanılabilir.",
      "cozum": "1. are (our volunteers = they)\n2. Are … 3. enough (Are you careful enough: yeterince dikkatli misin)\n4. are 5. too (are too young: fazla küçükler)\n6. is (Mr Kaya)\n7. is (he)\n8. is 9. too (is too kind to ignore anyone: kimseyi görmezden gelemeyecek kadar kibar)\n10. am (I)\n11. are (they)\n12. are (our friends)",
-     "dikkat": "too sıfattan önce, enough sonra gelir. careful'dan sonraki boşluk bu yüzden enough. 2. boşluk soru başı, büyük harfle Are yaz."
+     "dikkat": "too sıfattan önce, enough sonra gelir. careful'dan sonraki boşluk bu yüzden enough. 2. boşluk soru başı, büyük harfle Are yaz.",
+     "yer": [
+      [
+       7,
+       0.052,
+       0.944
+      ]
+     ]
     }
-   ]
+   ],
+   "pdf": "https://ogm-large-cdn.eba.gov.tr/materyal/Etkilesimlikitap/e4f2a73f-829f-4d44-8841-422819bb8c8e/pdf.pdf"
   }
  ],
  "deneme": [
