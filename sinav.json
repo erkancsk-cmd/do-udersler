@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 28,
-  "ad": "0.9.9",
-  "not": "Her çalışmanın altına açılabilir Yorum bölümü eklendi: video, hız, yeniden çözme, eksik kalan sorular ve kısa öneriler.",
-  "dosya": "surum/dogu-takip-28.bin",
-  "sha256": "87e4ca829f5a15b94c93eed5c33a1818c80dbfcf340cb9a558e9ac48a09f007d"
+  "kod": 29,
+  "ad": "0.9.10",
+  "not": "Plandan çıkarılan eski konular artık eksik gibi görünmüyor. Yeni güne alınan konularda yeni tarihi yazıyor.",
+  "dosya": "surum/dogu-takip-29.bin",
+  "sha256": "06590ae366742bdc23b213c3e59a6786b9ba15a904471b790b190233fa460c2f"
  },
  "meb": [
   {
