@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 26,
-  "ad": "0.9.7",
-  "not": "MEB örnek soruları artık tarif edilmiyor, sorunun kendisi tablo ve şekilleriyle görünüyor. Dokununca büyüyor.",
-  "dosya": "surum/dogu-takip-26.bin",
-  "sha256": "3e33824741cbd5565ecce1d669c71399bfb52a929cf71b2c2417556b695e0bf1"
+  "kod": 27,
+  "ad": "0.9.8",
+  "not": "Test süresi ve her sorunun süresi eklendi. Test bittikten sonra yeniden yanıtlanan sorular, eklenti gördüyse ilk ve son puanla birlikte gösteriliyor.",
+  "dosya": "surum/dogu-takip-27.bin",
+  "sha256": "47263f786e13d5b306c10052f09ddf8b21bf08a414fca156d11f975cf0dfe8bb"
  },
  "meb": [
   {
