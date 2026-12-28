@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-27",
+ "guncelleme": "2026-12-28",
  "donem": "1. dönem 2. ortak sınav",
  "son": "2027-01-15",
  "exams": [
@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 29,
-  "ad": "0.9.10",
-  "not": "Plandan çıkarılan eski konular artık eksik gibi görünmüyor. Yeni güne alınan konularda yeni tarihi yazıyor.",
-  "dosya": "surum/dogu-takip-29.bin",
-  "sha256": "06590ae366742bdc23b213c3e59a6786b9ba15a904471b790b190233fa460c2f"
+  "kod": 30,
+  "ad": "0.9.11",
+  "not": "Konuların altında ders kitabındaki sayfa aralığı yazıyor.",
+  "dosya": "surum/dogu-takip-30.bin",
+  "sha256": "d39d8cfdd9109cc240e39f7456aa999df8bb63ceb1c50297cbe3d5d3e5b78190"
  },
  "meb": [
   {
