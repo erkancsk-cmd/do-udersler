@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-28",
+ "guncelleme": "2026-12-29",
  "donem": "1. dönem 2. ortak sınav",
  "son": "2027-01-15",
  "exams": [
@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 30,
-  "ad": "0.9.11",
-  "not": "Konuların altında ders kitabındaki sayfa aralığı yazıyor.",
-  "dosya": "surum/dogu-takip-30.bin",
-  "sha256": "d39d8cfdd9109cc240e39f7456aa999df8bb63ceb1c50297cbe3d5d3e5b78190"
+  "kod": 31,
+  "ad": "0.9.12",
+  "not": "Soruların çözümleri artık şifreyle açılıyor.",
+  "dosya": "surum/dogu-takip-31.bin",
+  "sha256": "f181b498bf83a63e15cfcc4afc09c78d5d4c51df5325b3b35ec0c7880a195313"
  },
  "meb": [
   {
