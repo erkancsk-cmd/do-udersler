@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 31,
-  "ad": "0.9.12",
-  "not": "Soruların çözümleri artık şifreyle açılıyor.",
-  "dosya": "surum/dogu-takip-31.bin",
-  "sha256": "f181b498bf83a63e15cfcc4afc09c78d5d4c51df5325b3b35ec0c7880a195313"
+  "kod": 32,
+  "ad": "0.9.13",
+  "not": "Kâğıtta çözülen konular yapılmış sayılıyor. Sınavdan bir gün önce kâğıttaki eksikler uyarı olarak çıkıyor.",
+  "dosya": "surum/dogu-takip-32.bin",
+  "sha256": "468dae045d9b96c7c80f101ef0fc2cba59979536a0f89dfae1a081ae7348a7ff"
  },
  "meb": [
   {
