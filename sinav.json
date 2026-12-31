@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-29",
+ "guncelleme": "2026-12-31",
  "donem": "1. dönem 2. ortak sınav",
  "son": "2027-01-15",
  "exams": [
@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 32,
-  "ad": "0.9.13",
-  "not": "Kâğıtta çözülen konular yapılmış sayılıyor. Sınavdan bir gün önce kâğıttaki eksikler uyarı olarak çıkıyor.",
-  "dosya": "surum/dogu-takip-32.bin",
-  "sha256": "468dae045d9b96c7c80f101ef0fc2cba59979536a0f89dfae1a081ae7348a7ff"
+  "kod": 33,
+  "ad": "0.9.14",
+  "not": "Konu sayfasından kitabın çözümlü sayfaları açılıyor. Derslerde artık bitirme oranı görünüyor.",
+  "dosya": "surum/dogu-takip-33.bin",
+  "sha256": "7d5c9894a65db700bf87aa05c1e69aad09709393e649d525b7fc24a6ae45f908"
  },
  "meb": [
   {
