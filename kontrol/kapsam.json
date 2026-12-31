@@ -950,6 +950,21 @@
     "id": "898e4973-940b-4e8b-da81-08dcd7052c39",
     "unite": "Siniflandirma Ve Biyocesitlilik",
     "konu": "Hayvanlar, Biyoçeşitlilik"
+   },
+   {
+    "id": "6d75c7a5-db00-465b-c2f5-08dcd706cac0",
+    "unite": "Temel Bilesenler Organik Molekuller",
+    "konu": "Nükleik Asitler"
+   },
+   {
+    "id": "cc40c27e-f3d0-4e5f-2db5-08dcd70a6e4d",
+    "unite": "Temel Bilesenler Organik Molekuller",
+    "konu": "Vitaminler"
+   },
+   {
+    "id": "0f883ef6-53b5-4eeb-2db6-08dcd70a6e4d",
+    "unite": "Hucrenin Organizasyonu",
+    "konu": "Hücre ve Alt Birimleri"
    }
   ],
   "Coğrafya": [
@@ -1042,6 +1057,11 @@
     "id": "a0752a50-1252-4887-e2e5-08dcc21cbbfd",
     "unite": "Bolgeler",
     "konu": "Bölge ve Bölge Sınırı"
+   },
+   {
+    "id": "956cf878-a31c-4a8f-e2da-08dcc21cbbfd",
+    "unite": "Iklim Sistemi",
+    "konu": "İklim Sisteminin Bileşenleri"
    }
   ],
   "Din Kültürü ve Ahlak Bilgisi": [
@@ -1283,6 +1303,16 @@
     "id": "9c79ac18-faa3-4906-8af1-08dcd6f4d9da",
     "unite": "Nanoparcaciklar Ve Ekolojik Surdurulebilirlik",
     "konu": "Metaller, Alaşımlar ve Metal Nanoparçacıklar"
+   },
+   {
+    "id": "a3502c03-aed0-4fed-5b78-08dcd6f24f9a",
+    "unite": "Atomdan Periyodik Tabloya",
+    "konu": "İyon Oluşumu"
+   },
+   {
+    "id": "b5568843-9298-44c3-fcc9-08dcc6906fee",
+    "unite": "Etkilesimden Maddeye",
+    "konu": "Katıların ve Sıvıların Özellikleri"
    }
   ],
   "Matematik": [
@@ -1380,6 +1410,56 @@
     "id": "213a8200-b7c1-4c78-9574-08dcf8db1978",
     "unite": "Olaylarin Deneysel Ve Teorik Olasiligini Iliskilendirme",
     "konu": "Teorik Olasılık"
+   },
+   {
+    "id": "0bb66249-0d3a-417f-ffed-08dcd8897570",
+    "unite": "Gercek Sayilarin Uslu Ve Koklu Gosterimleri Ile Yapilan Islemler",
+    "konu": "Matematiksel Doğrulama Yöntemleri"
+   },
+   {
+    "id": "a4e40488-45fc-43f9-0f61-08dcd95de321",
+    "unite": "Gercek Sayi Araliklari Ile Yapilan Islemler",
+    "konu": "Semboller ve Aralıklar"
+   },
+   {
+    "id": "3dd08de4-8420-4e27-0f65-08dcd95de321",
+    "unite": "Gercek Sayilarda Tanimli Dogrusal Fonksiyonlar Ve Mutlak Deger Fonksiyonlarinin Nitel Ozellikleri",
+    "konu": "Fonksiyonlar 101"
+   },
+   {
+    "id": "166ecf69-e276-4895-0e85-08dcd961fedc",
+    "unite": "Gercek Sayilarda Tanimli Dogrusal Fonksiyonlar Ve Mutlak Deger Fonksiyonlarinin Nitel Ozellikleri",
+    "konu": "Doğrusal Fonksiyonların Uygulamaları"
+   },
+   {
+    "id": "040c20de-5ff1-43a5-b496-08dcf8d44298",
+    "unite": "Dogrusal Fonksiyonlarla Ifade Edilen Denklem Ve Esitsizlikler",
+    "konu": "Doğrusal Fonksiyonlarla İlgili Problemler"
+   },
+   {
+    "id": "b63265eb-686f-4f59-054f-08dcf8d54a2c",
+    "unite": "Geometrik Sekillerin Yansima Oteleme Ve Donme Donusumleri Sonrasi Gorunusu Ve Ozellikleri",
+    "konu": "Üçgenlerde Teoremleri Kullanarak Problem Çözme"
+   },
+   {
+    "id": "c676df46-ff85-40e4-bedb-08dcf8d8a1bc",
+    "unite": "Tek Nicel Degisken Iceren Istatistiksel Problemi Olusturma Verileri Toplama Analiz Ve Degerlendirme",
+    "konu": "İstatistiksel Araştırma"
+   },
+   {
+    "id": "83bba8bd-9063-4b10-bedc-08dcf8d8a1bc",
+    "unite": "Tek Nicel Degisken Iceren Istatistiksel Problemi Olusturma Verileri Toplama Analiz Ve Degerlendirme",
+    "konu": "Nicel Verilerin Toplanması, Analizi ve Görselleştirme Araçları"
+   },
+   {
+    "id": "ca9e0f62-7f09-4767-bede-08dcf8d8a1bc",
+    "unite": "Tek Nicel Degisken Iceren Istatistiksel Problemi Olusturma Verileri Toplama Analiz Ve Degerlendirme",
+    "konu": "İstatistiksel Araştırmadan Sonuç Çıkarma ve Değerlendirme"
+   },
+   {
+    "id": "0f6c16f5-4e8a-46c6-9575-08dcf8db1978",
+    "unite": "Olaylarin Deneysel Ve Teorik Olasiligini Iliskilendirme",
+    "konu": "Olasılık Uygulamaları"
    }
   ],
   "Tarih": [
@@ -1447,6 +1527,16 @@
     "id": "0985b2b8-9a04-409e-e9a9-08dce2dab3fc",
     "unite": "Orta Cag Medeniyetleri",
     "konu": "Orta Çağ'da Bilim, Kültür ve Sanat"
+   },
+   {
+    "id": "1b48b7da-ef4a-4104-e9a0-08dce2dab3fc",
+    "unite": "Eski Cag Medeniyetleri",
+    "konu": "Eski Çağ’da Yönetenler ve Savaşanlar-I"
+   },
+   {
+    "id": "edc206a8-3459-40f9-e9a1-08dce2dab3fc",
+    "unite": "Eski Cag Medeniyetleri",
+    "konu": "Eski Çağ’da Yönetenler Ve Savaşanlar -II"
    }
   ],
   "Türk Dili ve Edebiyatı": [

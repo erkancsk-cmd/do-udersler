@@ -3734,14 +3734,14 @@
    "n": 24,
    "b": 5982542
   },
-  "y1": {
+  "1b48b7da-ef4a-4104-e9a0-08dce2dab3fc": {
    "f": "kitap/e395055c4a66212ef5fd.bin",
    "h": "e395055c4a66212ef5fd3646c2af229226821f0a72fc0fa73e0f0dcdd7a56680",
    "s": "ae611b6d0d6cd578e1eb5c932a7c2ba270b3dd1651c4e968cbeeab7cbfb0dda8",
    "n": 30,
    "b": 5248584
   },
-  "y2": {
+  "edc206a8-3459-40f9-e9a1-08dce2dab3fc": {
    "f": "kitap/e395055c4a66212ef5fd.bin",
    "h": "e395055c4a66212ef5fd3646c2af229226821f0a72fc0fa73e0f0dcdd7a56680",
    "s": "ae611b6d0d6cd578e1eb5c932a7c2ba270b3dd1651c4e968cbeeab7cbfb0dda8",
@@ -3895,7 +3895,27 @@
   "694876db-adba-423a-2e1d-08dde3400bd5": "46-50",
   "3a468c65-77d6-4e5a-cd36-08dde8c08e90": "51-59",
   "eac957ad-bc68-44a7-cd37-08dde8c08e90": "60-64",
-  "y1": "85-106",
-  "y2": "85-106"
+  "1b48b7da-ef4a-4104-e9a0-08dce2dab3fc": "85-106",
+  "edc206a8-3459-40f9-e9a1-08dce2dab3fc": "85-106"
+ },
+ "paths": {
+  "6d75c7a5-db00-465b-c2f5-08dcd706cac0": "/okul-dersleri/9-sinif/biyoloji/temel-bilesenler-organik-molekuller/nukleik-asitler",
+  "cc40c27e-f3d0-4e5f-2db5-08dcd70a6e4d": "/okul-dersleri/9-sinif/biyoloji/temel-bilesenler-organik-molekuller/vitaminler",
+  "0f883ef6-53b5-4eeb-2db6-08dcd70a6e4d": "/okul-dersleri/9-sinif/biyoloji/hucrenin-organizasyonu/hucre-ve-alt-birimleri",
+  "956cf878-a31c-4a8f-e2da-08dcc21cbbfd": "/okul-dersleri/9-sinif/cografya/iklim-sistemi/iklim-sisteminin-bilesenleri",
+  "a3502c03-aed0-4fed-5b78-08dcd6f24f9a": "/okul-dersleri/9-sinif/kimya/atomdan-periyodik-tabloya/iyon-olusumu",
+  "b5568843-9298-44c3-fcc9-08dcc6906fee": "/okul-dersleri/9-sinif/kimya/etkilesimden-maddeye/katilarin-ve-sivilarin-ozellikleri",
+  "0bb66249-0d3a-417f-ffed-08dcd8897570": "/okul-dersleri/9-sinif/matematik/gercek-sayilarin-uslu-ve-koklu-gosterimleri-ile-yapilan-islemler/matematiksel-dogrulama-yontemleri",
+  "a4e40488-45fc-43f9-0f61-08dcd95de321": "/okul-dersleri/9-sinif/matematik/gercek-sayi-araliklari-ile-yapilan-islemler/semboller-ve-araliklar",
+  "3dd08de4-8420-4e27-0f65-08dcd95de321": "/okul-dersleri/9-sinif/matematik/gercek-sayilarda-tanimli-dogrusal-fonksiyonlar-ve-mutlak-deger-fonksiyonlarinin-nitel-ozellikleri/fonksiyonlar-101",
+  "166ecf69-e276-4895-0e85-08dcd961fedc": "/okul-dersleri/9-sinif/matematik/gercek-sayilarda-tanimli-dogrusal-fonksiyonlar-ve-mutlak-deger-fonksiyonlarinin-nitel-ozellikleri/dogrusal-fonksiyonlarin-uygulamalari",
+  "040c20de-5ff1-43a5-b496-08dcf8d44298": "/okul-dersleri/9-sinif/matematik/dogrusal-fonksiyonlarla-ifade-edilen-denklem-ve-esitsizlikler/dogrusal-fonksiyonlarla-ilgili-problemler",
+  "b63265eb-686f-4f59-054f-08dcf8d54a2c": "/okul-dersleri/9-sinif/matematik/geometrik-sekillerin-yansima-oteleme-ve-donme-donusumleri-sonrasi-gorunusu-ve-ozellikleri/ucgenlerde-teoremleri-kullanarak-problem-cozme",
+  "c676df46-ff85-40e4-bedb-08dcf8d8a1bc": "/okul-dersleri/9-sinif/matematik/tek-nicel-degisken-iceren-istatistiksel-problemi-olusturma-verileri-toplama-analiz-ve-degerlendirme/istatistiksel-arastirma",
+  "83bba8bd-9063-4b10-bedc-08dcf8d8a1bc": "/okul-dersleri/9-sinif/matematik/tek-nicel-degisken-iceren-istatistiksel-problemi-olusturma-verileri-toplama-analiz-ve-degerlendirme/nicel-verilerin-toplanmasi-analizi-ve-gorsellestirme-araclari",
+  "ca9e0f62-7f09-4767-bede-08dcf8d8a1bc": "/okul-dersleri/9-sinif/matematik/tek-nicel-degisken-iceren-istatistiksel-problemi-olusturma-verileri-toplama-analiz-ve-degerlendirme/istatistiksel-arastirmadan-sonuc-cikarma-ve-degerlendirme",
+  "0f6c16f5-4e8a-46c6-9575-08dcf8db1978": "/okul-dersleri/9-sinif/matematik/olaylarin-deneysel-ve-teorik-olasiligini-iliskilendirme/olasilik-uygulamalari",
+  "1b48b7da-ef4a-4104-e9a0-08dce2dab3fc": "/okul-dersleri/9-sinif/tarih/eski-cag-medeniyetleri/eski-cag-da-yonetenler-ve-savasanlar-i",
+  "edc206a8-3459-40f9-e9a1-08dce2dab3fc": "/okul-dersleri/9-sinif/tarih/eski-cag-medeniyetleri/eski-cag-da-yonetenler-ve-savasanlar-ii"
  }
 }
