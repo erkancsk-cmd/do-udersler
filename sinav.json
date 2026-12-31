@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 34,
-  "ad": "0.9.15",
-  "not": "Uygulamanın yeni adı: Doğu Ders Notları.",
-  "dosya": "surum/dogu-takip-34.bin",
-  "sha256": "7ffed7757a27d4a7e9415415cc077556b7557f9dcc3e481922ab760a4d766648"
+  "kod": 35,
+  "ad": "0.9.16",
+  "not": "Eksik MEBİ bağlantıları eklendi: İyon Oluşumu ve 17 konu daha.",
+  "dosya": "surum/dogu-takip-35.bin",
+  "sha256": "2dd8d29a059872408f6557cba96052206506bd1e4c1ccbc8ed4cefa4b75f578c"
  },
  "meb": [
   {
