@@ -3967,11 +3967,29 @@
    "ders": "Matematik",
    "ad": "Mutlak Değer Fonksiyonu"
   },
+  "d435d892-8a45-4cfe-53b8-08dcf8d40bb6": {
+   "f": "ders/denklem-esitsizlik-9e7e538abf.html",
+   "h": "9e7e538abfcfe0566b93dd339df92fdaca60db10538d9db8de2e44bb891ea3e6",
+   "ders": "Matematik",
+   "ad": "Denklem ve Eşitsizlikler"
+  },
   "addaad29-13f8-426a-e2db-08dcc21cbbfd": {
    "f": "ders/sicaklik-926e1341f5.html",
    "h": "926e1341f52121cebc813de75907fd4708d73a6527705d147074f0f46050df05",
    "ders": "Coğrafya",
    "ad": "Sıcaklık"
+  },
+  "61f6e60a-3549-49ce-e2dd-08dcc21cbbfd": {
+   "f": "ders/iklim-turleri-6e94bb2116.html",
+   "h": "6e94bb2116fc902d6636d6d1d050541c21bce3ffac976bbb2b70d42a277d1064",
+   "ders": "Coğrafya",
+   "ad": "İklim Türleri"
+  },
+  "9685b57f-0c8f-4061-e2d9-08dcc21cbbfd": {
+   "f": "ders/hava-olaylari-92c506b676.html",
+   "h": "92c506b676b7044e3624daf0b153e0b1653c618f7c24a4d9e3fb903f7034aef2",
+   "ders": "Coğrafya",
+   "ad": "Hava Olayları"
   },
   "a3502c03-aed0-4fed-5b78-08dcd6f24f9a": {
    "f": "ders/iyon-olusumu-633a77493c.html",
@@ -3984,6 +4002,12 @@
    "h": "504f8eeeffd6b43d12bbda241ba1997a95bb70f6d8152e1fe462c5085182ef56",
    "ders": "Kimya",
    "ad": "Etkileşim Türleri"
+  },
+  "8582ea2f-ff6c-4a3b-5b79-08dcd6f24f9a": {
+   "f": "ders/periyodik-ozellikler-488d797186.html",
+   "h": "488d79718649960f31e70cbe51f505e5e4fd79b3233ee3012e7cadc1263efc72",
+   "ders": "Kimya",
+   "ad": "Periyodik Özellikler"
   },
   "a9d917ce-5b1f-4218-0b9c-08de19401a0d": {
    "f": "ders/iman-b713027617.html",
@@ -4002,6 +4026,12 @@
    "h": "f2f45f8afdafb06c3db480d52a76ac7a31d0e6264fe41819d61366c227452029",
    "ders": "Türk Dili ve Edebiyatı",
    "ad": "Okuma: Anı ve İstiklâl Marşı"
+  },
+  "d00747d7-acb9-4f04-1bb6-08dcec4d0520": {
+   "f": "ders/yazma-betimleme-1f204847bb.html",
+   "h": "1f204847bb26d7927bdbfac81389841a0faf405b4930b6caa4bfb232fc2c5262",
+   "ders": "Türk Dili ve Edebiyatı",
+   "ad": "Yazma: Betimleme"
   },
   "hazirlik-fizik": {
    "f": "ders/hazirlik-fizik-49860b8a1a.html",
@@ -4039,8 +4069,8 @@
    "sinav": "Coğrafya"
   },
   "hazirlik-kimya": {
-   "f": "ders/hazirlik-kimya-cb88b78c83.html",
-   "h": "cb88b78c831e0fe2dd00e46ddb58d093155123f3a4fab5ca724e3931a6d83921",
+   "f": "ders/hazirlik-kimya-f8c6c32f1f.html",
+   "h": "f8c6c32f1ff5597e6f3af108dad86492b79a7b6c1342e7c9b6a958b4e104d1cd",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Kimya: 9 sorunun çözümü",
    "sinav": "Kimya"
