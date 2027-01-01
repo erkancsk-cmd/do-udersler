@@ -3942,6 +3942,18 @@
    "h": "12565156ff7081e56a65ae3550da8b4d3d68c5eaaf29accca2ff96aa891d0732",
    "ders": "Matematik",
    "ad": "İşlem Özellikleri ve Cebirsel Gösterim"
+  },
+  "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3": {
+   "f": "ders/hikaye-okuma-0869669595.html",
+   "h": "08696695959b96468526f6aef71783d096842a9762abf677a833d9e40ddf36ef",
+   "ders": "Türk Dili ve Edebiyatı",
+   "ad": "Okuma: Hikâye (Bir Kavak ve İnsanlar)"
+  },
+  "cf11f631-bb0a-49a2-e99f-08dce2dab3fc": {
+   "f": "ders/tarim-devrimi-facbec55d3.html",
+   "h": "facbec55d39aa32d8ca5953d314fc142876592dfe6d0a839539e3fdb70ad1028",
+   "ders": "Tarih",
+   "ad": "Tarım Devrimi’nin Eski Çağ’a Etkileri"
   }
  }
 }
