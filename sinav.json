@@ -3991,6 +3991,55 @@
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Fizik: 7 sorunun çözümü",
    "sinav": "Fizik"
+  },
+  "hazirlik-biyoloji": {
+   "f": "ders/hazirlik-biyoloji-a5308d9fd0.html",
+   "h": "a5308d9fd0868573f5326cb0f3651b9d4863b27fa1e2e74f7d92ebf4d38d1b7f",
+   "ders": "Sınava Hazırlık MEB Soruları",
+   "ad": "Biyoloji: 7 sorunun çözümü",
+   "sinav": "Biyoloji"
+  },
+  "hazirlik-tarih": {
+   "f": "ders/hazirlik-tarih-9c0bc3ab0d.html",
+   "h": "9c0bc3ab0ded424f3eb9be30b47bc3a0379dabfddaf3cd4b82253a018901b098",
+   "ders": "Sınava Hazırlık MEB Soruları",
+   "ad": "Tarih: 6 sorunun çözümü",
+   "sinav": "Tarih"
+  },
+  "hazirlik-matematik": {
+   "f": "ders/hazirlik-matematik-47377f3d88.html",
+   "h": "47377f3d880da08581928aad7c243d0346f56dbf7c42fbe938f3fcc7db5de65a",
+   "ders": "Sınava Hazırlık MEB Soruları",
+   "ad": "Matematik: 8 sorunun çözümü",
+   "sinav": "Matematik"
+  },
+  "hazirlik-cografya": {
+   "f": "ders/hazirlik-cografya-9f346f9935.html",
+   "h": "9f346f9935546210a1419b669cfe1f3f85a7a84cbff405312962a59a9598e13e",
+   "ders": "Sınava Hazırlık MEB Soruları",
+   "ad": "Coğrafya: 6 sorunun çözümü",
+   "sinav": "Coğrafya"
+  },
+  "hazirlik-kimya": {
+   "f": "ders/hazirlik-kimya-bfd633b934.html",
+   "h": "bfd633b934106b16c634a7c11af6c360b0da36adafe434364a595a1be290ca3b",
+   "ders": "Sınava Hazırlık MEB Soruları",
+   "ad": "Kimya: 9 sorunun çözümü",
+   "sinav": "Kimya"
+  },
+  "hazirlik-edebiyat": {
+   "f": "ders/hazirlik-edebiyat-f7dc71d934.html",
+   "h": "f7dc71d934cea50f2b261ad5c01dd9a23b8b29b6626059fc90249d269fa0d8f2",
+   "ders": "Sınava Hazırlık MEB Soruları",
+   "ad": "Türk Dili ve Edebiyatı: 6 sorunun çözümü",
+   "sinav": "Türk Dili ve Edebiyatı"
+  },
+  "hazirlik-ingilizce": {
+   "f": "ders/hazirlik-ingilizce-035b609708.html",
+   "h": "035b609708d6e777d264d462a8ba7f5b744f8668f0734846ab42884d4317fb94",
+   "ders": "Sınava Hazırlık MEB Soruları",
+   "ad": "İngilizce: 7 sorunun çözümü",
+   "sinav": "İngilizce"
   }
  }
 }
