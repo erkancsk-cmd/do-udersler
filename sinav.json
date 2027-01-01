@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-31",
+ "guncelleme": "2027-01-02",
  "donem": "1. dönem 2. ortak sınav",
  "son": "2027-01-15",
  "exams": [
@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 35,
-  "ad": "0.9.16",
-  "not": "Eksik MEBİ bağlantıları eklendi: İyon Oluşumu ve 17 konu daha.",
-  "dosya": "surum/dogu-takip-35.bin",
-  "sha256": "2dd8d29a059872408f6557cba96052206506bd1e4c1ccbc8ed4cefa4b75f578c"
+  "kod": 36,
+  "ad": "0.9.17",
+  "not": "MEBİ videoları tam ekran açılıyor. Ders anlat bölümü eklendi. Yarım kalan konularda bilginin nereden geldiği yazıyor.",
+  "dosya": "surum/dogu-takip-36.bin",
+  "sha256": "ef545bc04929cbc8c5737206ceea40e2004eea6c2406121e5f655fcaabcf1475"
  },
  "meb": [
   {
