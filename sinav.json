@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 36,
-  "ad": "0.9.17",
-  "not": "MEBİ videoları tam ekran açılıyor. Ders anlat bölümü eklendi. Yarım kalan konularda bilginin nereden geldiği yazıyor.",
-  "dosya": "surum/dogu-takip-36.bin",
-  "sha256": "ef545bc04929cbc8c5737206ceea40e2004eea6c2406121e5f655fcaabcf1475"
+  "kod": 37,
+  "ad": "0.9.18",
+  "not": "Tablette çalışma ölçümü: süre ve videonun izlenen yerleri. Menüden açılır.",
+  "dosya": "surum/dogu-takip-37.bin",
+  "sha256": "33d6efef86623e5354cd2d0f386354ce5377f8ca20e9916163c55f52ca082751"
  },
  "meb": [
   {
