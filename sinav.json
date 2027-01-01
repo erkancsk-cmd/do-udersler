@@ -3919,71 +3919,78 @@
   "edc206a8-3459-40f9-e9a1-08dce2dab3fc": "/okul-dersleri/9-sinif/tarih/eski-cag-medeniyetleri/eski-cag-da-yonetenler-ve-savasanlar-ii"
  },
  "ders": {
-  "a3502c03-aed0-4fed-5b78-08dcd6f24f9a": {
-   "f": "ders/iyon-olusumu-f094a87bf8.html",
-   "h": "f094a87bf8f0186a12c9f2087019931f95ae696c8caa6514fad908deca2960f6",
-   "ders": "Kimya",
-   "ad": "İyon Oluşumu"
-  },
   "e65a592e-f900-4e29-3667-08dcdd596e5d": {
-   "f": "ders/temel-kuvvetler-cfa296a43c.html",
-   "h": "cfa296a43c534f1d37a05662c3a9d6a71afb1b9782698bbc11d89062d8a954af",
+   "f": "ders/temel-kuvvetler-953a74e1ce.html",
+   "h": "953a74e1ce6f2696b4b7f2f1d4a395f39c38769e437b36538ce45889181f3400",
    "ders": "Fizik",
    "ad": "Doğadaki Temel Kuvvetler"
   },
   "eb01fd80-a568-4964-3666-08dcdd596e5d": {
-   "f": "ders/vektorler-c44f1fb2f9.html",
-   "h": "c44f1fb2f9bfdfc088acc15b2b2324897e52f730a7f719d4d6c85a455b255d60",
+   "f": "ders/vektorler-51fa3999be.html",
+   "h": "51fa3999be9abe8aa0b58f35f5bd8a9b634065fb637da4c158a463d917bf1e2a",
    "ders": "Fizik",
    "ad": "Vektörler"
   },
-  "83484b52-4b01-4d1c-0f64-08dcd95de321": {
-   "f": "ders/islem-ozellikleri-e06e3af85b.html",
-   "h": "e06e3af85b643aa649ccaf55054572d25b3c436c66051a7a993d275d2dc15e91",
-   "ders": "Matematik",
-   "ad": "İşlem Özellikleri ve Cebirsel Gösterim"
-  },
-  "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3": {
-   "f": "ders/hikaye-okuma-c81712a081.html",
-   "h": "c81712a0817078d62a735f2ee4f009f0305d3b421232ec6fc11042cfeb7a746b",
-   "ders": "Türk Dili ve Edebiyatı",
-   "ad": "Okuma: Hikâye (Bir Kavak ve İnsanlar)"
-  },
   "cf11f631-bb0a-49a2-e99f-08dce2dab3fc": {
-   "f": "ders/tarim-devrimi-67fd06988e.html",
-   "h": "67fd06988e068908a3593de8ea1bb8f8ed3ea2adea7dfbbccca6aace9db2b649",
+   "f": "ders/tarim-devrimi-337b747d47.html",
+   "h": "337b747d47f9eafca1b50ecf5f65e3b1ff44f9e0bc45e1724d442b13a548862e",
    "ders": "Tarih",
    "ad": "Tarım Devrimi’nin Eski Çağ’a Etkileri"
   },
+  "83484b52-4b01-4d1c-0f64-08dcd95de321": {
+   "f": "ders/islem-ozellikleri-341bf12168.html",
+   "h": "341bf121689f5acbf926cb2bd5064094e7f5c031a297a9a4f26ee7d43361da7e",
+   "ders": "Matematik",
+   "ad": "İşlem Özellikleri ve Cebirsel Gösterim"
+  },
   "57d6b9af-0719-406f-0e84-08dcd961fedc": {
-   "f": "ders/dogrusal-fonksiyonlar-3be59a5b0f.html",
-   "h": "3be59a5b0ff8f411e57dd2f247e3242779e4b048d402651061b7cbe163ad1b7e",
+   "f": "ders/dogrusal-fonksiyonlar-5c1c7da418.html",
+   "h": "5c1c7da418a0fd2be04647e82226282ef9815ede00eb4385fb1c4c03def49ae2",
    "ders": "Matematik",
    "ad": "Doğrusal Fonksiyonlar"
   },
   "addaad29-13f8-426a-e2db-08dcc21cbbfd": {
-   "f": "ders/sicaklik-f06384dc53.html",
-   "h": "f06384dc53285123bd0691489659f9b43683d7dd27675429895f8a2fb1e1df12",
+   "f": "ders/sicaklik-397ac02295.html",
+   "h": "397ac02295ea6545660a2a6bf87448dd0ea6b67906f32ce5a3a51bfba8066001",
    "ders": "Coğrafya",
    "ad": "Sıcaklık"
   },
-  "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3": {
-   "f": "ders/ani-okuma-615497a3ba.html",
-   "h": "615497a3ba5e8c612d340d50a9baecb68786fdc2f38bada68485649bac27b382",
-   "ders": "Türk Dili ve Edebiyatı",
-   "ad": "Okuma: Anı ve İstiklâl Marşı"
+  "a3502c03-aed0-4fed-5b78-08dcd6f24f9a": {
+   "f": "ders/iyon-olusumu-633a77493c.html",
+   "h": "633a77493c7ef01309eade5d62e81d8427f7a31e4f04ef5a60a9310c69744a54",
+   "ders": "Kimya",
+   "ad": "İyon Oluşumu"
   },
   "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee": {
-   "f": "ders/etkilesim-turleri-dc86d4e840.html",
-   "h": "dc86d4e84089230053c0228fc63eaa6a253542c4e4ada962ad0c54e568dbfe0e",
+   "f": "ders/etkilesim-turleri-102d26e850.html",
+   "h": "102d26e850f9eed88864965e5440ab36d8601154188a1dfde09812d90cd53119",
    "ders": "Kimya",
    "ad": "Etkileşim Türleri"
   },
   "a9d917ce-5b1f-4218-0b9c-08de19401a0d": {
-   "f": "ders/iman-c51dbdbeaf.html",
-   "h": "c51dbdbeaf07d90cfc65777e0e16d770cf146aa84c83bfcd3c3bcd9d40fc28c7",
+   "f": "ders/iman-b49a311882.html",
+   "h": "b49a3118826b57f189d993c6ab9e8e95307b8e4730d4c712483bb676d036d8c6",
    "ders": "Din Kültürü ve Ahlak Bilgisi",
    "ad": "İman ve İmanın Mahiyeti"
+  },
+  "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3": {
+   "f": "ders/hikaye-okuma-5d67e046d6.html",
+   "h": "5d67e046d6d821ddc43f8dfe95d3dc3b2f00855e8e7dd3af48a9372d15df41b5",
+   "ders": "Türk Dili ve Edebiyatı",
+   "ad": "Okuma: Hikâye (Bir Kavak ve İnsanlar)"
+  },
+  "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3": {
+   "f": "ders/ani-okuma-39bfe0adee.html",
+   "h": "39bfe0adeed8cfc7c6e86e8d993fcb9dbab3e50644fd3f45fb639811f2ca3c1f",
+   "ders": "Türk Dili ve Edebiyatı",
+   "ad": "Okuma: Anı ve İstiklâl Marşı"
+  },
+  "hazirlik-fizik": {
+   "f": "ders/hazirlik-fizik-10e100be30.html",
+   "h": "10e100be30ad670a5e1dbe9dcad5c310c19106be8af04bd6ccf1a7ac5251c544",
+   "ders": "Sınava Hazırlık MEB Soruları",
+   "ad": "Fizik: 7 sorunun çözümü",
+   "sinav": "Fizik"
   }
  }
 }
