@@ -3920,38 +3920,56 @@
  },
  "ders": {
   "e65a592e-f900-4e29-3667-08dcdd596e5d": {
-   "f": "ders/temel-kuvvetler-953a74e1ce.html",
-   "h": "953a74e1ce6f2696b4b7f2f1d4a395f39c38769e437b36538ce45889181f3400",
+   "f": "ders/temel-kuvvetler-8beb9f972c.html",
+   "h": "8beb9f972cafc6744b439b4c782b62b8fe753504440cfa078404a69628e9f404",
    "ders": "Fizik",
    "ad": "Doğadaki Temel Kuvvetler"
   },
   "eb01fd80-a568-4964-3666-08dcdd596e5d": {
-   "f": "ders/vektorler-51fa3999be.html",
-   "h": "51fa3999be9abe8aa0b58f35f5bd8a9b634065fb637da4c158a463d917bf1e2a",
+   "f": "ders/vektorler-3af79df97d.html",
+   "h": "3af79df97dac3077376986a74b18910548f9ed818c48a58ef8a84d1b08b315b9",
    "ders": "Fizik",
    "ad": "Vektörler"
   },
+  "32fa0344-d02d-47bd-83c1-08dcd1721bab": {
+   "f": "ders/biyolojinin-onemi-5b96ffba95.html",
+   "h": "5b96ffba9587b52e953299fc0dbb772084751b76ecd09496e8aaac8057bfbadc",
+   "ders": "Biyoloji",
+   "ad": "Biyolojinin Önemi ve Bilimsel Yöntem"
+  },
   "cf11f631-bb0a-49a2-e99f-08dce2dab3fc": {
-   "f": "ders/tarim-devrimi-337b747d47.html",
-   "h": "337b747d47f9eafca1b50ecf5f65e3b1ff44f9e0bc45e1724d442b13a548862e",
+   "f": "ders/tarim-devrimi-91a08fe6d1.html",
+   "h": "91a08fe6d12c7406fce464a2cfb00d9a4776de09983f30548e3a665e46125ee3",
    "ders": "Tarih",
    "ad": "Tarım Devrimi’nin Eski Çağ’a Etkileri"
   },
+  "0bc1ad9e-e82a-4b6b-e99e-08dce2dab3fc": {
+   "f": "ders/tarihte-dijitallesme-e4e68b4785.html",
+   "h": "e4e68b4785d889d00dae1cde413ab57963338bb4cdb8b91bc32e196d79bb464d",
+   "ders": "Tarih",
+   "ad": "Tarihte Dijital Dönüşüm"
+  },
   "83484b52-4b01-4d1c-0f64-08dcd95de321": {
-   "f": "ders/islem-ozellikleri-341bf12168.html",
-   "h": "341bf121689f5acbf926cb2bd5064094e7f5c031a297a9a4f26ee7d43361da7e",
+   "f": "ders/islem-ozellikleri-bc824450d0.html",
+   "h": "bc824450d09f050ddfdb7a542b5d1f3570c209971f1e83c5fb9cae00c706e4d5",
    "ders": "Matematik",
    "ad": "İşlem Özellikleri ve Cebirsel Gösterim"
   },
   "57d6b9af-0719-406f-0e84-08dcd961fedc": {
-   "f": "ders/dogrusal-fonksiyonlar-5c1c7da418.html",
-   "h": "5c1c7da418a0fd2be04647e82226282ef9815ede00eb4385fb1c4c03def49ae2",
+   "f": "ders/dogrusal-fonksiyonlar-aadfc97766.html",
+   "h": "aadfc97766667fb3231c6f311ec8df66cfa0b148d1d40696a02a5676d3f2c519",
    "ders": "Matematik",
    "ad": "Doğrusal Fonksiyonlar"
   },
+  "def21f6c-840f-4570-0e86-08dcd961fedc": {
+   "f": "ders/mutlak-deger-52d3869aa7.html",
+   "h": "52d3869aa7233aaf83b53ab09858cfcc8c38cb0eddb6d90bc7f5d7e42d4917f1",
+   "ders": "Matematik",
+   "ad": "Mutlak Değer Fonksiyonu"
+  },
   "addaad29-13f8-426a-e2db-08dcc21cbbfd": {
-   "f": "ders/sicaklik-397ac02295.html",
-   "h": "397ac02295ea6545660a2a6bf87448dd0ea6b67906f32ce5a3a51bfba8066001",
+   "f": "ders/sicaklik-926e1341f5.html",
+   "h": "926e1341f52121cebc813de75907fd4708d73a6527705d147074f0f46050df05",
    "ders": "Coğrafya",
    "ad": "Sıcaklık"
   },
@@ -3962,81 +3980,81 @@
    "ad": "İyon Oluşumu"
   },
   "d5aa7e4a-d5c5-4196-fcc5-08dcc6906fee": {
-   "f": "ders/etkilesim-turleri-102d26e850.html",
-   "h": "102d26e850f9eed88864965e5440ab36d8601154188a1dfde09812d90cd53119",
+   "f": "ders/etkilesim-turleri-504f8eeeff.html",
+   "h": "504f8eeeffd6b43d12bbda241ba1997a95bb70f6d8152e1fe462c5085182ef56",
    "ders": "Kimya",
    "ad": "Etkileşim Türleri"
   },
   "a9d917ce-5b1f-4218-0b9c-08de19401a0d": {
-   "f": "ders/iman-b49a311882.html",
-   "h": "b49a3118826b57f189d993c6ab9e8e95307b8e4730d4c712483bb676d036d8c6",
+   "f": "ders/iman-b713027617.html",
+   "h": "b713027617c152a1fce9e504d568219651419e6179ea5c1d5b8ff006ab1db411",
    "ders": "Din Kültürü ve Ahlak Bilgisi",
    "ad": "İman ve İmanın Mahiyeti"
   },
   "3a6fccb4-0c05-4b0f-4ff9-08dcd25a64d3": {
-   "f": "ders/hikaye-okuma-5d67e046d6.html",
-   "h": "5d67e046d6d821ddc43f8dfe95d3dc3b2f00855e8e7dd3af48a9372d15df41b5",
+   "f": "ders/hikaye-okuma-7e0cb79360.html",
+   "h": "7e0cb7936054a48da69b371db92b3ec2e0b3f0db975094eda6596f0c5f5a5e9c",
    "ders": "Türk Dili ve Edebiyatı",
    "ad": "Okuma: Hikâye (Bir Kavak ve İnsanlar)"
   },
   "a2eb1f11-efda-4bb4-4ffa-08dcd25a64d3": {
-   "f": "ders/ani-okuma-39bfe0adee.html",
-   "h": "39bfe0adeed8cfc7c6e86e8d993fcb9dbab3e50644fd3f45fb639811f2ca3c1f",
+   "f": "ders/ani-okuma-f2f45f8afd.html",
+   "h": "f2f45f8afdafb06c3db480d52a76ac7a31d0e6264fe41819d61366c227452029",
    "ders": "Türk Dili ve Edebiyatı",
    "ad": "Okuma: Anı ve İstiklâl Marşı"
   },
   "hazirlik-fizik": {
-   "f": "ders/hazirlik-fizik-10e100be30.html",
-   "h": "10e100be30ad670a5e1dbe9dcad5c310c19106be8af04bd6ccf1a7ac5251c544",
+   "f": "ders/hazirlik-fizik-49860b8a1a.html",
+   "h": "49860b8a1ab38d86f25879d6c750cd2a08bb1fed8fbc3bbf8239f806a0d7f6f1",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Fizik: 7 sorunun çözümü",
    "sinav": "Fizik"
   },
   "hazirlik-biyoloji": {
-   "f": "ders/hazirlik-biyoloji-a5308d9fd0.html",
-   "h": "a5308d9fd0868573f5326cb0f3651b9d4863b27fa1e2e74f7d92ebf4d38d1b7f",
+   "f": "ders/hazirlik-biyoloji-8ce0d69b52.html",
+   "h": "8ce0d69b52e1063dd86a2c0b0e061c965cd915eda970c90282395db9097d4b09",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Biyoloji: 7 sorunun çözümü",
    "sinav": "Biyoloji"
   },
   "hazirlik-tarih": {
-   "f": "ders/hazirlik-tarih-9c0bc3ab0d.html",
-   "h": "9c0bc3ab0ded424f3eb9be30b47bc3a0379dabfddaf3cd4b82253a018901b098",
+   "f": "ders/hazirlik-tarih-65515dee4d.html",
+   "h": "65515dee4d9da10e1f46418101911b11d98088c5c33a6d4dfb8bb1b36dfa14b6",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Tarih: 6 sorunun çözümü",
    "sinav": "Tarih"
   },
   "hazirlik-matematik": {
-   "f": "ders/hazirlik-matematik-47377f3d88.html",
-   "h": "47377f3d880da08581928aad7c243d0346f56dbf7c42fbe938f3fcc7db5de65a",
+   "f": "ders/hazirlik-matematik-a4488af421.html",
+   "h": "a4488af421d2590abaf5c7bd6b199348b277d1a61d1db85f7a5e88e2a37f2c04",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Matematik: 8 sorunun çözümü",
    "sinav": "Matematik"
   },
   "hazirlik-cografya": {
-   "f": "ders/hazirlik-cografya-9f346f9935.html",
-   "h": "9f346f9935546210a1419b669cfe1f3f85a7a84cbff405312962a59a9598e13e",
+   "f": "ders/hazirlik-cografya-f82176471c.html",
+   "h": "f82176471c173302822a38ceaf32640d03e550b2ab3d749489c9bd43cdbdab6d",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Coğrafya: 6 sorunun çözümü",
    "sinav": "Coğrafya"
   },
   "hazirlik-kimya": {
-   "f": "ders/hazirlik-kimya-bfd633b934.html",
-   "h": "bfd633b934106b16c634a7c11af6c360b0da36adafe434364a595a1be290ca3b",
+   "f": "ders/hazirlik-kimya-cb88b78c83.html",
+   "h": "cb88b78c831e0fe2dd00e46ddb58d093155123f3a4fab5ca724e3931a6d83921",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Kimya: 9 sorunun çözümü",
    "sinav": "Kimya"
   },
   "hazirlik-edebiyat": {
-   "f": "ders/hazirlik-edebiyat-f7dc71d934.html",
-   "h": "f7dc71d934cea50f2b261ad5c01dd9a23b8b29b6626059fc90249d269fa0d8f2",
+   "f": "ders/hazirlik-edebiyat-13cc766284.html",
+   "h": "13cc7662845b4245e15f4efea052eeacdc5419db31e36401f8c06a4b2661701d",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "Türk Dili ve Edebiyatı: 6 sorunun çözümü",
    "sinav": "Türk Dili ve Edebiyatı"
   },
   "hazirlik-ingilizce": {
-   "f": "ders/hazirlik-ingilizce-035b609708.html",
-   "h": "035b609708d6e777d264d462a8ba7f5b744f8668f0734846ab42884d4317fb94",
+   "f": "ders/hazirlik-ingilizce-7760bb5da1.html",
+   "h": "7760bb5da1e4ed4b782687afe30ee186c5adeb72ec717d136cd05cb00c59a912",
    "ders": "Sınava Hazırlık MEB Soruları",
    "ad": "İngilizce: 7 sorunun çözümü",
    "sinav": "İngilizce"

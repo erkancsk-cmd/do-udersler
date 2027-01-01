@@ -139,7 +139,7 @@ function basla(){top_=S.map((e,i)=>Math.max(DERS[i]?.max||0,...[...e.querySelect
 /* bütün derslerin ortak parçaları */
 const ders=(id,o)=>DERS[S.findIndex(e=>e.id===id)]=o,RK={},Y1='font-family="Lexend,sans-serif"';
 /* {A} oklu vektör adı, {G:metin} renkli ve şekille eşleşen söz */
-const vm=t=>us(t.replace(/ · /g,'\u00a0·\u00a0')).replace(/\{([A-Za-zÇĞİÖŞÜçğıöşü0-9_]+)(?::([^}]*))?\}([.,:;!?]*)/g,(m,k,y,p)=>{const g=y!==undefined?`<b class="op" data-o="${k}" style="color:${RK[k]||'inherit'}${p?';white-space:normal':''}">${y}</b>`:`<span class="op vk" data-o="${k}" style="color:${RK[k]||'inherit'}">${k.replace(/_(.+)/,'<sub>$1</sub>')}</span>`;return p?`<span style="white-space:nowrap">${g}${p}</span>`:g});
+const vm=t=>us(t.replace(/ · /g,'\u00a0·\u00a0')).replace(/([“(]?)\{([A-Za-zÇĞİÖŞÜçğıöşü0-9_]+)(?::([^}]*))?\}([.,:;!?”)]*)/g,(m,q,k,y,p)=>{const g=y!==undefined?`<b class="op" data-o="${k}" style="color:${RK[k]||'inherit'}${p||q?';white-space:normal':''}">${y}</b>`:`<span class="op vk" data-o="${k}" style="color:${RK[k]||'inherit'}">${k.replace(/_(.+)/,'<sub>$1</sub>')}</span>`;return p||q?`<span style="white-space:nowrap">${q}${g}${p}</span>`:g});
 const fkYaz=(k,a)=>k.innerHTML=`<strong>${vm(a.b)}</strong><p>${vm(a.t||'')}</p>`;
 /* adım adım sahne: ad[s]={b,t}, ciz(s) svg içi döner; canlandir(s,c) isteğe bağlı */
 function sahne(id,ad,ciz,ses){const e=$(id),k=e.querySelector('.sahne'),f=e.querySelector('.fk');ders(id,{max:ad.length-1,adim(s,c){k.innerHTML=`<svg viewBox="0 0 1000 400" ${Y1} font-weight="700" fill="#1b2d36">${ciz(s)}</svg>`;fkYaz(f,ad[s]);if(c&&ses?.[s]){ses[s]();return bekle(150)}}})}
