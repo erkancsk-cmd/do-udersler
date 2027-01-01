@@ -3926,16 +3926,22 @@
    "ad": "İyon Oluşumu"
   },
   "e65a592e-f900-4e29-3667-08dcdd596e5d": {
-   "f": "ders/temel-kuvvetler-6c124332c8.html",
-   "h": "6c124332c8ff6ff0b19f824453794720846917a6e16fdd37bc4d3e743c3f6555",
+   "f": "ders/temel-kuvvetler-db80952229.html",
+   "h": "db80952229cb4a4967803309cf06dbb0a4ae4e71e4d217c06a18e0745b8db814",
    "ders": "Fizik",
    "ad": "Doğadaki Temel Kuvvetler"
   },
   "eb01fd80-a568-4964-3666-08dcdd596e5d": {
-   "f": "ders/vektorler-4217159640.html",
-   "h": "42171596406c3ff060d04c03c838ccddc52360783943c2973e4f521bc024aa65",
+   "f": "ders/vektorler-10ace0b5b7.html",
+   "h": "10ace0b5b7812e97740cc87392c262e089a6960ec1a8e1071267dacd2b02e601",
    "ders": "Fizik",
    "ad": "Vektörler"
+  },
+  "83484b52-4b01-4d1c-0f64-08dcd95de321": {
+   "f": "ders/islem-ozellikleri-12565156ff.html",
+   "h": "12565156ff7081e56a65ae3550da8b4d3d68c5eaaf29accca2ff96aa891d0732",
+   "ders": "Matematik",
+   "ad": "İşlem Özellikleri ve Cebirsel Gösterim"
   }
  }
 }
