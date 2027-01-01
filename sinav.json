@@ -3920,10 +3920,22 @@
  },
  "ders": {
   "a3502c03-aed0-4fed-5b78-08dcd6f24f9a": {
-   "f": "ders/iyon-olusumu-341bb99faa.html",
-   "h": "341bb99faa27577e098ccb03db5c5bf210bf41bb052a4b802b741248d968f184",
+   "f": "ders/iyon-olusumu-597840f75d.html",
+   "h": "597840f75ddaebb535fe8818362d74803a271251a0f5adc281fd79b652a55281",
    "ders": "Kimya",
    "ad": "İyon Oluşumu"
+  },
+  "e65a592e-f900-4e29-3667-08dcdd596e5d": {
+   "f": "ders/temel-kuvvetler-6c124332c8.html",
+   "h": "6c124332c8ff6ff0b19f824453794720846917a6e16fdd37bc4d3e743c3f6555",
+   "ders": "Fizik",
+   "ad": "Doğadaki Temel Kuvvetler"
+  },
+  "eb01fd80-a568-4964-3666-08dcdd596e5d": {
+   "f": "ders/vektorler-4217159640.html",
+   "h": "42171596406c3ff060d04c03c838ccddc52360783943c2973e4f521bc024aa65",
+   "ders": "Fizik",
+   "ad": "Vektörler"
   }
  }
 }
