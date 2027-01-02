@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 40,
-  "ad": "0.9.21",
-  "not": "Cihaz ayarı (Velinin / Doğu'nun), günün hedefi ve hedef bitince haber",
-  "dosya": "surum/dogu-takip-40.bin",
-  "sha256": "1a30fc2f1d3916e7c17d2aa6949e5ef3c46b3dc3e60d5dc321e51ca8918d1acb"
+  "kod": 41,
+  "ad": "0.9.22",
+  "not": "MEBİ ekranına TV'ye yansıt düğmesi",
+  "dosya": "surum/dogu-takip-41.bin",
+  "sha256": "3d1571dc976a7b208a364fd31fa6cf0b5cee06aacbba279ec3384485f00833d0"
  },
  "meb": [
   {
