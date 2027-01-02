@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 37,
-  "ad": "0.9.18",
-  "not": "Tablette çalışma ölçümü: süre ve videonun izlenen yerleri. Menüden açılır.",
-  "dosya": "surum/dogu-takip-37.bin",
-  "sha256": "33d6efef86623e5354cd2d0f386354ce5377f8ca20e9916163c55f52ca082751"
+  "kod": 38,
+  "ad": "0.9.19",
+  "not": "MEBİ penceresine ses yükseltme düğmesi eklendi.",
+  "dosya": "surum/dogu-takip-38.bin",
+  "sha256": "43575b8b719e2f0d6f740699393364be17f723d65b93cb522faa9a6a900878c0"
  },
  "meb": [
   {
