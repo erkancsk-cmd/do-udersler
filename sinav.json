@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 41,
-  "ad": "0.9.22",
-  "not": "MEBİ ekranına TV'ye yansıt düğmesi",
-  "dosya": "surum/dogu-takip-41.bin",
-  "sha256": "3d1571dc976a7b208a364fd31fa6cf0b5cee06aacbba279ec3384485f00833d0"
+  "kod": 42,
+  "ad": "0.9.23",
+  "not": "Ses düğmesine %400 ve %600",
+  "dosya": "surum/dogu-takip-42.bin",
+  "sha256": "fd85cf04907ca6b297ed3aed11545b3c589f863e089a48d5fb07f52af23b2fc1"
  },
  "meb": [
   {
