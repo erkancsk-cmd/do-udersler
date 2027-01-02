@@ -2089,11 +2089,11 @@
   }
  ],
  "uygulama": {
-  "kod": 38,
-  "ad": "0.9.19",
-  "not": "MEBİ penceresine ses yükseltme düğmesi eklendi.",
-  "dosya": "surum/dogu-takip-38.bin",
-  "sha256": "43575b8b719e2f0d6f740699393364be17f723d65b93cb522faa9a6a900878c0"
+  "kod": 39,
+  "ad": "0.9.20",
+  "not": "Menüye soru çözümlerini aç / kilitle eklendi. Uygulamadan çıkınca kendiliğinden kilitlenir.",
+  "dosya": "surum/dogu-takip-39.bin",
+  "sha256": "83e28c36bef08c1d59da0de09d0493c107f8e5bc20af88051df347202a26dc75"
  },
  "meb": [
   {
